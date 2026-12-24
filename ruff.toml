@@ -1,0 +1,11 @@
+line-length = 100
+target-version = "py312"
+
+[lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[lint.per-file-ignores]
+"tracking/qwen4.py" = ["E402"]
+"tracking/rank512.py" = ["E402"]
+"tracking/rank512_report.py" = ["E402"]

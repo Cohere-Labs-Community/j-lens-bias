@@ -51,7 +51,7 @@ The [original program](analysis/reproduce.py) reads extracted shards. The [indep
 
 First check the [allocation](../docs/experiments/qwen4-r-lens/INFRASTRUCTURE.md) and confirm no competing workers. The host-specific wrapper uses gcloud’s SSH identity, verified instance ID and rsync. Deployment reuses `~/j-lens-tpu/.venv` through a symlink. Keep workstation and remote environments separate.
 
-For W&B tracking, use [the workstation observer](../tracking/README.md). Once directions are ready, `make qwen4-run` combines the run stage with mirroring and W&B. If the TPU job is already active, `make wandb-watch` starts only the mirror and observer. Do not duplicate either process. Use `make tpu-tmux` for the live four-chip dashboard and `make wandb-report` after audited analysis.
+For W&B tracking, use [the workstation observer](../../../tracking/README.md). Once directions are ready, `make qwen4-run` combines the run stage with mirroring and W&B. If the TPU job is already active, `make wandb-watch` starts only the mirror and observer. Do not duplicate either process. Use `make tpu-tmux` for the live four-chip dashboard and `make wandb-report` after audited analysis.
 
 The following are **sequential stages**. Each launch returns a remote PID. Wait for the corresponding completion line and no active worker before starting the next stage. Use `exp_qwen4/scripts/cloud.sh status` between stages. Skip stages with verified artifacts. Never repeat a completed run in place.
 

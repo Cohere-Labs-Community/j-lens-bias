@@ -1,9 +1,63 @@
+# Python & notebooks
 .venv/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Legacy Cohere cohort scratch paths
 third_party/
 slices/
 ckpt.pt
 jacobian_lens.pt
 analysis/out/
+
+# Credentials & local tracking state
+/.env
+/.env.*
+!/.env.example
+/tracking/.venv/
+/tracking/.pytest_cache/
+/tracking/**/__pycache__/
+/tracking/.ruff_cache/
+/wandb/
+/.wandb/
+/.tracking/
+/mirror/
+/prior-work/studies/tpu/config.env
+
+# Active causal_lenses harness & caches
+/research/causal_lenses/.venv/
+/research/causal_lenses/.cache/
+/research/causal_lenses/.pytest_cache/
+/research/causal_lenses/.ruff_cache/
+/research/causal_lenses/**/__pycache__/
+/research/causal_lenses/*.egg-info/
+/research/causal_lenses/**/*.pt
+/research/causal_lenses/**/*.safetensors
+/research/causal_lenses/.env*
+/results/causal_lenses/cache/
+/results/causal_lenses/raw/
+/results/causal_lenses/logs/
+/results/causal_lenses/**/*.tmp
+/results/causal_lenses/**/*.pt
+/results/causal_lenses/**/*.safetensors
+**/bbq_pinned/
+
+# Archived Qwen4 study runtime caches & raw shards
+/prior-work/studies/exp_qwen4/.cache/
+/prior-work/studies/exp_qwen4/.venv/
+/prior-work/studies/exp_qwen4/.pytest_cache/
+/prior-work/studies/exp_qwen4/.ruff_cache/
+/prior-work/studies/exp_qwen4/**/__pycache__/
+/prior-work/studies/exp_qwen4/**/*.pt
+/prior-work/studies/exp_qwen4/**/*.safetensors
+/prior-work/studies/exp_qwen4/.env*
+/prior-work/studies/results/qwen4/raw/
+/prior-work/studies/results/qwen4/cache/
+/prior-work/studies/results/qwen4/logs/
+/prior-work/studies/results/qwen4/**/*.tmp
+/prior-work/studies/results/qwen4/rank512/raw/
+/prior-work/studies/results/qwen4/rank512/cache/
+/prior-work/studies/results/qwen4/rank512/logs/

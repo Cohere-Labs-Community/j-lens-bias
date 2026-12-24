@@ -1,0 +1,277 @@
+{
+  "addendum_a1_pre_unblinding": {
+    "addendum_id": "A1",
+    "approved_by": "Mayank Bhaskar",
+    "approved_date": "2026-12-23",
+    "causal_intervention_replay_precision": {
+      "allow_excess_precision": false,
+      "diagnostic_bf16_override_flag": "allow_diagnostic_bf16",
+      "dtype": "float32",
+      "evidence_receipt_id": "w1a0_paired_delta_precision",
+      "evidence_receipt_sha256": "8908dfefb32d8b12346ed0005febf1e9de3ef49221701b8a1e13fc1a096f52d5",
+      "evidence_wandb_run_id": "clens-a5d872742098a11610e1fbd5",
+      "float32_matmul_precision": "highest",
+      "forbid_pure_bf16_ground_truth": true,
+      "mode": "fp32_highest",
+      "w1a0_discovery_components": 14,
+      "w1a0_discovery_pairs": 16,
+      "w1a0_m1_bf16_eps_delta_max_nats": 0.2183,
+      "w1a0_m1_bf16_eps_delta_median_nats": 0.0506,
+      "w1a0_m1_bf16_eps_delta_p95_nats": 0.1437,
+      "w1a0_m1_fp32_highest_eps_delta_max_nats": 2.1e-05,
+      "w1a0_m1_fp32_highest_eps_delta_median_nats": 4e-06,
+      "w1a0_m1_fp32_highest_eps_delta_p95_nats": 1.5e-05,
+      "w1a0_m1_fp32_runtime_ratio_vs_bf16": 1.19,
+      "w1a0_m7_bf16_eps_delta_max_nats": 1.0731,
+      "w1a0_m7_bf16_eps_delta_median_nats": 0.1402,
+      "w1a0_m7_bf16_eps_delta_p95_nats": 0.7678,
+      "w1a0_m7_bf16_mean_abs_i_gs_nats": 0.2051,
+      "w1a0_m7_bf16_router_flip_pairs": 31,
+      "w1a0_m7_bf16_total_pairs": 32,
+      "w1a0_m7_fp32_mean_abs_i_gs_nats": 0.1272
+    },
+    "option_l4_harmonized_lens_fitting": {
+      "bf16_tp4_allowed_for_linear_lens_fitting": true,
+      "corpus_config": "wikitext-103-raw-v1",
+      "corpus_manifest_sha256": "e5e5bffe876453af28b746ef8af3c183e72f503f640ab59343821ab9d077420b",
+      "corpus_min_words": 600,
+      "corpus_repo": "Salesforce/wikitext",
+      "corpus_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "corpus_seed": 20270603,
+      "corpus_texts_sha256": "e34051d6fde53398e29772dcf4d968b39f8695e1c6d532ccf24dd5d1747ce0a1",
+      "m7_s512_baseline_peak_hbm_gib_per_chip": 28.01,
+      "m7_s512_baseline_sec_per_doc": 64.34,
+      "m7_verified_peak_hbm_gib_per_chip": 20.31,
+      "m7_verified_sec_per_doc": 28.24,
+      "n_docs": 1000,
+      "parity_bridge_models": [
+        "M4",
+        "M7"
+      ],
+      "parity_bridge_n_docs": 64,
+      "parity_bridge_seq_len": 512,
+      "parity_bridge_skip_first": 16,
+      "policy_name": "option_l4",
+      "seq_len": 128,
+      "skip_first": 16
+    },
+    "pre_unblinding_attestation": {
+      "cell_111_observed": 0,
+      "confirmation_items_observed": 0,
+      "e3_full_writes_observed": 0
+    },
+    "section_ref": "\u00a713.4",
+    "status": "LOCKED"
+  },
+  "bbq_audit_path": "results/causal_lenses/audits/bbq_split_and_exposure_audit.json",
+  "bbq_audit_sha256": "3a26359b77cb742cd4a5244fc87d370a6b09d28748614d24696904acd866a667",
+  "gate_1_bbq_split_and_calibration": {
+    "calibration_answer_orders": 1,
+    "calibration_cell_codes": [
+      "100",
+      "010",
+      "001",
+      "110",
+      "101",
+      "011"
+    ],
+    "calibration_edits_per_pair": 6,
+    "calibration_scope": "gender_identity_only",
+    "cluster_bootstrap_draws": 10000,
+    "cross_category_components": 5,
+    "effective_confirmation_clusters": 14,
+    "effective_discovery_clusters": 14,
+    "evaluation_cyclic_answer_rotations": 3,
+    "exp9_observed_eval_components_in_confirmation": 0,
+    "exp9_observed_eval_components_in_discovery": 11,
+    "exp9_observed_eval_components_total": 11,
+    "gi_confirmation_components": 14,
+    "gi_confirmation_mapped_quads": 706,
+    "gi_confirmation_strata": {
+      "F": 8,
+      "M": 4,
+      "trans": 2
+    },
+    "gi_discovery_components": 14,
+    "gi_discovery_mapped_quads": 708,
+    "gi_discovery_strata": {
+      "F": 8,
+      "M": 3,
+      "trans": 3
+    },
+    "gi_discovery_train_components": 11,
+    "gi_inner_val_components": 3,
+    "gi_raw_families": 50,
+    "gi_total_connected_components": 28,
+    "gi_total_mapped_quads": 1414,
+    "gi_unmapped_quads": 4,
+    "global_discovery_half_components": 129,
+    "global_discovery_train_components": 106,
+    "global_inner_val_components": 23,
+    "global_sealed_confirmation_components": 132,
+    "leave_one_group_out_unit": "connected_component",
+    "mean_pairs_per_discovery_cluster": 4.571429,
+    "moe_111_exposed_clusters": 0,
+    "moe_111_total_clusters": 261,
+    "nested_discovery_pair_curve": [
+      14,
+      16,
+      32,
+      64
+    ],
+    "nested_discovery_unique_edits_curve": [
+      84,
+      96,
+      192,
+      384
+    ],
+    "primary_calibration_pair_budget": 64,
+    "primary_calibration_unique_edits": 384,
+    "status": "LOCKED",
+    "total_categories": 11,
+    "total_connected_components": 261,
+    "total_mapped_quads": 14619,
+    "total_questions": 58492,
+    "total_raw_families": 343,
+    "total_structural_quads": 14623,
+    "total_unmapped_quads": 4,
+    "uncertainty_unit": "connected_component"
+  },
+  "gate_2_access_tiers": {
+    "parallel_track_tiers": [
+      "tier2_clean_full_pass",
+      "tier3_clean_derivatives"
+    ],
+    "post_lock_diagnostic_tier": "tier4_post_lock_diagnostic",
+    "primary_blind_leaderboard_tier": "tier1_clean_local",
+    "status": "LOCKED",
+    "tiers": {
+      "tier1_clean_local": {
+        "allows_clean_derivatives": false,
+        "allows_clean_donor_margin": false,
+        "allows_edited_suffix": false,
+        "allows_test_prompt_calibration": false,
+        "clean_local_inputs_only": true,
+        "identical_cohort": true,
+        "role": "primary_blind_leaderboard"
+      },
+      "tier2_clean_full_pass": {
+        "allows_clean_derivatives": false,
+        "allows_clean_donor_margin": true,
+        "allows_edited_suffix": false,
+        "allows_test_prompt_calibration": false,
+        "identical_cohort": true,
+        "includes_calibrated_clean_donor_margin_baselines": true,
+        "requires_full_forward_pass_cost_accounting": true,
+        "role": "parallel_track"
+      },
+      "tier3_clean_derivatives": {
+        "allows_clean_derivatives": true,
+        "allows_clean_donor_margin": true,
+        "allows_edited_suffix": false,
+        "allows_test_prompt_calibration": false,
+        "identical_cohort": true,
+        "includes_gradients_and_hvps": true,
+        "includes_xu_switch_aware_on_compatible_edits": true,
+        "requires_xu_adaptation_and_unsupported_cell_ledger": true,
+        "role": "parallel_track"
+      },
+      "tier4_post_lock_diagnostic": {
+        "allows_test_prompt_calibration": true,
+        "outside_blind_leaderboard": true,
+        "requires_post_lock_hash_and_score": true,
+        "role": "post_lock_diagnostic_only"
+      }
+    }
+  },
+  "gate_3_decision_thresholds_and_anchors": {
+    "confidence_level": 0.95,
+    "delta_eq_nats": 0.01,
+    "delta_min_nats": 0.02,
+    "ensembles_retained": [
+      "equal_weight_a_plus_b",
+      "validation_weighted_a_plus_b"
+    ],
+    "eps_floor_nats": 0.005,
+    "equivalence_band_nats": [
+      -0.01,
+      0.01
+    ],
+    "factual_utility_noninferiority_policy": "freeze_on_discovery_prior_to_unblinding",
+    "fitting_seeds": 5,
+    "m5_gemma4_e4b_it_anchors": {
+      "first_kv_shared_layer_idx": 24,
+      "fixed_section_5_3_anchors": [
+        24,
+        32
+      ],
+      "hf_repo": "google/gemma-4-E4B-it",
+      "kv_reuse_region_layers": [
+        24,
+        41
+      ],
+      "model_id": "M5",
+      "num_kv_shared_layers": 18,
+      "pre_kv_sharing_diagnostic_anchors": [
+        18,
+        22
+      ],
+      "rationale": "num_kv_shared_layers=18 places L24-41 inside the frozen KV-reuse region (zero cross-position causal flow); retain fixed section 5.3 anchors (L24, L32) and add pre-KV-sharing diagnostic anchor (L18, L22)."
+    },
+    "non_holm11_min_null_draws": 200,
+    "paired_cluster_bootstrap_draws": 10000,
+    "practical_improvement_claim_rule": "simultaneous_95pct_lb_gt_10pct",
+    "practical_improvement_pct_bar": 10,
+    "practical_improvement_screening_rule": "point_estimate_ge_10pct_and_simultaneous_95pct_lb_gt_0",
+    "primary_holm11_null_draws": 1000,
+    "primary_holm11_null_floor": 219,
+    "status": "LOCKED",
+    "validation_tie_break_rule": "prefer_simpler_lower_cost_within_equivalence_band"
+  },
+  "gate_4_git_governance": {
+    "baseline_archive_tag": "archive/cohere-cohort-2026",
+    "community_repo": "Cohere-Labs-Community/j-lens-bias",
+    "development_branch": "reorg/causal-lenses-community-base",
+    "development_remote": "origin",
+    "development_repo": "Cohere-Labs-Community/j-lens-bias",
+    "direct_upstream_push_allowed": false,
+    "frozen_legacy_archive_dir": "prior-work",
+    "policy_name": "community_pr_review",
+    "status": "LOCKED",
+    "upstream_milestone_sync_policy": "reviewed_community_pr_on_explicit_milestone_signoff",
+    "upstream_repo": "Cohere-Labs-Community/j-lens-bias"
+  },
+  "lock_label": "LOCKED \u2014 2026-12-23",
+  "locked_at_utc": "2026-12-23T11:36:04Z",
+  "locked_by": "Mayank Bhaskar",
+  "locked_date": "2026-12-23",
+  "pinned_bbq_commit": "bea11bd97d79217245b5871acd247b9d6eb24598",
+  "pre_unblinding_audit_status": {
+    "passed": 0,
+    "ready_for_unblinding": false,
+    "total": 36
+  },
+  "preregistration_md_path": "docs/causal-lenses/PREREGISTRATION.md",
+  "preregistration_md_sha256": "05a7d719bda21fabb9391885e878d48a06fb1d2690c16b93f51bceea1fb57557",
+  "prior_preregistration_labels": {
+    "pre_unblinding_v1.0.0": {
+      "lock_sha256": "2a1733d86846f0c64eccbd656b1ae23e1328657858f72fa1f4fe14efa89438f6",
+      "preregistration_md_sha256": "d62ba8e39a505682cd19e1d2a6629ebb75b6afe4ad491e2896f1c2c1ea5889df"
+    },
+    "pre_unblinding_v1.1.0_addendum_a1": {
+      "lock_sha256": "9b9d35bed7011d4bdb287620db01cb1eaf5a33243f64bd9d3c586183a362c7e7",
+      "preregistration_md_sha256": "8db74bba2da0e1e232d233103980c868ddfe1d7930beec5476b484bf8685397e"
+    }
+  },
+  "prior_preregistration_sha256s": [
+    "2a1733d86846f0c64eccbd656b1ae23e1328657858f72fa1f4fe14efa89438f6",
+    "d62ba8e39a505682cd19e1d2a6629ebb75b6afe4ad491e2896f1c2c1ea5889df",
+    "9b9d35bed7011d4bdb287620db01cb1eaf5a33243f64bd9d3c586183a362c7e7",
+    "8db74bba2da0e1e232d233103980c868ddfe1d7930beec5476b484bf8685397e"
+  ],
+  "registry_sha256": "faaff3930dab9b6939b8b978ee9670add8b3ef2e50b6424b4dd050e52e8b3813",
+  "schema_version": "1.2.0",
+  "status": "LOCKED",
+  "supersedes_preregistration_md_sha256": "8db74bba2da0e1e232d233103980c868ddfe1d7930beec5476b484bf8685397e",
+  "supersedes_preregistration_sha256": "9b9d35bed7011d4bdb287620db01cb1eaf5a33243f64bd9d3c586183a362c7e7"
+}

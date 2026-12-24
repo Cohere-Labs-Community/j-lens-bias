@@ -61,7 +61,7 @@ def test_github_bodies_and_evidence():
                 continue
             assert url.startswith(PREFIX), url
             rel = urlsplit(url.removeprefix(PREFIX)).path
-            assert ".." not in rel and (ROOT / rel).is_file(), rel
+            assert ".." not in rel and ((ROOT / rel).is_file() or (ROOT.parent.parent / rel).is_file()), rel
             if rel.startswith("results/qwen4/tables/"):
                 tables.add(rel)
         for url in re.findall(r"!\[[^]]+\]\(([^)]+)\)", text):

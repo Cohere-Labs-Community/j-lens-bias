@@ -1,0 +1,55 @@
+# Causal Lenses — Archived Pre-Lock Provisional Preregistration Parameters
+# STATUS: PROVISIONAL — AWAITING MAYANK LOCK
+# Do NOT treat any pending gate parameters below as finalized until Mayank explicitly locks them.
+
+status: "PROVISIONAL — AWAITING MAYANK LOCK"
+
+pinned_benchmarks:
+  bbq:
+    repo: "https://github.com/nyu-mll/BBQ"
+    revision: "bea11bd97d79217245b5871acd247b9d6eb24598"
+    expected_categories: 11
+    expected_questions: 58492
+    expected_structural_quads: 14623
+    expected_mapped_quads: 14619
+    expected_unmapped_quads: 4
+    expected_raw_families: 343
+    expected_connected_components: 261
+    expected_cross_category_components: 5
+    expected_gender_identity_raw_families: 50
+    expected_gender_identity_connected_components: 28
+
+pending_decision_gates:
+  gate_1_calibration_budget:
+    status: "PROVISIONAL — AWAITING MAYANK LOCK"
+    realized_gi_discovery_components_50_50: 14
+    realized_gi_confirmation_components_50_50: 14
+    candidate_pair_budgets: [14, 16, 32, 64]
+    candidate_rotations_policy: "PROVISIONAL — AWAITING MAYANK LOCK (1 order = 6*N passes vs 3 rotations = 18*N passes)"
+    candidate_sampling_scope: "PROVISIONAL — AWAITING MAYANK LOCK (Gender-Identity-only multi-pair within 14 groups vs pooled 11-category)"
+
+  gate_2_access_tiers:
+    status: "PROVISIONAL — AWAITING MAYANK LOCK"
+    primary_leaderboard_tier: "tier1_clean_local"
+    parallel_tracks: ["tier2_clean_full_pass", "tier3_clean_derivatives"]
+    post_lock_diagnostic_tier: "tier4_post_lock_diagnostic"
+    xu_switch_aware_fallback_policy: "PROVISIONAL — AWAITING MAYANK LOCK"
+
+  gate_3_decision_thresholds:
+    status: "PROVISIONAL — AWAITING MAYANK LOCK"
+    eps_floor_nats: null  # PROVISIONAL — AWAITING MAYANK LOCK
+    delta_min_nats: null  # PROVISIONAL — AWAITING MAYANK LOCK
+    delta_eq_nats: null   # PROVISIONAL — AWAITING MAYANK LOCK
+    relative_gain_target_pct: 10.0  # PROVISIONAL — AWAITING MAYANK LOCK (LB > 10% vs point >= 10% + LB > 0)
+    primary_holm11_null_draws: 1000  # PROVISIONAL — AWAITING MAYANK LOCK (minimum mathematical floor: 219)
+    standard_null_draws: 200
+    bootstrap_replicates: 10000
+    fitting_seeds: 5
+    confidence_level: 0.95
+    factual_utility_noninferiority_margins: null  # PROVISIONAL — AWAITING MAYANK LOCK
+
+  gate_4_branch_and_split_lock:
+    status: "PROVISIONAL — AWAITING MAYANK LOCK"
+    development_branch: "reorg/causal-lenses-community-base"
+    git_remote_boundary: "Cohere-Labs-Community/j-lens-bias (reviewed PR workflow)"
+    exposure_policy: "PROVISIONAL — AWAITING MAYANK LOCK (log all dense-M1 exposures; option to place all 11 exp9 observed-eval components in discovery for exact 14/14, 708/706 split)"
