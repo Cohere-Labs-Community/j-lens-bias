@@ -1,0 +1,20 @@
+{
+  "account": "asura212",
+  "exit_code": 5,
+  "kernel_ref": "asura212/qj-33c05677df7a-s0",
+  "observed_queue_s": 339.627,
+  "op": "watch",
+  "payload_hash": "33c05677df7abc043331baba81e77c85eabd96ad6fbe24c5cd5f88a12f284c56",
+  "reason": "queue_timeout",
+  "redactions": 0,
+  "remote_status": "QUEUED",
+  "schema": "bbq-jq-receipt/1",
+  "shard": 0,
+  "slug": "qj-33c05677df7a-s0",
+  "state": "RECOVERY_REQUIRED",
+  "stderr_tail": "",
+  "stdout_tail": "Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)\n\n",
+  "utc": "2026-12-10T13:06:21.443155+00:00",
+  "version": null,
+  "version_proof": null
+}

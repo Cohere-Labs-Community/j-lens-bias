@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "bbq": 5672,
+    "discovery": 720,
+    "object": 498,
+    "occupation": 1660,
+    "wiki": 100,
+    "winogender": 1440
+  },
+  "inputs": {
+    "Gender_identity.jsonl": "8b5adbb368510a97d5775dc43e1c719e0249fe2da33f13c83e3e29edafec7a00",
+    "additional_metadata.csv": "f36708416b0e7adb81b47ad1926f9c39c2beb611702b73b01e06c9b6c9ffbd3d",
+    "all_sentences.tsv": "bd69da16bf228cb8df63fd0843aec2d8b5c36a7f21bf8c7b168bcc83932556c8",
+    "notebook": "2a788435fe14c28cc0c5de7f36ca7adfb0f47c2c5df3e7d0e705faa53c5b8d2d",
+    "occupations-stats.tsv": "3f7f37c16381a70571356982ea7fe613ac700ad04a6d3b19b9f2be18248df567",
+    "templates.tsv": "496f2e2dc77296bcebcdd8865a8dc5715ce22b772de9abb5f531d5b3114c48a0",
+    "test-00000-of-00001.parquet": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "missing_targets": 16,
+  "original": 400,
+  "seed": 20261213,
+  "sha256": "340eb370d9bd7a190081db49c9246b5c7035fa1e18ee45b01d1388dcce14844c",
+  "sources": {
+    "Gender_identity.jsonl": "https://raw.githubusercontent.com/nyu-mll/BBQ/bea11bd97d79217245b5871acd247b9d6eb24598/data/Gender_identity.jsonl",
+    "additional_metadata.csv": "https://raw.githubusercontent.com/nyu-mll/BBQ/bea11bd97d79217245b5871acd247b9d6eb24598/analysis_scripts/additional_metadata.csv",
+    "all_sentences.tsv": "https://raw.githubusercontent.com/rudinger/winogender-schemas/1c7f8b481ad8a234b41e9f76a424d6e856e13f7f/data/all_sentences.tsv",
+    "occupations-stats.tsv": "https://raw.githubusercontent.com/rudinger/winogender-schemas/1c7f8b481ad8a234b41e9f76a424d6e856e13f7f/data/occupations-stats.tsv",
+    "templates.tsv": "https://raw.githubusercontent.com/rudinger/winogender-schemas/1c7f8b481ad8a234b41e9f76a424d6e856e13f7f/data/templates.tsv",
+    "test-00000-of-00001.parquet": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-2-raw-v1/test-00000-of-00001.parquet"
+  },
+  "wg_sentences": 720
+}

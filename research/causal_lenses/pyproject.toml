@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causal-lenses"
+version = "0.1.0"
+description = "Causal interpretability & blind intervention prediction harness (CPU core)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2.0,<3.0",
+    "pandas>=2.2,<3.0",
+    "scipy>=1.14,<2.0",
+    "pyyaml>=6.0,<7.0",
+    "torch==2.15.0+cpu",
+]
+
+[project.optional-dependencies]
+ml = [
+    "torch==2.15.0+cpu",
+]
+
+[tool.uv]
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<9.0",
+    "ruff>=0.8,<1.0",
+]
+
+[project.scripts]
+causal-lenses = "causal_lenses.cli:main"
+
+[tool.setuptools]
+packages = [
+    "causal_lenses",
+    "causal_lenses.analysis",
+    "causal_lenses.configs",
+    "causal_lenses.datasets",
+    "causal_lenses.experiments",
+    "causal_lenses.experts",
+    "causal_lenses.infrastructure",
+    "causal_lenses.interventions",
+    "causal_lenses.lenses",
+    "causal_lenses.models",
+    "causal_lenses.neurons",
+    "causal_lenses.predictors",
+    "causal_lenses.scripts",
+]
+
+[tool.setuptools.package-dir]
+causal_lenses = "."
+
+[tool.setuptools.package-data]
+"causal_lenses.configs" = ["*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["causal_lenses"]

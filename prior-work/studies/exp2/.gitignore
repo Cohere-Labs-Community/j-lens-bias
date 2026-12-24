@@ -1,0 +1,5 @@
+# run outputs, caches and downloads stay out of git
+runs/
+__pycache__/
+.pytest_cache/
+SOURCE_COMMIT

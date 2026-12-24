@@ -1,0 +1,31 @@
+[project]
+name = "j-lens-tpu"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch==2.15.0+cpu",
+    "torch-tpu==0.3.0",
+    "libtpu==0.0.54",
+    "transformers==5.27.1",
+    "accelerate>=1.10",
+    "huggingface-hub>=2.4",
+    "safetensors>=0.8",
+    "tiktoken",
+    "pillow",
+    "einops",
+    "xgrammar>=0.2.9",
+]
+
+[tool.uv]
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[dependency-groups]
+analysis = ["numpy==2.5.5", "pyarrow>=18", "matplotlib>=3.10", "pytest>=8", "pandas>=2.2", "ruff>=0.11"]

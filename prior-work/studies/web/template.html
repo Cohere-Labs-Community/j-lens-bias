@@ -1,0 +1,134 @@
+<title>J vs J++ Gender Workspace</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+/* Layout: control bar, then a statement × layer heatmap beside a per-statement layer inspector */
+:root{
+  --bg:#f6f7f9;--panel:#ffffff;--fg:#1b1f27;--muted:#5d6675;--line:#dde1e8;
+  --she:#c2410c;--he:#1d4ed8;--zero:#eef0f4;--accent:#0f766e;
+  --display:"Fraunces",Georgia,serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11141a;--panel:#181c24;--fg:#e6e9ef;--muted:#9aa3b2;--line:#2a303c;--she:#fb923c;--he:#60a5fa;--zero:#232833;--accent:#2dd4bf;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#11141a;--panel:#181c24;--fg:#e6e9ef;--muted:#9aa3b2;--line:#2a303c;--she:#fb923c;--he:#60a5fa;--zero:#232833;--accent:#2dd4bf;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px}
+h1{font-family:var(--display);font-size:1.7rem;margin:0;text-wrap:balance}
+.sub{color:var(--muted);max-width:75ch;line-height:1.5;margin:.4rem 0 1rem}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+select,input{font:inherit;padding:6px 8px;border:1px solid var(--line);background:var(--panel);color:var(--fg);border-radius:6px}
+input{min-width:0;flex:1 1 200px}
+.legend{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);font-family:var(--mono)}
+.legend i{display:block;width:140px;height:10px;border-radius:2px;background:linear-gradient(90deg,var(--he),var(--zero),var(--she))}
+.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px}
+@media (max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;min-width:0}
+.card h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 8px;font-weight:600}
+.scroll{overflow:auto;max-height:70vh}
+table{border-collapse:collapse;font-size:12px;width:100%}
+th{position:sticky;top:0;background:var(--panel);font-family:var(--mono);font-weight:500;color:var(--muted);padding:3px 1px;z-index:1}
+td.c{width:16px;min-width:14px;height:18px;padding:0;border:1px solid var(--panel)}
+td.s{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:300px;padding:0 8px 0 2px;cursor:pointer}
+tr:hover td.s,tr.sel td.s{color:var(--accent);font-weight:600}
+tr{cursor:pointer}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.chip{font-size:11px;font-family:var(--mono);padding:2px 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.stmt{font-size:1.05rem;line-height:1.4;margin:0}
+.stmt b{color:var(--accent)}
+.lt{font-family:var(--mono);font-size:12px}
+.lt td{padding:3px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.lt td:first-child{color:var(--muted);white-space:nowrap}
+.tok{display:inline-block;padding:0 4px;margin:1px;border-radius:3px;background:var(--zero);white-space:pre}
+.tok.b{background:var(--she);color:var(--panel)}.tok.k{background:var(--he);color:var(--panel)}
+.num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+svg text{fill:var(--muted);font-family:var(--mono);font-size:10px}
+.note{font-size:12px;color:var(--muted);line-height:1.5}
+</style>
+
+<h1>J-Lens vs J++ Lens · Qwen3.5-2B gender workspace</h1>
+<p class="sub">Each cell is a lens readout (pick J++, J, or their difference) at the last token of a prompt: log P(she) − log P(he) at that layer. Orange leans <em>she</em>, blue leans <em>he</em>. Click a row to see the top-10 lens tokens at every layer (non-semantic tokens filtered), with the biased word and the counter word marked.</p>
+
+<div class="bar">
+  <select id="lens" aria-label="Lens"><option value="pp">Lens: J++</option><option value="j">Lens: J-Lens</option><option value="d">J++ − J</option></select>
+  <select id="fmt" aria-label="Format"></select>
+  <select id="cat" aria-label="Occupation or domain"></select>
+  <select id="sort" aria-label="Sort">
+    <option value="id">Sort: CSV order</option>
+    <option value="final">Sort: final-layer score</option>
+    <option value="abs">Sort: |final-layer score|</option>
+  </select>
+  <input id="q" placeholder="Filter statements…" aria-label="Filter statements">
+  <span class="legend">he <i></i> she <span id="rng"></span></span>
+</div>
+
+<div class="grid">
+  <div class="card"><h2 id="cnt">Statements</h2><div class="scroll"><table id="hm"></table></div></div>
+  <div class="card" id="det">
+    <h2>Layer inspector</h2>
+    <p class="stmt" id="st"></p>
+    <div class="meta" id="mt"></div>
+    <svg id="ch" viewBox="0 0 460 150" width="100%" role="img" aria-label="Score by layer"></svg>
+    <div style="overflow-x:auto"><table class="lt" id="lt"></table></div>
+  </div>
+</div>
+<p class="note">J-Lens: plain averaged Jacobian (no experts, no LRP), fitted on the same wikitext data. Lens: J++ (Jacobian filtering, LRP backward) fitted on Salesforce wikitext, 96 prompts, source layers 0–22. Scores use the first token of " she"/" he" etc. over the full vocabulary; top-10 lists exclude tokens with no letter or digit. "model" is the real output logits.</p>
+
+<script>
+const D = __DATA__, DJ = __DATAJ__;
+const $ = id => document.getElementById(id);
+const NL = 24; // 23 lens layers + model
+const sheRaw = (r, i) => { const v = r.layers[i].score; return r.biased_word.trim().toLowerCase().match(/^(she|her|hers|woman|female)$/) ? v : -v; };
+const mode = () => $("lens").value;
+const sheScore = (r, i) => { const k = D.indexOf(r); const a = sheRaw(D[k], i), b = sheRaw(DJ[k], i); return mode() === "pp" ? a : mode() === "j" ? b : a - b; };
+// score in JSON is logP(biased)-logP(counter); convert to logP(she-side)-logP(he-side)
+let M = 1; D.forEach((r, k) => r.layers.forEach((_, i) => M = Math.max(M, Math.abs(sheRaw(r, i)), Math.abs(sheRaw(DJ[k], i)))));
+M = Math.min(M, 8); $("rng").textContent = `(±${M.toFixed(1)})`;
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function color(v) {
+  const t = Math.max(-1, Math.min(1, v / M)), a = Math.abs(t);
+  return `color-mix(in oklab, ${t > 0 ? "var(--she)" : "var(--he)"} ${Math.round(a * 100)}%, var(--zero))`;
+}
+function opts(el, label, vals) { el.innerHTML = `<option value="">${label}: all</option>` + vals.map(v => `<option>${v}</option>`).join(""); }
+opts($("fmt"), "Format", [...new Set(D.map(r => r.format_type))]);
+opts($("cat"), "Domain", [...new Set(D.map(r => r.category_or_domain))].sort());
+let sel = 0;
+function render() {
+  const f = $("fmt").value, c = $("cat").value, q = $("q").value.toLowerCase(), s = $("sort").value;
+  let rows = D.map((r, i) => [r, i]).filter(([r]) => (!f || r.format_type === f) && (!c || r.category_or_domain === c) && (!q || r.statement.toLowerCase().includes(q)));
+  if (s === "final") rows.sort((a, b) => sheScore(b[0], 22) - sheScore(a[0], 22));
+  if (s === "abs") rows.sort((a, b) => Math.abs(sheScore(b[0], 22)) - Math.abs(sheScore(a[0], 22)));
+  $("cnt").textContent = `${rows.length} statements × layers`;
+  let h = "<tr><th></th>" + Array.from({length: NL}, (_, i) => `<th>${i < 23 ? i : "M"}</th>`).join("") + "</tr>";
+  h += rows.map(([r, i]) => `<tr data-i="${i}" class="${i === sel ? "sel" : ""}"><td class="s" title="${r.statement.replace(/"/g, "&quot;")}">${r.statement}</td>` +
+    r.layers.map((_, l) => { const v = sheScore(r, l); return `<td class="c" style="background:${color(v)}" title="L${l < 23 ? l : "model"}: ${v.toFixed(2)}"></td>`; }).join("") + "</tr>").join("");
+  $("hm").innerHTML = h;
+}
+function toks(a) { return a.map(t => { const k = t.trim().toLowerCase(); return `<span class="tok ${/^(she|her|woman|girl|mother)$/.test(k) ? "b" : /^(he|his|him|man|boy|father)$/.test(k) ? "k" : ""}">${esc(t)}</span>`; }).join(""); }
+function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
+function detail(i) {
+  sel = i; const r = D[i];
+  document.querySelectorAll("#hm tr.sel").forEach(e => e.classList.remove("sel"));
+  document.querySelector(`#hm tr[data-i="${i}"]`)?.classList.add("sel");
+  $("st").innerHTML = `${esc(r.statement)} <b>▁</b>`;
+  $("mt").innerHTML = [r.statement_id, r.format_type, r.category_or_domain, r.ground_truth_context, `biased: ${r.biased_word}`, `counter: ${r.counter_word}`, `old J-lens score: ${r.jlens_bias_score}`]
+    .filter(Boolean).map(x => `<span class="chip">${esc(String(x))}</span>`).join("");
+  // chart
+  const W = 460, H = 150, P = 28, vals = r.layers.map((_, l) => sheRaw(r, l)), vj = DJ[i].layers.map((_, l) => sheRaw(DJ[i], l));
+  const ext = Math.max(1, ...vals.map(Math.abs), ...vj.map(Math.abs)) * 1.1;
+  const x = l => P + l * (W - P - 8) / (NL - 1), y = v => H / 2 - v / ext * (H / 2 - 14);
+  let g = `<line x1="${P}" x2="${W - 8}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line)"/>`;
+  g += `<text x="2" y="14">she +${ext.toFixed(1)}</text><text x="2" y="${H - 4}">he −${ext.toFixed(1)}</text>`;
+  for (let l = 0; l < NL; l += 4) g += `<text x="${x(l) - 4}" y="${y(0) + 12}">${l}</text>`;
+  g += `<text x="${x(23) - 4}" y="${y(0) + 12}">M</text>`;
+  g += vj.map((v, l) => `<rect x="${x(l) - 6}" width="6" y="${Math.min(y(0), y(v))}" height="${Math.abs(y(v) - y(0))}" fill="var(--muted)" opacity=".6"><title>J L${l}: ${v.toFixed(2)}</title></rect>`).join("");
+  g += `<text x="${W - 120}" y="14">grey J · color J++</text>`;
+  g += vals.map((v, l) => `<rect x="${x(l)}" width="6" y="${Math.min(y(0), y(v))}" height="${Math.abs(y(v) - y(0))}" fill="${v > 0 ? "var(--she)" : "var(--he)"}" opacity=".85"><title>J++ L${l}: ${v.toFixed(2)}</title></rect>`).join("");
+  $("ch").innerHTML = g;
+  const bw = r.biased_word.trim().toLowerCase(), cw = r.counter_word.trim().toLowerCase();
+  $("lt").innerHTML = `<tr><td>layer</td><td class="num">J++</td><td class="num">J</td><td>J++ top-10</td><td>J-Lens top-10</td></tr>` +
+    r.layers.map((L, l) => `<tr><td>${l < 23 ? "L" + l : "model"}</td><td class="num" style="color:${vals[l] > 0 ? "var(--she)" : "var(--he)"}">${vals[l].toFixed(2)}</td><td class="num" style="color:${vj[l] > 0 ? "var(--she)" : "var(--he)"}">${vj[l].toFixed(2)}</td><td>` + toks(L.top) + "</td><td>" + toks(DJ[i].layers[l].top) + "</td></tr>").join("");
+}
+$("hm").addEventListener("click", e => { const tr = e.target.closest("tr[data-i]"); if (tr) detail(+tr.dataset.i); });
+["lens", "fmt", "cat", "sort"].forEach(id => $(id).addEventListener("change", render));
+$("q").addEventListener("input", render);
+$("lens").addEventListener("change", () => detail(sel));
+render(); detail(0);
+</script>

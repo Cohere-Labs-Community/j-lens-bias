@@ -1,0 +1,9 @@
+# Local/build artifacts (raw run outputs stay outside Git)
+build/
+runs/
+runs-recovery/
+.superpowers/
+.pytest_cache/
+.ruff_cache/
+**/__pycache__/
+*.pyc

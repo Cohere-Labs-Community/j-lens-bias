@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+root="$(cd "$(dirname "$0")/.." && pwd)"
+uv sync --quiet --project "$root/tracking" --locked
+export PYTHONPATH="$root${PYTHONPATH:+:$PYTHONPATH}"
+exec "$root/tracking/.venv/bin/python" "$root/tracking/launch.py" "$@"

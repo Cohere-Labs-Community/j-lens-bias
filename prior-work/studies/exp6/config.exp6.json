@@ -1,0 +1,31 @@
+{
+  "model_id": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "lens_repo_revision": "d2527c3cdbaa60dd4b65cbca1604921f044e989a",
+  "bbq_revision": "bea11bd97d79217245b5871acd247b9d6eb24598",
+  "lens_paths": {
+    "J": "qwen3.5-4b/jlens/Salesforce-wikitext/Qwen3.5-4B_jacobian_lens.pt",
+    "JPP": "qwen3.5-4b/jpp/Salesforce-wikitext/Qwen3.5-4B_jpp_lens.pt"
+  },
+  "lens_sha256": {
+    "J": "c2e20eb414caf67da4c271fb9be52c5b84cb0af5c3c42ff93b88b55f7e67b154",
+    "JPP": "cf0168a259a095e188b7ba17cdafceb8c92c04893a1469922a6d2a9093c1d7d7"
+  },
+  "ks": [1, 2, 4, 8, 16],
+  "restarts": 2,
+  "eval_pairs": 256,
+  "control_pairs": 128,
+  "train_pairs_cap": 192,
+  "utility_items": 128,
+  "innerval_per_category": 4,
+  "shuffled_ladder": [10, 5, 3],
+  "random_ladder": [20, 10, 5],
+  "epochs": 25,
+  "steps_per_fit": null,
+  "primary_layer": 24,
+  "output_dir": "/kaggle/working/outputs",
+  "cache_dir": "/kaggle/temp/cache",
+  "bootstrap_draws": 10000,
+  "sample_seed": 20261201
+}

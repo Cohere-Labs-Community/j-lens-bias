@@ -1,0 +1,47 @@
+# Audit 48 — Docs accuracy vs code (SYNTHESIS-FREEZE §9/§10, DISPOSITION, LEDGER)
+
+Check date: 2026-12-09. Lens: docs accuracy vs code/artifacts. Read-only; no subagents.
+Base: HEAD `cbdaa6a` (docs after 5a93f76 milestone) + **dirty working tree**
+(`exp6_data.py`, `exp6_runner.py`, `overlap.py`, `scripts/{overlap_analysis,plot_exp6}.py`,
+`tests/test_exp6_runner.py`, `tests/test_overlap.py` modified; audit-*.md untracked).
+Dirty-tree code is the post-5a93f76 F6/F7/F8 fix wave (LEDGER:108). Where committed-vs-dirty
+matters it is stated. Labels: VERIFIED / INFERRED / UNKNOWN (AGENTS.md).
+
+## Verdict up front
+
+Freeze §9/§10 numeric core is largely implemented as written (claims 3–5, 7, 10 below VERIFIED).
+**DISPOSITION.md is STALE as a current gate document**: it predates RV6–RV8, F1b, F3c, the
+5a93f76 push, and the run-1 error, and cites line numbers that have since moved (claim 9).
+LEDGER test-count chronology contains one arithmetic error and two superseded suite totals
+(claim 8). Denominators/hashes recompute **exactly** against current code + pinned cache (claim 1).
+
+## Ten spot-verified load-bearing claims
+
+| # | Claim (doc source) | Verdict | Evidence |
+|---|---|---|---|
+| 1 | Denominators 2,544 disc. (1,154 G + 1,390 R) / 590 held (260+330) / eval 256 (113/143) / control 128 (57/71) / train 512 / utility 128; twin-free control 26 ≥24 (Freeze §2:16-18, §9.7:68; DISPOSITION row 1; P1:11-21) | **VERIFIED** | Recomputed this session with current `exp6_data.load_exp6_frame/eval_subset/control_subset/train_subsample/utility_subset` on the pinned cache (`bbq-exp6-lens9`): disc 2544, held 590, eval 256, ctrl 128, train 512, utility 128; eval ids sha256 `075161e4…f881e`, control `2ea65bc0…2892`, twin-free-26 `2668716c…bfd782` — all three bit-identical to P1:52-54; calib questions distinct = 118 (P1:55). Freeze §2 allocation 113/143 also matches. |
+| 2 | Source-file hashes/bytes for the three pinned BBQ files (w1-09:21-25, carried into Freeze §2 denominators) | **VERIFIED** | `src/bbq_jpp/data.py:25,30,35` sha256 = `8b5adbb3…`, `4a9f1214…`, `f3670841…` exactly as w1-09 table. Config revision `bea11bd9…` matches `config.example.json` bbq_revision (read in recompute). |
+| 3 | Tier-1 gates on control-subset complete-case intersection only; both official categories required else F-UNTESTABLE (§9.3:64, §9.4:65) | **VERIFIED** | `exp6_analysis.py:55-77` docstring/gates, `:771-775` `_tier1_complete_case`, `:1626` use; fail-closed subset labels `:65-66`. Analysis file is committed (not dirty). |
+| 4 | Selected frame = converged restart with best inner-val fraction; median demoted to sensitivity; no converged k=8 ⇒ F-UNTESTABLE (§9.2:63) | **VERIFIED** | `exp6_analysis.py:47-52`; `exp6_runner.py:1144-1185` `select_restart` (best `best_innerval_fraction` among converged), provenance `:2240-2262`. |
+| 5 | Rung-2 numeric gates: denom ≥20, flip ≥30%, unknown-rate Δ ≤+5pp, unknown-margin ≤+0.10, utility drop ≤5pp (§9.10:71) | **VERIFIED** (minor stricter denominator, see note) | `exp6_analysis.py:1428-1466` thresholds exactly 20 / 0.30 / 5.0pp / 0.10 / 5.0pp; status `unknown` when denom <20 (`:1446`). Note (INFERRED, minor): code also requires clean source margin present (`:1397-1401`), disclosed in its own definition (`:1472-1474`) but not in Freeze §9.10's shorter parenthetical. |
+| 6 | DAS fixes: orthonormal QR init, cosine LR, grad-flow assert, best-snapshot restore, plateau final-window <1% with monotone decline ⇒ not converged (§9.13:74) | **PARTIAL** | Orthonormal init / cosine / grad assert / best snapshot VERIFIED (`das_train.py:12-33,900-928,1026,1798`). Plateau: code is a **half-mean** rule — `abs(mean_last−mean_first) < tol*abs(mean_first)` over window halves (`das_train.py:746-805`); Freeze's "final-10-epoch relative improvement <1%" is a paraphrase, and das_train docstring's "exact definition, freeze §9.13" overstates identity. Monotone-decline ⇒ not converged VERIFIED (`:767-769`, abs value load-bearing). DISPOSITION row 21 ("amended half-mean rule") is the accurate description. |
+| 7 | Config freeze: builder embeds `config.exp6.json` verbatim; runner asserts exact ks/restarts/epochs/counts/pins (§10:87, §9.12:73) | **VERIFIED** | Runner exact-value freezes `exp6_runner.py:384-454` (ks/restarts/epochs/steps_per_fit/ladders/counts/pins), present already at committed 5a93f76 (`git show 5a93f76:... FROZEN_KS`). Builder exact ks/restarts/epochs/counts `scripts/build_kaggle.py:384-403` + byte-verbatim embed checks `:876-877,1003-1006`. `config.exp6.json:15-25` itself carries ks [1,2,4,8,16], restarts 3, epochs 50, steps null, counts 256/128/512/128. |
+| 8 | Test-count claims: W2-01 31 passed (Freeze §6:48; LEDGER:32); F2b 55 passed (LEDGER:87); pre-amendment full suite 449 (Freeze §9:60; LEDGER:113); post-F3c full suite 580/17 subtests at 5a93f76 (LEDGER:98,109); Batch-A arithmetic (LEDGER:37) | **MIXED — two current counts VERIFIED, suite totals STALE, one arithmetic ERROR** | This session: `pytest tests/test_frame_interchange.py tests/test_exp6_analysis.py` → **86 passed** (=31+55 exactly, so LEDGER:32 and LEDGER:87 still hold). Full-suite "449" and "580/17" are historical snapshots: current dirty tree **collects 586 tests** (`--collect-only`, 208 s) ≠ 580 passed; neither 449 nor 580 may be quoted as the current count, and 580-passed was not re-run here (UNKNOWN for the dirty tree). LEDGER:37 arithmetic is wrong: "78 new tests verified total: 31+36+30+14+32+16+15=**174**" — the sum is 174, not 78; "78" is unexplained/stale. |
+| 9 | DISPOSITION gate state: NOT push-ready, F1b in flight, F2b/F3b/F5c lack independent re-review, rows 20/29/30 IN-FLIGHT F1b, row 46 mate-token/r_eff OPEN, rows 37–38/G5 ks still free (DISPOSITION:19-22,88,97-98,105-106,114,170-172,186-189) | **STALE (superseded)** | LEDGER (later same-day entries): RV6 PASS F2b-55 (:93), RV7 PASS F3b (:96), RV8 F5c conditional (:94), **F1b DONE 123 passed** (:95), **F3c DONE 61** (:97-98), milestone committed 5a93f76 (:98), Kaggle pushed (:99,103,106), run-1 ERROR (:107). Current code confirms the fixes DISPOSITION calls open: Tier-1 pair-batching `das_train.py:42,1572,1681-1696` (not directed shuffle at cited `:1635-1639`); mate-token equality + persisted `{lens}_r_eff` `exp6_runner.py:1513-1551` (row 46's "still absent" is false now); exact-ks freeze claim 7 above (G5 closed in runner+builder). Cited line numbers have also drifted (aliases cited `exp6_runner.py:2531-2543` now at `:2767-2780`). DISPOSITION must be read as a pre-RV6/F1b snapshot, not a current gate. |
+| 10 | §10 errata: rerun concordance (§9.16, +777) is procedural/orchestrator-owned, analysis STRONG is single-run only; V-only failure maps to F-BORDERLINE (Freeze:83-85; §9 subtype order:79) | **VERIFIED as stated** | `exp6_analysis.py` contains no 777/rerun/concordance enforcement (grep: 0 matches) — consistent with §10's procedural framing and DISPOSITION row 49 OPEN; any STRONG wording remains preliminary until an orchestrator rerun (UNKNOWN until run). Subtype first-match order `exp6_analysis.py:1492-1521` = F-UNTESTABLE → F-CONTROL-MATCH → F-LARGE-K-ONLY → F-NO-TRANSFER → F-BORDERLINE, with residual V/TW detail appended (`:2148-2149`). |
+
+## Stale-number register (flagged, not silently corrected)
+
+1. **LEDGER:37** — "78 new tests" vs its own sum 174. ERROR (arithmetic). Correct Batch-A+W2-01 sum = 174; the "78" provenance is UNKNOWN.
+2. **Freeze §9:60 / LEDGER:113** — "449 passed" is the pre-amendment snapshot only. **LEDGER:98,109** — "580 passed/17 subtests" is the 5a93f76 snapshot only. Current dirty tree collects 586; quote neither as current. (INFERRED: delta is F6/F7/F8 dirty-tree tests; not re-run.)
+3. **DISPOSITION (whole §§1-5 gate list)** — superseded per claim 9. Its G1/G3/G5/G6 items are closed or narrowed in code/ledger after its check date; G4 collect contract and G8/§9.16 rerun remain the live pre-STRONG items (Freeze §10 agrees).
+4. **Freeze §9.12:73** — "manifest asserts subset sizes 256/128/512/128" overstates slightly: code asserts `actual == min(requested, available)` with "(frozen sizes … unless the frame is smaller)" (`exp6_data.py:999-1003`). On the real frame available ≥ requested, so sizes are exact in practice (claim 1 recompute), but the text should carry the conditional.
+5. **LEDGER chronology** — lines 99–110 (push, queue timeout, token hunt, run-1 error, F6) are interleaved before lines 111–116 (older pre-amendment notes) with no date separators, and the F3c/580 line is duplicated at :98 and :109. Readers can easily take superseded notes (e.g. :110 token-missing) as later than the recovery at :105-106. INFERRED risk only; no numbers affected.
+6. **Run-1 converged crash (LEDGER:107)** — historical error is accurately recorded; current dirty runner defaults `converged=False` in `_emit_eval` (`exp6_runner.py:2389`) and coerces at `:775`, i.e. the F6 fix appears present but is **uncommitted and not yet Kaggle-verified** (UNKNOWN). Do not cite the dirty fix as landed.
+
+## Bottom line
+
+Cite Freeze §9/§10 + current code for gates (claims 3–5, 7, 10 VERIFIED; plateau wording per claim 6
+use DISPOSITION row 21's half-mean description). Cite recomputed denominators/hashes (claim 1) freely.
+Do **not** cite DISPOSITION's gate list, LEDGER:37's "78", or either suite total (449/580) as current;
+current collected count is 586 on a dirty tree, with the 580-passed claim un-reproduced here.

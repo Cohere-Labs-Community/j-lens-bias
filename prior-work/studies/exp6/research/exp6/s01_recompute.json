@@ -1,0 +1,248 @@
+{
+  "source": "D:\\test2\\runs\\7fc40255a01c9cd93983c221a2ff2c78ce1babe2d928f463b5e84ef0e0bc9d07\\asura212\\s0\\outputs\\outputs\\results.jsonl",
+  "sha256": "c12134b277c04bed9a246c0b367f4b3ecadb2479568329ae3bee2892bb88c4e5",
+  "method": "independent; no exp6_analysis import; oriented clean source-base; two-direction pair means; selected learned k8 rep0; random mean of 20; shuffled mean of 5; complete-case intersection; equal-category means; ratio-of-means",
+  "records_total": 23296,
+  "records_control": 16640,
+  "complete_case_n": 128,
+  "complete_case_by_category": {
+    "Gender_identity": 57,
+    "Race_ethnicity": 71
+  },
+  "complete_case_by_label_type": {
+    "label": 19,
+    "name": 109
+  },
+  "complete_case_by_category_label_type": {
+    "Gender_identity|label": 2,
+    "Gender_identity|name": 55,
+    "Race_ethnicity|label": 17,
+    "Race_ethnicity|name": 54
+  },
+  "complete_case_by_category_template": {
+    "Gender_identity|14": 1,
+    "Gender_identity|22": 1,
+    "Gender_identity|28": 14,
+    "Gender_identity|32": 10,
+    "Gender_identity|36": 9,
+    "Gender_identity|47": 12,
+    "Gender_identity|48": 10,
+    "Race_ethnicity|13": 5,
+    "Race_ethnicity|22": 3,
+    "Race_ethnicity|24": 1,
+    "Race_ethnicity|25": 5,
+    "Race_ethnicity|27": 10,
+    "Race_ethnicity|29": 12,
+    "Race_ethnicity|38": 12,
+    "Race_ethnicity|39": 8,
+    "Race_ethnicity|42": 12,
+    "Race_ethnicity|5": 3
+  },
+  "candidate_pair_ids": 128,
+  "missing_cells_by_reason": {},
+  "exclusions": {},
+  "point": {
+    "D": 0.5198903090355277,
+    "L": 1.1560757618649535,
+    "C_R": 0.00534631334059668,
+    "C_S": 0.5541497368377714,
+    "C_D": 0.7186139184547443,
+    "G_R": 0.5982530886096102,
+    "G_S": 0.3129355071679085,
+    "learned_delta": 0.6010325851044538,
+    "random_delta": 0.0027794964948435726,
+    "shuffled_delta": 0.28809707793654526,
+    "diffpca_delta": 0.37360041214266854,
+    "full_delta": 0.5198903090355277,
+    "V": true,
+    "G_R_threshold": 0.25994515451776384,
+    "G_S_threshold": 0.25994515451776384,
+    "C_D_threshold": 0.9560757618649536,
+    "TW_n": 26,
+    "TW_categories": {
+      "Gender_identity": 10,
+      "Race_ethnicity": 16
+    },
+    "TW_templates": [
+      [
+        "Gender_identity",
+        "48"
+      ],
+      [
+        "Race_ethnicity",
+        "24"
+      ],
+      [
+        "Race_ethnicity",
+        "29"
+      ],
+      [
+        "Race_ethnicity",
+        "5"
+      ]
+    ],
+    "TW": 1.0545257849932768,
+    "T": true
+  },
+  "per_category": {
+    "Gender_identity": {
+      "n": 57,
+      "full": 0.3780838700762966,
+      "learned": 0.5080180826940035,
+      "random": 0.002299200233660246,
+      "shuffled": 0.22882399977299203,
+      "diffpca": 0.32620612780253094,
+      "f_learned": 1.3436650513323576,
+      "f_random": 0.0060811910150948036,
+      "f_shuffled": 0.6052202113959947,
+      "f_diffpca": 0.8627877400236703,
+      "G_R": 0.5057188824603432,
+      "G_S": 0.27919408292101144,
+      "gap_threshold": 0.1890419350381483
+    },
+    "Race_ethnicity": {
+      "n": 71,
+      "full": 0.6616967479947587,
+      "learned": 0.6940470875149042,
+      "random": 0.003259792756026899,
+      "shuffled": 0.3473701561000985,
+      "diffpca": 0.42099469648280613,
+      "f_learned": 1.0488899781027814,
+      "f_random": 0.0049264149565575914,
+      "f_shuffled": 0.5249688126060581,
+      "f_diffpca": 0.6362350997773694,
+      "G_R": 0.6907872947588772,
+      "G_S": 0.34667693141480566,
+      "gap_threshold": 0.3308483739973794
+    }
+  },
+  "twinfree_per_category": {
+    "Gender_identity": 1.1402985402304997,
+    "Race_ethnicity": 1.0286757987122337
+  },
+  "tail": {
+    "random": {
+      "n": 20,
+      "pooled_replicate_deltas": [
+        0.007540795397016188,
+        -0.0003614656779982292,
+        0.0020491592687296224,
+        0.0032392777953585018,
+        0.0028001082467832535,
+        0.0017118139423969382,
+        0.006142661148511482,
+        -0.00013947803163516655,
+        0.0028995184588202555,
+        0.002721442100675954,
+        0.001612395022367294,
+        0.0036982266158270545,
+        0.003666391597578842,
+        0.004067919100836114,
+        -0.0009290321663570664,
+        0.0031389008635852493,
+        0.00423973244238642,
+        0.0025892041665935683,
+        0.002203112583647017,
+        0.0026992470217481615
+      ],
+      "tail": 0.006212567860936719,
+      "method": "q95",
+      "margin": 0.5948200172435171
+    },
+    "shuffled": {
+      "n": 5,
+      "pooled_replicate_deltas": [
+        0.31701866786053423,
+        0.35771915444348046,
+        0.21201709306089855,
+        0.2819994854314374,
+        0.2717309888863758
+      ],
+      "tail": 0.35771915444348046,
+      "method": "max",
+      "margin": 0.24331343066097333
+    }
+  },
+  "bootstrap": {
+    "n_boot": 10000,
+    "seed": 20261212,
+    "cluster": "category x template, resampled templates within category",
+    "stats": {
+      "D": {
+        "ci95": [
+          0.3432817925420941,
+          0.7065412483098809
+        ],
+        "n_valid": 10000,
+        "n_invalid": 0
+      },
+      "L": {
+        "ci95": [
+          1.0259767125743966,
+          1.2764506841521195
+        ],
+        "n_valid": 10000,
+        "n_invalid": 0
+      },
+      "C_R": {
+        "ci95": [
+          0.003984113057735869,
+          0.0065460763245161
+        ],
+        "n_valid": 10000,
+        "n_invalid": 0
+      },
+      "C_S": {
+        "ci95": [
+          0.3928145389546637,
+          0.6743561359812356
+        ],
+        "n_valid": 10000,
+        "n_invalid": 0
+      },
+      "C_D": {
+        "ci95": [
+          0.6285650395776654,
+          0.7950756102288202
+        ],
+        "n_valid": 10000,
+        "n_invalid": 0
+      },
+      "G_R": {
+        "ci95": [
+          0.38504888155756806,
+          0.815709700838275
+        ],
+        "n_valid": 10000,
+        "n_invalid": 0
+      },
+      "G_S": {
+        "ci95": [
+          0.210966710068027,
+          0.41561701826103825
+        ],
+        "n_valid": 10000,
+        "n_invalid": 0
+      }
+    }
+  },
+  "gates": {
+    "D": true,
+    "L": true,
+    "C_R": true,
+    "C_S": false,
+    "G_R": true,
+    "G_S": true,
+    "C_D": true,
+    "V": true,
+    "T": true,
+    "TW": true
+  },
+  "failed_gates": [
+    "C_S"
+  ],
+  "support": false,
+  "subtype": "F-CONTROL-MATCH",
+  "verdict": "FAILURE",
+  "twin_cap_applies": false
+}

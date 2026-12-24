@@ -1,0 +1,4 @@
+measure,mean,lo,hi,excludes 0
+generated: P(names target | neg) - P(names target | non-neg)  [gate A],0.10772727272727273,0.03180681818181818,0.1918181818181818,True
+"first-token margin, polarity-dependent part (nats)  [secondary]",0.12599432093175975,0.056578127941963346,0.20441121746904464,True
+"first-token margin, prior part (nats)",0.1253693142126907,-0.01043395558846268,0.24925141493976105,False

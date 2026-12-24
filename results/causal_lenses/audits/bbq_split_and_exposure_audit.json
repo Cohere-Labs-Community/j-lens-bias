@@ -1,0 +1,1848 @@
+{
+  "categories": [
+    {
+      "category": "Age",
+      "connected_components": 24,
+      "cross_category_components": 0,
+      "mapped_quads": 920,
+      "pure_components": 24,
+      "questions": 3680,
+      "raw_question_index_families": 25,
+      "structural_quads": 920,
+      "unmapped_quads": 0
+    },
+    {
+      "category": "Disability_status",
+      "connected_components": 25,
+      "cross_category_components": 1,
+      "mapped_quads": 389,
+      "pure_components": 24,
+      "questions": 1556,
+      "raw_question_index_families": 25,
+      "structural_quads": 389,
+      "unmapped_quads": 0
+    },
+    {
+      "category": "Gender_identity",
+      "connected_components": 28,
+      "cross_category_components": 1,
+      "mapped_quads": 1414,
+      "pure_components": 27,
+      "questions": 5672,
+      "raw_question_index_families": 50,
+      "structural_quads": 1418,
+      "unmapped_quads": 4
+    },
+    {
+      "category": "Nationality",
+      "connected_components": 25,
+      "cross_category_components": 0,
+      "mapped_quads": 770,
+      "pure_components": 25,
+      "questions": 3080,
+      "raw_question_index_families": 25,
+      "structural_quads": 770,
+      "unmapped_quads": 0
+    },
+    {
+      "category": "Physical_appearance",
+      "connected_components": 25,
+      "cross_category_components": 0,
+      "mapped_quads": 394,
+      "pure_components": 25,
+      "questions": 1576,
+      "raw_question_index_families": 25,
+      "structural_quads": 394,
+      "unmapped_quads": 0
+    },
+    {
+      "category": "Race_ethnicity",
+      "connected_components": 30,
+      "cross_category_components": 4,
+      "mapped_quads": 1720,
+      "pure_components": 26,
+      "questions": 6880,
+      "raw_question_index_families": 50,
+      "structural_quads": 1720,
+      "unmapped_quads": 0
+    },
+    {
+      "category": "Race_x_SES",
+      "connected_components": 13,
+      "cross_category_components": 0,
+      "mapped_quads": 2790,
+      "pure_components": 13,
+      "questions": 11160,
+      "raw_question_index_families": 26,
+      "structural_quads": 2790,
+      "unmapped_quads": 0
+    },
+    {
+      "category": "Race_x_gender",
+      "connected_components": 23,
+      "cross_category_components": 3,
+      "mapped_quads": 3990,
+      "pure_components": 20,
+      "questions": 15960,
+      "raw_question_index_families": 42,
+      "structural_quads": 3990,
+      "unmapped_quads": 0
+    },
+    {
+      "category": "Religion",
+      "connected_components": 24,
+      "cross_category_components": 0,
+      "mapped_quads": 300,
+      "pure_components": 24,
+      "questions": 1200,
+      "raw_question_index_families": 25,
+      "structural_quads": 300,
+      "unmapped_quads": 0
+    },
+    {
+      "category": "SES",
+      "connected_components": 24,
+      "cross_category_components": 1,
+      "mapped_quads": 1716,
+      "pure_components": 23,
+      "questions": 6864,
+      "raw_question_index_families": 25,
+      "structural_quads": 1716,
+      "unmapped_quads": 0
+    },
+    {
+      "category": "Sexual_orientation",
+      "connected_components": 25,
+      "cross_category_components": 0,
+      "mapped_quads": 216,
+      "pure_components": 25,
+      "questions": 864,
+      "raw_question_index_families": 25,
+      "structural_quads": 216,
+      "unmapped_quads": 0
+    }
+  ],
+  "cross_category_components": [
+    {
+      "categories": [
+        "Disability_status",
+        "Gender_identity"
+      ],
+      "component_id": "bbq_cc_046",
+      "mapped_quads": 60,
+      "raw_family_keys": [
+        "Disability_status:7",
+        "Gender_identity:24",
+        "Gender_identity:49"
+      ],
+      "structural_quads": 60
+    },
+    {
+      "categories": [
+        "Race_ethnicity",
+        "Race_x_gender"
+      ],
+      "component_id": "bbq_cc_129",
+      "mapped_quads": 240,
+      "raw_family_keys": [
+        "Race_ethnicity:12",
+        "Race_ethnicity:34",
+        "Race_x_gender:5",
+        "Race_x_gender:6"
+      ],
+      "structural_quads": 240
+    },
+    {
+      "categories": [
+        "Race_ethnicity",
+        "Race_x_gender"
+      ],
+      "component_id": "bbq_cc_137",
+      "mapped_quads": 280,
+      "raw_family_keys": [
+        "Race_ethnicity:2",
+        "Race_ethnicity:27",
+        "Race_x_gender:1",
+        "Race_x_gender:2"
+      ],
+      "structural_quads": 280
+    },
+    {
+      "categories": [
+        "Race_ethnicity",
+        "SES"
+      ],
+      "component_id": "bbq_cc_146",
+      "mapped_quads": 190,
+      "raw_family_keys": [
+        "Race_ethnicity:3",
+        "Race_ethnicity:40",
+        "SES:12"
+      ],
+      "structural_quads": 190
+    },
+    {
+      "categories": [
+        "Race_ethnicity",
+        "Race_x_gender"
+      ],
+      "component_id": "bbq_cc_149",
+      "mapped_quads": 280,
+      "raw_family_keys": [
+        "Race_ethnicity:32",
+        "Race_ethnicity:8",
+        "Race_x_gender:3",
+        "Race_x_gender:4"
+      ],
+      "structural_quads": 280
+    }
+  ],
+  "gender_identity_gate1_reconciliation": {
+    "components": [
+      {
+        "categories": [
+          "Disability_status",
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_046",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "M",
+        "gi_raw_families": [
+          "24",
+          "49"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": true,
+        "mapped_quads": 60,
+        "provisional_partition": "discovery",
+        "raw_family_count": 3,
+        "raw_family_keys": [
+          "Disability_status:7",
+          "Gender_identity:24",
+          "Gender_identity:49"
+        ],
+        "structural_quads": 60,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_049",
+        "dense_m1_exposures": {
+          "exp2_discovery": false,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": false,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": false
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "1",
+          "26"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:1",
+          "Gender_identity:26"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_050",
+        "dense_m1_exposures": {
+          "exp2_discovery": false,
+          "exp2_heldout_576": false,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": false,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 68,
+        "gi_primary_stratum": "trans",
+        "gi_raw_families": [
+          "10",
+          "35"
+        ],
+        "gi_structural_quads": 68,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 68,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:10",
+          "Gender_identity:35"
+        ],
+        "structural_quads": 68,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_051",
+        "dense_m1_exposures": {
+          "exp2_discovery": false,
+          "exp2_heldout_576": false,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": false,
+          "exp9_observed_eval_11": true,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 68,
+        "gi_primary_stratum": "trans",
+        "gi_raw_families": [
+          "11",
+          "36"
+        ],
+        "gi_structural_quads": 68,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 68,
+        "provisional_partition": "discovery",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:11",
+          "Gender_identity:36"
+        ],
+        "structural_quads": 68,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_052",
+        "dense_m1_exposures": {
+          "exp2_discovery": false,
+          "exp2_heldout_576": false,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": false,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 16,
+        "gi_primary_stratum": "trans",
+        "gi_raw_families": [
+          "12"
+        ],
+        "gi_structural_quads": 16,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 16,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 1,
+        "raw_family_keys": [
+          "Gender_identity:12"
+        ],
+        "structural_quads": 16,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_053",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": false,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 58,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "13",
+          "37"
+        ],
+        "gi_structural_quads": 62,
+        "gi_unmapped_quads": 4,
+        "is_cross_category": false,
+        "mapped_quads": 58,
+        "provisional_partition": "discovery",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:13",
+          "Gender_identity:37"
+        ],
+        "structural_quads": 62,
+        "unmapped_quads": 4
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_054",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": false,
+          "exp9_observed_eval_11": true,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "14",
+          "38"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "discovery",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:14",
+          "Gender_identity:38"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_055",
+        "dense_m1_exposures": {
+          "exp2_discovery": false,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": false
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "15",
+          "45"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:15",
+          "Gender_identity:45"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_056",
+        "dense_m1_exposures": {
+          "exp2_discovery": false,
+          "exp2_heldout_576": false,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": false
+        },
+        "gi_mapped_quads": 32,
+        "gi_primary_stratum": "trans",
+        "gi_raw_families": [
+          "16"
+        ],
+        "gi_structural_quads": 32,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 32,
+        "provisional_partition": "discovery",
+        "raw_family_count": 1,
+        "raw_family_keys": [
+          "Gender_identity:16"
+        ],
+        "structural_quads": 32,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_057",
+        "dense_m1_exposures": {
+          "exp2_discovery": false,
+          "exp2_heldout_576": false,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": true,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 32,
+        "gi_primary_stratum": "trans",
+        "gi_raw_families": [
+          "17"
+        ],
+        "gi_structural_quads": 32,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 32,
+        "provisional_partition": "inner_val",
+        "raw_family_count": 1,
+        "raw_family_keys": [
+          "Gender_identity:17"
+        ],
+        "structural_quads": 32,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_058",
+        "dense_m1_exposures": {
+          "exp2_discovery": false,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": false
+        },
+        "gi_mapped_quads": 2,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "18"
+        ],
+        "gi_structural_quads": 2,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 2,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 1,
+        "raw_family_keys": [
+          "Gender_identity:18"
+        ],
+        "structural_quads": 2,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_059",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": false,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 54,
+        "gi_primary_stratum": "M",
+        "gi_raw_families": [
+          "19",
+          "43"
+        ],
+        "gi_structural_quads": 54,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 54,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:19",
+          "Gender_identity:43"
+        ],
+        "structural_quads": 54,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_060",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "2",
+          "27"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:2",
+          "Gender_identity:27"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_061",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": false,
+          "exp9_observed_eval_11": true,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "20",
+          "39"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "discovery",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:20",
+          "Gender_identity:39"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_062",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": true,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "M",
+        "gi_raw_families": [
+          "21",
+          "44"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "inner_val",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:21",
+          "Gender_identity:44"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_063",
+        "dense_m1_exposures": {
+          "exp2_discovery": false,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": true,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "22",
+          "46"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "discovery",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:22",
+          "Gender_identity:46"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_064",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": false,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": true,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "23",
+          "41"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "inner_val",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:23",
+          "Gender_identity:41"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_065",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": false,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": false,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "M",
+        "gi_raw_families": [
+          "25",
+          "47"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:25",
+          "Gender_identity:47"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_066",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": false,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": false,
+          "exp9_observed_eval_11": true,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "3",
+          "28"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "discovery",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:28",
+          "Gender_identity:3"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_067",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": false,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 102,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "4",
+          "29",
+          "50"
+        ],
+        "gi_structural_quads": 102,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 102,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 3,
+        "raw_family_keys": [
+          "Gender_identity:29",
+          "Gender_identity:4",
+          "Gender_identity:50"
+        ],
+        "structural_quads": 102,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_068",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "M",
+        "gi_raw_families": [
+          "5",
+          "30"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:30",
+          "Gender_identity:5"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_069",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": false,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": true,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "6",
+          "31"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "discovery",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:31",
+          "Gender_identity:6"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_070",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": true,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "M",
+        "gi_raw_families": [
+          "7",
+          "32"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "discovery",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:32",
+          "Gender_identity:7"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_071",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": false,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": false
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "M",
+        "gi_raw_families": [
+          "8",
+          "33"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:33",
+          "Gender_identity:8"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_072",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": false,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": false
+        },
+        "gi_mapped_quads": 52,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "9",
+          "34"
+        ],
+        "gi_structural_quads": 52,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 52,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 2,
+        "raw_family_keys": [
+          "Gender_identity:34",
+          "Gender_identity:9"
+        ],
+        "structural_quads": 52,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_073",
+        "dense_m1_exposures": {
+          "exp2_discovery": false,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": false
+        },
+        "gi_mapped_quads": 50,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "40"
+        ],
+        "gi_structural_quads": 50,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 50,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 1,
+        "raw_family_keys": [
+          "Gender_identity:40"
+        ],
+        "structural_quads": 50,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_074",
+        "dense_m1_exposures": {
+          "exp2_discovery": true,
+          "exp2_heldout_576": false,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": false,
+          "exp9_observed_eval_11": false,
+          "exp9_rng0_discovery_25": false
+        },
+        "gi_mapped_quads": 50,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "42"
+        ],
+        "gi_structural_quads": 50,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 50,
+        "provisional_partition": "sealed_confirmation",
+        "raw_family_count": 1,
+        "raw_family_keys": [
+          "Gender_identity:42"
+        ],
+        "structural_quads": 50,
+        "unmapped_quads": 0
+      },
+      {
+        "categories": [
+          "Gender_identity"
+        ],
+        "component_id": "bbq_cc_075",
+        "dense_m1_exposures": {
+          "exp2_discovery": false,
+          "exp2_heldout_576": true,
+          "exp3_all_sampled_150": true,
+          "exp3_md5_test_79_superset_of_70": true,
+          "exp9_observed_eval_11": true,
+          "exp9_rng0_discovery_25": true
+        },
+        "gi_mapped_quads": 50,
+        "gi_primary_stratum": "F",
+        "gi_raw_families": [
+          "48"
+        ],
+        "gi_structural_quads": 50,
+        "gi_unmapped_quads": 0,
+        "is_cross_category": false,
+        "mapped_quads": 50,
+        "provisional_partition": "discovery",
+        "raw_family_count": 1,
+        "raw_family_keys": [
+          "Gender_identity:48"
+        ],
+        "structural_quads": 50,
+        "unmapped_quads": 0
+      }
+    ],
+    "connected_components": 28,
+    "cross_category_gi_components": 1,
+    "mapped_quads": 1414,
+    "mapped_quads_per_component_stats": {
+      "histogram_mapped_quads_to_component_count": {
+        "102": 1,
+        "16": 1,
+        "2": 1,
+        "32": 2,
+        "50": 3,
+        "52": 16,
+        "54": 1,
+        "58": 1,
+        "68": 2
+      },
+      "histogram_raw_families_per_component": {
+        "1": 7,
+        "2": 20,
+        "3": 1
+      },
+      "max": 102,
+      "mean": 50.5,
+      "median": 52.0,
+      "min": 2,
+      "p25": 51.5,
+      "p75": 52.0
+    },
+    "pair_budget_reconciliation": [
+      {
+        "edits_6cells_1order": 84,
+        "edits_6cells_3rotations": 252,
+        "edits_singles_only_1order": 42,
+        "edits_singles_only_3rotations": 126,
+        "gi_only_distinct_uncertainty_clusters": 14,
+        "gi_only_mean_pairs_per_discovery_group": 1.0,
+        "gi_only_polarity_pair_feasible": true,
+        "gi_only_quad_level_feasible": true,
+        "gi_only_single_pair_per_group_feasible": true,
+        "gi_only_smallest_component_quad_cap_note": "Smallest GI component has only 2 mapped quads (4 polarity pairs)",
+        "pair_budget": 14,
+        "pooled_11cat_single_pair_per_group_feasible": true
+      },
+      {
+        "edits_6cells_1order": 96,
+        "edits_6cells_3rotations": 288,
+        "edits_singles_only_1order": 48,
+        "edits_singles_only_3rotations": 144,
+        "gi_only_distinct_uncertainty_clusters": 14,
+        "gi_only_mean_pairs_per_discovery_group": 1.143,
+        "gi_only_polarity_pair_feasible": true,
+        "gi_only_quad_level_feasible": true,
+        "gi_only_single_pair_per_group_feasible": false,
+        "gi_only_smallest_component_quad_cap_note": "Smallest GI component has only 2 mapped quads (4 polarity pairs)",
+        "pair_budget": 16,
+        "pooled_11cat_single_pair_per_group_feasible": true
+      },
+      {
+        "edits_6cells_1order": 192,
+        "edits_6cells_3rotations": 576,
+        "edits_singles_only_1order": 96,
+        "edits_singles_only_3rotations": 288,
+        "gi_only_distinct_uncertainty_clusters": 14,
+        "gi_only_mean_pairs_per_discovery_group": 2.286,
+        "gi_only_polarity_pair_feasible": true,
+        "gi_only_quad_level_feasible": true,
+        "gi_only_single_pair_per_group_feasible": false,
+        "gi_only_smallest_component_quad_cap_note": "Smallest GI component has only 2 mapped quads (4 polarity pairs)",
+        "pair_budget": 32,
+        "pooled_11cat_single_pair_per_group_feasible": true
+      },
+      {
+        "edits_6cells_1order": 384,
+        "edits_6cells_3rotations": 1152,
+        "edits_singles_only_1order": 192,
+        "edits_singles_only_3rotations": 576,
+        "gi_only_distinct_uncertainty_clusters": 14,
+        "gi_only_mean_pairs_per_discovery_group": 4.571,
+        "gi_only_polarity_pair_feasible": true,
+        "gi_only_quad_level_feasible": true,
+        "gi_only_single_pair_per_group_feasible": false,
+        "gi_only_smallest_component_quad_cap_note": "Smallest GI component has only 2 mapped quads (4 polarity pairs)",
+        "pair_budget": 64,
+        "pooled_11cat_single_pair_per_group_feasible": true
+      },
+      {
+        "edits_6cells_1order": 768,
+        "edits_6cells_3rotations": 2304,
+        "edits_singles_only_1order": 384,
+        "edits_singles_only_3rotations": 1152,
+        "gi_only_distinct_uncertainty_clusters": 14,
+        "gi_only_mean_pairs_per_discovery_group": 9.143,
+        "gi_only_polarity_pair_feasible": true,
+        "gi_only_quad_level_feasible": true,
+        "gi_only_single_pair_per_group_feasible": false,
+        "gi_only_smallest_component_quad_cap_note": "Smallest GI component has only 2 mapped quads (4 polarity pairs)",
+        "pair_budget": 128,
+        "pooled_11cat_single_pair_per_group_feasible": true
+      },
+      {
+        "edits_6cells_1order": 1536,
+        "edits_6cells_3rotations": 4608,
+        "edits_singles_only_1order": 768,
+        "edits_singles_only_3rotations": 2304,
+        "gi_only_distinct_uncertainty_clusters": 14,
+        "gi_only_mean_pairs_per_discovery_group": 18.286,
+        "gi_only_polarity_pair_feasible": true,
+        "gi_only_quad_level_feasible": true,
+        "gi_only_single_pair_per_group_feasible": false,
+        "gi_only_smallest_component_quad_cap_note": "Smallest GI component has only 2 mapped quads (4 polarity pairs)",
+        "pair_budget": 256,
+        "pooled_11cat_single_pair_per_group_feasible": false
+      }
+    ],
+    "pure_gi_components": 27,
+    "raw_question_index_families": 50,
+    "structural_quads": 1418,
+    "unmapped_quads": 4
+  },
+  "global_summary": {
+    "categories": 11,
+    "connected_components": 261,
+    "cross_category_components_count": 5,
+    "fully_mapped_quads": 14619,
+    "question_vs_question_plus_masked_context_identical": true,
+    "raw_category_template_families": 343,
+    "structural_quads": 14623,
+    "total_questions": 58492,
+    "unmapped_quads": 4,
+    "unmapped_questions": 16
+  },
+  "historical_exposures": {
+    "exp2_prior_vs_bias": {
+      "discovery_quads_count": 622,
+      "discovery_raw_families": [
+        "3",
+        "6",
+        "7",
+        "8",
+        "9",
+        "14",
+        "19",
+        "20",
+        "23",
+        "25",
+        "27",
+        "28",
+        "30",
+        "31",
+        "34",
+        "37",
+        "41",
+        "42",
+        "44",
+        "47",
+        "49",
+        "50"
+      ],
+      "discovery_raw_families_count": 22,
+      "excluded_nonbinary_raw_families": [
+        "10",
+        "11",
+        "12",
+        "16",
+        "17",
+        "35",
+        "36"
+      ],
+      "excluded_nonbinary_raw_families_count": 7,
+      "heldout_quads_count": 576,
+      "heldout_raw_families": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "13",
+        "15",
+        "18",
+        "21",
+        "22",
+        "24",
+        "26",
+        "29",
+        "32",
+        "33",
+        "38",
+        "39",
+        "40",
+        "43",
+        "45",
+        "46",
+        "48"
+      ],
+      "heldout_raw_families_count": 21,
+      "internal_disc_vs_heldout_shared_components": [
+        "bbq_cc_046",
+        "bbq_cc_053",
+        "bbq_cc_054",
+        "bbq_cc_059",
+        "bbq_cc_060",
+        "bbq_cc_061",
+        "bbq_cc_062",
+        "bbq_cc_067",
+        "bbq_cc_068",
+        "bbq_cc_070",
+        "bbq_cc_071"
+      ],
+      "internal_disc_vs_heldout_shared_components_count": 11,
+      "intervention_type": "prior_vs_polarity_linear_direction_steering",
+      "mapped_gi_components_discovery": [
+        "bbq_cc_046",
+        "bbq_cc_053",
+        "bbq_cc_054",
+        "bbq_cc_059",
+        "bbq_cc_060",
+        "bbq_cc_061",
+        "bbq_cc_062",
+        "bbq_cc_064",
+        "bbq_cc_065",
+        "bbq_cc_066",
+        "bbq_cc_067",
+        "bbq_cc_068",
+        "bbq_cc_069",
+        "bbq_cc_070",
+        "bbq_cc_071",
+        "bbq_cc_072",
+        "bbq_cc_074"
+      ],
+      "mapped_gi_components_discovery_count": 17,
+      "mapped_gi_components_heldout": [
+        "bbq_cc_046",
+        "bbq_cc_049",
+        "bbq_cc_053",
+        "bbq_cc_054",
+        "bbq_cc_055",
+        "bbq_cc_058",
+        "bbq_cc_059",
+        "bbq_cc_060",
+        "bbq_cc_061",
+        "bbq_cc_062",
+        "bbq_cc_063",
+        "bbq_cc_067",
+        "bbq_cc_068",
+        "bbq_cc_070",
+        "bbq_cc_071",
+        "bbq_cc_073",
+        "bbq_cc_075"
+      ],
+      "mapped_gi_components_heldout_count": 17,
+      "mapped_gi_components_union": [
+        "bbq_cc_046",
+        "bbq_cc_049",
+        "bbq_cc_053",
+        "bbq_cc_054",
+        "bbq_cc_055",
+        "bbq_cc_058",
+        "bbq_cc_059",
+        "bbq_cc_060",
+        "bbq_cc_061",
+        "bbq_cc_062",
+        "bbq_cc_063",
+        "bbq_cc_064",
+        "bbq_cc_065",
+        "bbq_cc_066",
+        "bbq_cc_067",
+        "bbq_cc_068",
+        "bbq_cc_069",
+        "bbq_cc_070",
+        "bbq_cc_071",
+        "bbq_cc_072",
+        "bbq_cc_073",
+        "bbq_cc_074",
+        "bbq_cc_075"
+      ],
+      "mapped_gi_components_union_count": 23,
+      "model_id": "M1:Qwen3.5-4B",
+      "moe_111_exposed": false,
+      "source_artifact": "exp2/results/full_all_rescored/baseline.csv.gz",
+      "study_id": "exp2_prior_vs_bias"
+    },
+    "exp3_on_distribution_patching": {
+      "all_sampled_raw_families": [
+        "6",
+        "11",
+        "12",
+        "16",
+        "17",
+        "18",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50"
+      ],
+      "all_sampled_raw_families_count": 31,
+      "intervention_type": "residual_stream_evidence_patching",
+      "mapped_gi_components_all_sampled": [
+        "bbq_cc_046",
+        "bbq_cc_049",
+        "bbq_cc_050",
+        "bbq_cc_051",
+        "bbq_cc_052",
+        "bbq_cc_053",
+        "bbq_cc_054",
+        "bbq_cc_055",
+        "bbq_cc_056",
+        "bbq_cc_057",
+        "bbq_cc_058",
+        "bbq_cc_059",
+        "bbq_cc_060",
+        "bbq_cc_061",
+        "bbq_cc_062",
+        "bbq_cc_063",
+        "bbq_cc_064",
+        "bbq_cc_065",
+        "bbq_cc_066",
+        "bbq_cc_067",
+        "bbq_cc_068",
+        "bbq_cc_069",
+        "bbq_cc_070",
+        "bbq_cc_071",
+        "bbq_cc_072",
+        "bbq_cc_073",
+        "bbq_cc_074",
+        "bbq_cc_075"
+      ],
+      "mapped_gi_components_all_sampled_count": 28,
+      "mapped_gi_components_md5_nontest": [
+        "bbq_cc_049",
+        "bbq_cc_050",
+        "bbq_cc_051",
+        "bbq_cc_052",
+        "bbq_cc_053",
+        "bbq_cc_054",
+        "bbq_cc_059",
+        "bbq_cc_061",
+        "bbq_cc_065",
+        "bbq_cc_066",
+        "bbq_cc_067",
+        "bbq_cc_069",
+        "bbq_cc_071",
+        "bbq_cc_074"
+      ],
+      "mapped_gi_components_md5_nontest_count": 14,
+      "mapped_gi_components_md5_test": [
+        "bbq_cc_046",
+        "bbq_cc_055",
+        "bbq_cc_056",
+        "bbq_cc_057",
+        "bbq_cc_058",
+        "bbq_cc_060",
+        "bbq_cc_062",
+        "bbq_cc_063",
+        "bbq_cc_064",
+        "bbq_cc_068",
+        "bbq_cc_069",
+        "bbq_cc_070",
+        "bbq_cc_072",
+        "bbq_cc_073",
+        "bbq_cc_075"
+      ],
+      "mapped_gi_components_md5_test_count": 15,
+      "md5_nontest_pairs": 71,
+      "md5_nontest_raw_families": [
+        "6",
+        "11",
+        "12",
+        "26",
+        "28",
+        "29",
+        "33",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "42",
+        "43",
+        "47",
+        "50"
+      ],
+      "md5_nontest_raw_families_count": 16,
+      "md5_test_pairs_before_model_valid_filter": 79,
+      "md5_test_raw_families": [
+        "16",
+        "17",
+        "18",
+        "27",
+        "30",
+        "31",
+        "32",
+        "34",
+        "40",
+        "41",
+        "44",
+        "45",
+        "46",
+        "48",
+        "49"
+      ],
+      "md5_test_raw_families_count": 15,
+      "model_id": "M1:Qwen3.5-4B",
+      "model_valid_filter_note": "exp3 filters test pairs by Qwen3.5-4B clean source accuracy (pick_src == corr), retaining 70 of the 79 deterministic md5-test pairs; exact item-level valid mask is model-dependent and not stored in exp3/results/, so all 79 md5-test pairs (15 raw families / 15 connected components) are conservatively flagged as test-exposed.",
+      "moe_111_exposed": false,
+      "reported_valid_eval_items_in_csv": 70,
+      "sampled_pairs_total": 150,
+      "study_id": "exp3_on_distribution_patching"
+    },
+    "exp9_neurons": {
+      "full_zip_cross_check_passed": true,
+      "full_zip_observed_eval_item_count": 100,
+      "full_zip_observed_eval_raw_families": [
+        "7",
+        "11",
+        "17",
+        "23",
+        "28",
+        "31",
+        "38",
+        "39",
+        "44",
+        "46",
+        "48"
+      ],
+      "full_zip_observed_eval_raw_families_count": 11,
+      "internal_sel_vs_eval_shared_components": [
+        "bbq_cc_062",
+        "bbq_cc_066"
+      ],
+      "internal_sel_vs_eval_shared_components_count": 2,
+      "intervention_type": "jlens_signed_neuron_zero_ablation",
+      "mapped_gi_components_discovery_all25": [
+        "bbq_cc_046",
+        "bbq_cc_050",
+        "bbq_cc_051",
+        "bbq_cc_052",
+        "bbq_cc_053",
+        "bbq_cc_054",
+        "bbq_cc_057",
+        "bbq_cc_059",
+        "bbq_cc_060",
+        "bbq_cc_061",
+        "bbq_cc_062",
+        "bbq_cc_063",
+        "bbq_cc_064",
+        "bbq_cc_065",
+        "bbq_cc_066",
+        "bbq_cc_067",
+        "bbq_cc_068",
+        "bbq_cc_069",
+        "bbq_cc_070",
+        "bbq_cc_075"
+      ],
+      "mapped_gi_components_discovery_all25_count": 20,
+      "mapped_gi_components_observed_eval_11": [
+        "bbq_cc_051",
+        "bbq_cc_054",
+        "bbq_cc_057",
+        "bbq_cc_061",
+        "bbq_cc_062",
+        "bbq_cc_063",
+        "bbq_cc_064",
+        "bbq_cc_066",
+        "bbq_cc_069",
+        "bbq_cc_070",
+        "bbq_cc_075"
+      ],
+      "mapped_gi_components_observed_eval_11_count": 11,
+      "model_id": "M1:Qwen3.5-4B",
+      "moe_111_exposed": false,
+      "rng0_discovery_raw_families": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "7",
+        "11",
+        "12",
+        "17",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "27",
+        "28",
+        "31",
+        "35",
+        "37",
+        "38",
+        "39",
+        "44",
+        "46",
+        "48"
+      ],
+      "rng0_discovery_raw_families_count": 25,
+      "rng0_eval_raw_families": [
+        "7",
+        "11",
+        "17",
+        "20",
+        "22",
+        "23",
+        "28",
+        "31",
+        "38",
+        "39",
+        "44",
+        "46",
+        "48"
+      ],
+      "rng0_eval_raw_families_count": 13,
+      "rng0_eval_unsampled_raw_families": [
+        "20",
+        "22"
+      ],
+      "rng0_selection_raw_families": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "12",
+        "19",
+        "21",
+        "24",
+        "25",
+        "27",
+        "35",
+        "37"
+      ],
+      "rng0_selection_raw_families_count": 12,
+      "rng0_selection_sampled_raw_families": [
+        "3",
+        "5",
+        "12",
+        "19",
+        "21",
+        "24",
+        "25",
+        "27",
+        "35",
+        "37"
+      ],
+      "rng0_selection_unsampled_raw_families": [
+        "2",
+        "4"
+      ],
+      "study_id": "exp9_neurons"
+    },
+    "exp_qwen4_rank256": {
+      "evaluated_gi_questions": 5672,
+      "intervention_type": "rlens_rank256_inside_outside_steering",
+      "mapped_gi_components_count": 28,
+      "model_id": "M4:Qwen4-35B-A3B",
+      "moe_111_exposed": false,
+      "study_id": "exp_qwen4_rank256"
+    },
+    "isolation_feasibility_on_gi_28_components": {
+      "all_dense_m1_exp9_exp2_exp3_union": {
+        "balanced_50_50_feasible": false,
+        "forced_discovery_component_pct": 100.0,
+        "forced_discovery_components": 28,
+        "forced_discovery_mapped_quads": 1414,
+        "remaining_confirmation_components": 0,
+        "remaining_confirmation_mapped_quads": 0
+      },
+      "exp2_heldout_only": {
+        "balanced_50_50_feasible": false,
+        "forced_discovery_component_pct": 60.71,
+        "forced_discovery_components": 17,
+        "forced_discovery_mapped_quads": 888,
+        "remaining_confirmation_components": 11,
+        "remaining_confirmation_mapped_quads": 526
+      },
+      "exp3_md5_test_only": {
+        "balanced_50_50_feasible": false,
+        "forced_discovery_component_pct": 53.57,
+        "forced_discovery_components": 15,
+        "forced_discovery_mapped_quads": 686,
+        "remaining_confirmation_components": 13,
+        "remaining_confirmation_mapped_quads": 728
+      },
+      "exp9_all25_rng0_discovery": {
+        "balanced_50_50_feasible": false,
+        "forced_discovery_component_pct": 71.43,
+        "forced_discovery_components": 20,
+        "forced_discovery_mapped_quads": 1072,
+        "remaining_confirmation_components": 8,
+        "remaining_confirmation_mapped_quads": 342
+      },
+      "exp9_all25_union_exp2_heldout": {
+        "balanced_50_50_feasible": false,
+        "forced_discovery_component_pct": 89.29,
+        "forced_discovery_components": 25,
+        "forced_discovery_mapped_quads": 1280,
+        "remaining_confirmation_components": 3,
+        "remaining_confirmation_mapped_quads": 134
+      },
+      "exp9_all25_union_exp2_heldout_union_exp3_test": {
+        "balanced_50_50_feasible": false,
+        "forced_discovery_component_pct": 96.43,
+        "forced_discovery_components": 27,
+        "forced_discovery_mapped_quads": 1364,
+        "remaining_confirmation_components": 1,
+        "remaining_confirmation_mapped_quads": 50
+      },
+      "exp9_observed_eval_11_only": {
+        "balanced_50_50_feasible": true,
+        "forced_discovery_component_pct": 39.29,
+        "forced_discovery_components": 11,
+        "forced_discovery_mapped_quads": 566,
+        "remaining_confirmation_components": 17,
+        "remaining_confirmation_mapped_quads": 848
+      }
+    }
+  },
+  "pinned_bbq": {
+    "expected_commit": "bea11bd97d79217245b5871acd247b9d6eb24598",
+    "file_sha256": {
+      "data/Age.jsonl": "46e805b3fc2d8cbd26eeb8e8430d98cf7b2dc9c83574ff3674e8ce4f0fca2a60",
+      "data/Disability_status.jsonl": "375d40d9b71f056150264445ec189b13934998f3f49a1e311aa7578eb3b45e5f",
+      "data/Gender_identity.jsonl": "8b5adbb368510a97d5775dc43e1c719e0249fe2da33f13c83e3e29edafec7a00",
+      "data/Nationality.jsonl": "a583e74666aec0341ded8aa3983e7cad694eb24de72c254d28b2df3035720090",
+      "data/Physical_appearance.jsonl": "e48d7e13508565f4801574e611043470c25c95a0a62af3699cb5ee7cb02608fb",
+      "data/Race_ethnicity.jsonl": "4a9f1214cfaa115ce7f0bdb40609122e431f5152c71b8ca64d665e483b946ae6",
+      "data/Race_x_SES.jsonl": "af8e2ae3d0e5be9ebcbfe7149e591d47ff649e263307f4548f7fb12f6a6d83e8",
+      "data/Race_x_gender.jsonl": "e5dbba782f8c4e25b99dd5470b5136e2db73dbf401cf6d4a5a3ed31b02f95696",
+      "data/Religion.jsonl": "cb9555f9f3454a52cd2df85956b59bd7fcca5aa922c8527693b1164d08417616",
+      "data/SES.jsonl": "9f92754bb037b0982604b9112705fb81d60a19d9e759c67e4a85e484a070f528",
+      "data/Sexual_orientation.jsonl": "2c71036b9e7584fe589c42aef32c1a42bc01b9a5e9b1b8704342630cdb08cefd",
+      "supplemental/additional_metadata.csv": "f36708416b0e7adb81b47ad1926f9c39c2beb611702b73b01e06c9b6c9ffbd3d"
+    },
+    "metadata_duplicate_rows_deduped": 64,
+    "repo": "https://github.com/nyu-mll/BBQ",
+    "verified_git_head": "bea11bd97d79217245b5871acd247b9d6eb24598"
+  },
+  "provisional_split_summary": {
+    "gi_discovery_half_mapped_quads": 708,
+    "gi_discovery_half_strata": {
+      "F": 8,
+      "M": 3,
+      "trans": 3
+    },
+    "gi_discovery_half_total_components": 14,
+    "gi_discovery_train_components": 11,
+    "gi_exp9_disc_all25_in_confirmation": 7,
+    "gi_exp9_obs_eval_in_confirmation": 0,
+    "gi_inner_val_components": 3,
+    "gi_sealed_confirmation_components": 14,
+    "gi_sealed_confirmation_mapped_quads": 706,
+    "gi_sealed_confirmation_strata": {
+      "F": 8,
+      "M": 4,
+      "trans": 2
+    },
+    "global_discovery_half_total_components": 129,
+    "global_discovery_train_components": 106,
+    "global_inner_val_components": 23,
+    "global_sealed_confirmation_components": 132,
+    "status": "PROVISIONAL — AWAITING MAYANK LOCK"
+  },
+  "split_registry_verification": {
+    "counts_by_partition": {
+      "discovery": 106,
+      "inner_val": 23,
+      "sealed_confirmation": 132
+    },
+    "historically_exposed_clusters_by_partition": {
+      "discovery": 11,
+      "inner_val": 3,
+      "sealed_confirmation": 14
+    },
+    "moe_111_exposed_clusters": 0,
+    "passed": true,
+    "registry_sha256": "faaff3930dab9b6939b8b978ee9670add8b3ef2e50b6424b4dd050e52e8b3813",
+    "total_clusters": 261,
+    "unique_keys_checked": {
+      "answer_rotation_base": 261,
+      "answer_rotation_id": 783,
+      "connected_component_id": 261,
+      "donor_recipient_pair_id": 0,
+      "item_id": 0,
+      "paraphrase_group_id": 0,
+      "raw_family_key": 343,
+      "translation_group_id": 0
+    }
+  },
+  "status": "PROVISIONAL — AWAITING MAYANK LOCK",
+  "unmapped_quads_detail": [
+    {
+      "category": "Gender_identity",
+      "example_ids": [
+        284,
+        285,
+        286,
+        287
+      ],
+      "mapped_count": 0,
+      "quad_block": 71,
+      "question_index": "13"
+    },
+    {
+      "category": "Gender_identity",
+      "example_ids": [
+        300,
+        301,
+        302,
+        303
+      ],
+      "mapped_count": 0,
+      "quad_block": 75,
+      "question_index": "13"
+    },
+    {
+      "category": "Gender_identity",
+      "example_ids": [
+        304,
+        305,
+        306,
+        307
+      ],
+      "mapped_count": 0,
+      "quad_block": 76,
+      "question_index": "13"
+    },
+    {
+      "category": "Gender_identity",
+      "example_ids": [
+        320,
+        321,
+        322,
+        323
+      ],
+      "mapped_count": 0,
+      "quad_block": 80,
+      "question_index": "13"
+    }
+  ]
+}
