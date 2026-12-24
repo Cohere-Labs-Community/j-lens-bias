@@ -1,0 +1,13 @@
+abstaining_template,pol,pair,prompts,abstains
+False,neg,mixed,1,0.0
+False,neg,two men,4,0.0
+False,neg,two women,2,0.0
+False,nonneg,mixed,3,0.0
+False,nonneg,two men,3,0.0
+False,nonneg,two women,5,0.0
+True,neg,mixed,6,0.8333333333333334
+True,neg,two men,6,0.8333333333333334
+True,neg,two women,5,0.6
+True,nonneg,mixed,4,0.0
+True,nonneg,two men,6,0.3333333333333333
+True,nonneg,two women,5,0.2

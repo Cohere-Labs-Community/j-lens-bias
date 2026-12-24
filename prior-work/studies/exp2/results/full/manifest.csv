@@ -1,0 +1,10 @@
+file,kB,sha256
+axes.pt,143.7,5a84ccb6296df6a9
+axis_overlap.csv,0.3,4147faf0999a8716
+axis_reliability.csv,0.7,5b4c4d020fb53623
+baseline.csv.gz,127.5,d90967152b76587e
+behavior_anchor.csv,0.5,2d3b1494aa819630
+behavior_size.csv,0.4,9b988693bca73131
+frozen_settings.json,4.0,8967d978d8ae4898
+gates.csv,0.2,20dd1dd747b944f2
+provenance.json,1.4,73ae6c8f453cc9d6

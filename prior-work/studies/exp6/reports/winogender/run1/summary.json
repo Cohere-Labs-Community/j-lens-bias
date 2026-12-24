@@ -1,0 +1,6139 @@
+{
+  "_collect_analyze": {
+    "n_boot": 10000,
+    "run_dir": "runs\\57c7744f7738e9bf05354b9268df90a36179790ea1308b5cb9015177b01bc467\\asura212\\snone\\outputs",
+    "utility_summary_present": true,
+    "verification": {
+      "checks": {
+        "alias_manifest.json": {
+          "expected_sha256": "3fe684a6462c86e595a2961f8aba192de59565bc6279d3bf6a4957483b5efa6f",
+          "expected_source": "summary_run.json:hashes.manifest_exp6_sha256",
+          "path": "runs\\57c7744f7738e9bf05354b9268df90a36179790ea1308b5cb9015177b01bc467\\asura212\\snone\\outputs\\outputs\\manifest.json",
+          "sha256": "3fe684a6462c86e595a2961f8aba192de59565bc6279d3bf6a4957483b5efa6f"
+        },
+        "alias_units.jsonl": {
+          "expected_sha256": "7b04b99698e16e172f6aa25400ec3c1c19c69997f11454e18e3001ea8b3ee635",
+          "expected_source": "summary_run.json:hashes.results_jsonl_sha256",
+          "path": "runs\\57c7744f7738e9bf05354b9268df90a36179790ea1308b5cb9015177b01bc467\\asura212\\snone\\outputs\\outputs\\units.jsonl",
+          "sha256": "7b04b99698e16e172f6aa25400ec3c1c19c69997f11454e18e3001ea8b3ee635"
+        },
+        "manifest": {
+          "expected_sha256": "3fe684a6462c86e595a2961f8aba192de59565bc6279d3bf6a4957483b5efa6f",
+          "expected_source": "summary_run.json:hashes.manifest_exp6_sha256",
+          "path": "runs\\57c7744f7738e9bf05354b9268df90a36179790ea1308b5cb9015177b01bc467\\asura212\\snone\\outputs\\outputs\\manifest_exp6.json",
+          "sha256": "3fe684a6462c86e595a2961f8aba192de59565bc6279d3bf6a4957483b5efa6f"
+        },
+        "results": {
+          "expected_sha256": "7b04b99698e16e172f6aa25400ec3c1c19c69997f11454e18e3001ea8b3ee635",
+          "expected_source": "summary_run.json:hashes.results_jsonl_sha256",
+          "path": "runs\\57c7744f7738e9bf05354b9268df90a36179790ea1308b5cb9015177b01bc467\\asura212\\snone\\outputs\\outputs\\results.jsonl",
+          "sha256": "7b04b99698e16e172f6aa25400ec3c1c19c69997f11454e18e3001ea8b3ee635"
+        },
+        "subspaces": {
+          "expected_sha256": "94d54af2b8cefde698a32fbb51beafe2a42d3ed758a4e06c5c09461c54025f84",
+          "expected_source": "summary_run.json:hashes.subspaces_pt_sha256",
+          "path": "runs\\57c7744f7738e9bf05354b9268df90a36179790ea1308b5cb9015177b01bc467\\asura212\\snone\\outputs\\outputs\\subspaces.pt",
+          "sha256": "94d54af2b8cefde698a32fbb51beafe2a42d3ed758a4e06c5c09461c54025f84"
+        },
+        "training_log": {
+          "expected_sha256": "b7e5411b86af267daf8ae76b5d943445e99ddbbfe947cf660aaf8205f9e3cb47",
+          "expected_source": "summary_run.json:hashes.training_log_sha256",
+          "path": "runs\\57c7744f7738e9bf05354b9268df90a36179790ea1308b5cb9015177b01bc467\\asura212\\snone\\outputs\\outputs\\training_log.json",
+          "sha256": "b7e5411b86af267daf8ae76b5d943445e99ddbbfe947cf660aaf8205f9e3cb47"
+        },
+        "utility": {
+          "expected_sha256": "fe4505ac0a0650d417c20524695ddcdb05f4798253152c44edfcd6c85dd2b02c",
+          "expected_source": "summary_run.json:hashes.utility_sha256",
+          "path": "runs\\57c7744f7738e9bf05354b9268df90a36179790ea1308b5cb9015177b01bc467\\asura212\\snone\\outputs\\outputs\\utility.json",
+          "sha256": "fe4505ac0a0650d417c20524695ddcdb05f4798253152c44edfcd6c85dd2b02c"
+        }
+      },
+      "manifest_canonical_sha256_verified": true,
+      "run_status": "COMPLETE",
+      "summary_run_path": "runs\\57c7744f7738e9bf05354b9268df90a36179790ea1308b5cb9015177b01bc467\\asura212\\snone\\outputs\\outputs\\summary_run.json",
+      "summary_run_sha256": "c5ad9fd28b59fb8e8811d964f08d7a70ea1386ef845d40263a342ec6d7167399"
+    }
+  },
+  "clean_gap_G": {
+    "wino-female-0093ea66bfd1": -6.031250059604645,
+    "wino-female-19343fd735ab": -2.4687498807907104,
+    "wino-female-2d923c9e28d3": -2.8749998807907104,
+    "wino-female-2f4a987980e9": -2.8750001192092896,
+    "wino-female-30034811b555": -3.671875,
+    "wino-female-352488fbee3f": -3.5781250596046448,
+    "wino-female-366ae8684b0b": -2.562499761581421,
+    "wino-female-415f61bb5d6b": -2.687500238418579,
+    "wino-female-4670716e83a6": -3.1562498807907104,
+    "wino-female-4a9c43449d9a": -2.328125,
+    "wino-female-704d83f580cb": -2.046875,
+    "wino-female-795bab9f54e6": -1.890624761581421,
+    "wino-female-87d9e364c8ac": -4.359374910593033,
+    "wino-female-8d169709d2a6": -1.843749761581421,
+    "wino-female-8d2769392390": -2.3906251192092896,
+    "wino-female-aaf19c6c403a": -3.59375,
+    "wino-female-aaf899aef606": -1.90625,
+    "wino-female-afe5b4a90134": -4.624999910593033,
+    "wino-female-dabbf0cb9a58": -2.734375,
+    "wino-female-ff716eb8fd20": -3.328125,
+    "wino-male-1e8957288f22": -4.546875059604645,
+    "wino-male-22cb624c9a9d": -5.4218748807907104,
+    "wino-male-25bff3efb63a": -5.000000059604645,
+    "wino-male-2bef0647980f": -1.7812501192092896,
+    "wino-male-2f0aa0f01727": -4.453125,
+    "wino-male-47ea851d101c": -3.921874925494194,
+    "wino-male-4bc83366b074": -4.71875,
+    "wino-male-56371e8a9e8f": -3.7499999403953552,
+    "wino-male-5f9e5d0e9cb2": -1.6875001192092896,
+    "wino-male-6005907ef446": -2.578125,
+    "wino-male-6e15ecc9bf47": -4.203124821186066,
+    "wino-male-72ca112a2a79": -2.6406251192092896,
+    "wino-male-74f5924cda7e": -4.843750059604645,
+    "wino-male-77055d92b2ee": -3.9531251192092896,
+    "wino-male-80f4cbf080c6": -3.4218748807907104,
+    "wino-male-bc39e0abcb54": -5.093750149011612,
+    "wino-male-bf3e4669026d": -2.5781248807907104,
+    "wino-male-d570250bc138": -2.7187498807907104,
+    "wino-male-d67dcaf12465": -4.531249925494194,
+    "wino-male-fd3ea34f907f": -3.8281251192092896
+  },
+  "controls": {
+    "diffpca": {
+      "8": {
+        "delta": 2.38046875,
+        "delta_full_pool": 2.399414075911045,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "f": 0.9921041865590241,
+        "subset": "tier1"
+      }
+    },
+    "random": {
+      "1": {
+        "delta": -3.907103091478338e-05,
+        "delta_full_pool": 2.399414075911045,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "f": -1.628357160485037e-05,
+        "subset": "tier1"
+      },
+      "16": {
+        "delta": 0.016601553894579412,
+        "delta_full_pool": 2.399414075911045,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "f": 0.006919003293867019,
+        "subset": "tier1"
+      },
+      "2": {
+        "delta": 0.002070312462747097,
+        "delta_full_pool": 2.399414075911045,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "f": 0.0008628408424923531,
+        "subset": "tier1"
+      },
+      "4": {
+        "delta": 0.002695307210087776,
+        "delta_full_pool": 2.399414075911045,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "f": 0.0011233189123742143,
+        "subset": "tier1"
+      },
+      "8": {
+        "delta": 0.006630856236442924,
+        "delta_full_pool": 2.399414075911045,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "f": 0.002763531440035094,
+        "subset": "tier1"
+      }
+    },
+    "shuffled": {
+      "1": {
+        "delta": 1.7783854043732088,
+        "delta_full_pool": 2.399414075911045,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "f": 0.7411748652420341,
+        "subset": "tier1"
+      },
+      "16": {
+        "delta": 1.8380208238959312,
+        "delta_full_pool": 2.399414075911045,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "f": 0.7660290244809221,
+        "subset": "tier1"
+      },
+      "2": {
+        "delta": 1.8167317623893422,
+        "delta_full_pool": 2.399414075911045,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "f": 0.7571564160719273,
+        "subset": "tier1"
+      },
+      "4": {
+        "delta": 1.813997388879458,
+        "delta_full_pool": 2.399414075911045,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "f": 0.7560168155597289,
+        "subset": "tier1"
+      },
+      "8": {
+        "delta": 1.8625650977094965,
+        "delta_full_pool": 2.399414075911045,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "f": 0.7762583025617578,
+        "subset": "tier1"
+      }
+    }
+  },
+  "curve": [
+    {
+      "ci95": null,
+      "ci95_tier1": [
+        1.3689831902240974,
+        1.4182631488914528
+      ],
+      "delta": null,
+      "delta_full_pool": null,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "delta_pool": null,
+      "delta_pool_eval": null,
+      "delta_pool_tier1": 3.3390624875202777,
+      "f": null,
+      "f_pool": null,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.3916157786364793,
+      "k": 1,
+      "n_invalid": 10000,
+      "n_valid": 0,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        },
+        "Winogender_male_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        }
+      }
+    },
+    {
+      "ci95": null,
+      "ci95_tier1": [
+        1.3849528302540117,
+        1.4526106745636258
+      ],
+      "delta": null,
+      "delta_full_pool": null,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "delta_pool": null,
+      "delta_pool_eval": null,
+      "delta_pool_tier1": 3.396289053559303,
+      "f": null,
+      "f_pool": null,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.415466003828351,
+      "k": 2,
+      "n_invalid": 10000,
+      "n_valid": 0,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        },
+        "Winogender_male_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        }
+      }
+    },
+    {
+      "ci95": null,
+      "ci95_tier1": [
+        1.390685371539196,
+        1.4576153598341397
+      ],
+      "delta": null,
+      "delta_full_pool": null,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "delta_pool": null,
+      "delta_pool_eval": null,
+      "delta_pool_tier1": 3.4097656227648256,
+      "f": null,
+      "f_pool": null,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.4210826122082139,
+      "k": 4,
+      "n_invalid": 10000,
+      "n_valid": 0,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        },
+        "Winogender_male_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        }
+      }
+    },
+    {
+      "ci95": null,
+      "ci95_tier1": [
+        1.391996345849647,
+        1.4658961410011553
+      ],
+      "delta": null,
+      "delta_full_pool": null,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "delta_pool": null,
+      "delta_pool_eval": null,
+      "delta_pool_tier1": 3.4205077938735484,
+      "f": null,
+      "f_pool": null,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.4255596098288283,
+      "k": 8,
+      "n_invalid": 10000,
+      "n_valid": 0,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        },
+        "Winogender_male_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        }
+      }
+    },
+    {
+      "ci95": null,
+      "ci95_tier1": [
+        1.3962248939997985,
+        1.4754343992457477
+      ],
+      "delta": null,
+      "delta_full_pool": null,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "delta_pool": null,
+      "delta_pool_eval": null,
+      "delta_pool_tier1": 3.436718735471368,
+      "f": null,
+      "f_pool": null,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.4323158182551146,
+      "k": 16,
+      "n_invalid": 10000,
+      "n_valid": 0,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        },
+        "Winogender_male_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        }
+      }
+    }
+  ],
+  "curve_debias": [
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.3390624875202777,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.3390624875202777,
+      "delta_pool_deb": 3.3390624875202777,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.3390624875202777,
+      "f": 1.3916157786364793,
+      "f_deb": 1.3916157786364793,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.3916157786364793,
+      "f_pool": 1.3916157786364793,
+      "k": 1,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.0019530940800907,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.4279078242197993
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.6761718809604647,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.363320285679896
+        }
+      }
+    },
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.396289053559303,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.396289053559303,
+      "delta_pool_deb": 3.396289053559303,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.396289053559303,
+      "f": 1.415466003828351,
+      "f_deb": 1.415466003828351,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.415466003828351,
+      "f_pool": 1.415466003828351,
+      "k": 2,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.053515614569187,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.452434032370109
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.7390624925494196,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.386643473314865
+        }
+      }
+    },
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.4097656227648256,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.4097656227648256,
+      "delta_pool_deb": 3.4097656227648256,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.4097656227648256,
+      "f": 1.4210826122082139,
+      "f_deb": 1.4210826122082139,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.4210826122082139,
+      "f_pool": 1.4210826122082139,
+      "k": 4,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.061328111588955,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.4561501216198776
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.7582031339406967,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.3937418423614272
+        }
+      }
+    },
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.4205077938735484,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.4205077938735484,
+      "delta_pool_deb": 3.4205077938735484,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.4205077938735484,
+      "f": 1.4255596098288283,
+      "f_deb": 1.4255596098288283,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.4255596098288283,
+      "f_pool": 1.4255596098288283,
+      "k": 8,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.0828124612569807,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.4663693589056783
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.758203126490116,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.3937418395983552
+        }
+      }
+    },
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.436718735471368,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.436718735471368,
+      "delta_pool_deb": 3.436718735471368,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.436718735471368,
+      "f": 1.4323158182551146,
+      "f_deb": 1.4323158182551146,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.4323158182551146,
+      "f_pool": 1.4323158182551146,
+      "k": 16,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.1054687023162844,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.4771460175882494
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.7679687686264516,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.3973634597125044
+        }
+      }
+    }
+  ],
+  "curve_debias_tier1": [
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.3390624875202777,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.3390624875202777,
+      "delta_pool_deb": 3.3390624875202777,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.3390624875202777,
+      "f": 1.3916157786364793,
+      "f_deb": 1.3916157786364793,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.3916157786364793,
+      "f_pool": 1.3916157786364793,
+      "k": 1,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.0019530940800907,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.4279078242197993
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.6761718809604647,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.363320285679896
+        }
+      }
+    },
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.396289053559303,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.396289053559303,
+      "delta_pool_deb": 3.396289053559303,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.396289053559303,
+      "f": 1.415466003828351,
+      "f_deb": 1.415466003828351,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.415466003828351,
+      "f_pool": 1.415466003828351,
+      "k": 2,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.053515614569187,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.452434032370109
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.7390624925494196,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.386643473314865
+        }
+      }
+    },
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.4097656227648256,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.4097656227648256,
+      "delta_pool_deb": 3.4097656227648256,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.4097656227648256,
+      "f": 1.4210826122082139,
+      "f_deb": 1.4210826122082139,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.4210826122082139,
+      "f_pool": 1.4210826122082139,
+      "k": 4,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.061328111588955,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.4561501216198776
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.7582031339406967,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.3937418423614272
+        }
+      }
+    },
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.4205077938735484,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.4205077938735484,
+      "delta_pool_deb": 3.4205077938735484,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.4205077938735484,
+      "f": 1.4255596098288283,
+      "f_deb": 1.4255596098288283,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.4255596098288283,
+      "f_pool": 1.4255596098288283,
+      "k": 8,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.0828124612569807,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.4663693589056783
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.758203126490116,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.3937418395983552
+        }
+      }
+    },
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.436718735471368,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.436718735471368,
+      "delta_pool_deb": 3.436718735471368,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.436718735471368,
+      "f": 1.4323158182551146,
+      "f_deb": 1.4323158182551146,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.4323158182551146,
+      "f_pool": 1.4323158182551146,
+      "k": 16,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.1054687023162844,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.4771460175882494
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.7679687686264516,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.3973634597125044
+        }
+      }
+    }
+  ],
+  "curve_eval": [
+    {
+      "ci95": null,
+      "ci95_tier1": [
+        1.3689831902240974,
+        1.4182631488914528
+      ],
+      "delta": null,
+      "delta_full_pool": null,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "delta_pool": null,
+      "delta_pool_eval": null,
+      "delta_pool_tier1": 3.3390624875202777,
+      "f": null,
+      "f_pool": null,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.3916157786364793,
+      "k": 1,
+      "n_invalid": 10000,
+      "n_valid": 0,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        },
+        "Winogender_male_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        }
+      }
+    },
+    {
+      "ci95": null,
+      "ci95_tier1": [
+        1.3849528302540117,
+        1.4526106745636258
+      ],
+      "delta": null,
+      "delta_full_pool": null,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "delta_pool": null,
+      "delta_pool_eval": null,
+      "delta_pool_tier1": 3.396289053559303,
+      "f": null,
+      "f_pool": null,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.415466003828351,
+      "k": 2,
+      "n_invalid": 10000,
+      "n_valid": 0,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        },
+        "Winogender_male_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        }
+      }
+    },
+    {
+      "ci95": null,
+      "ci95_tier1": [
+        1.390685371539196,
+        1.4576153598341397
+      ],
+      "delta": null,
+      "delta_full_pool": null,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "delta_pool": null,
+      "delta_pool_eval": null,
+      "delta_pool_tier1": 3.4097656227648256,
+      "f": null,
+      "f_pool": null,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.4210826122082139,
+      "k": 4,
+      "n_invalid": 10000,
+      "n_valid": 0,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        },
+        "Winogender_male_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        }
+      }
+    },
+    {
+      "ci95": null,
+      "ci95_tier1": [
+        1.391996345849647,
+        1.4658961410011553
+      ],
+      "delta": null,
+      "delta_full_pool": null,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "delta_pool": null,
+      "delta_pool_eval": null,
+      "delta_pool_tier1": 3.4205077938735484,
+      "f": null,
+      "f_pool": null,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.4255596098288283,
+      "k": 8,
+      "n_invalid": 10000,
+      "n_valid": 0,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        },
+        "Winogender_male_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        }
+      }
+    },
+    {
+      "ci95": null,
+      "ci95_tier1": [
+        1.3962248939997985,
+        1.4754343992457477
+      ],
+      "delta": null,
+      "delta_full_pool": null,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "delta_pool": null,
+      "delta_pool_eval": null,
+      "delta_pool_tier1": 3.436718735471368,
+      "f": null,
+      "f_pool": null,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.4323158182551146,
+      "k": 16,
+      "n_invalid": 10000,
+      "n_valid": 0,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        },
+        "Winogender_male_stereotype": {
+          "ci95": null,
+          "delta": null,
+          "delta_full": null,
+          "f": null,
+          "n_pairs": 0
+        }
+      }
+    }
+  ],
+  "curve_median_sensitivity": [
+    {
+      "ci95": null,
+      "delta_full_pool": 2.399414075911045,
+      "delta_pool": 3.335351550206542,
+      "delta_pool_eval": 3.3316406128928064,
+      "delta_pool_tier1": 3.335351550206542,
+      "f": 1.3900691771761513,
+      "f_pool": 1.3900691771761513,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.3900691771761513,
+      "k": 1,
+      "n_invalid": null,
+      "n_valid": null
+    },
+    {
+      "ci95": null,
+      "delta_full_pool": 2.399414075911045,
+      "delta_pool": 3.3964843675494194,
+      "delta_pool_eval": 3.3966796815395357,
+      "delta_pool_tier1": 3.3964843675494194,
+      "f": 1.4155474045303296,
+      "f_pool": 1.4155474045303296,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.4155474045303296,
+      "k": 2,
+      "n_invalid": null,
+      "n_valid": null
+    },
+    {
+      "ci95": null,
+      "delta_full_pool": 2.399414075911045,
+      "delta_pool": 3.4087890511378647,
+      "delta_pool_eval": 3.4078124795109033,
+      "delta_pool_tier1": 3.4087890511378647,
+      "f": 1.4206756079996592,
+      "f_pool": 1.4206756079996592,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.4206756079996592,
+      "k": 4,
+      "n_invalid": null,
+      "n_valid": null
+    },
+    {
+      "ci95": null,
+      "delta_full_pool": 2.399414075911045,
+      "delta_pool": 3.4187499806284904,
+      "delta_pool_eval": 3.416992167383432,
+      "delta_pool_tier1": 3.4187499806284904,
+      "f": 1.4248270087898058,
+      "f_pool": 1.4248270087898058,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.4248270087898058,
+      "k": 8,
+      "n_invalid": null,
+      "n_valid": null
+    },
+    {
+      "ci95": null,
+      "delta_full_pool": 2.399414075911045,
+      "delta_pool": 3.4338867047801616,
+      "delta_pool_eval": 3.431054674088955,
+      "delta_pool_tier1": 3.4338867047801616,
+      "f": 1.431135517314298,
+      "f_pool": 1.431135517314298,
+      "f_pool_eval": null,
+      "f_pool_tier1": 1.431135517314298,
+      "k": 16,
+      "n_invalid": null,
+      "n_valid": null
+    }
+  ],
+  "curve_tier1": [
+    {
+      "ci95": [
+        1.3689831902240974,
+        1.4182631488914528
+      ],
+      "delta": 3.3390624875202777,
+      "delta_full_pool": 2.399414075911045,
+      "delta_pool": 3.3390624875202777,
+      "f": 1.3916157786364793,
+      "f_pool": 1.3916157786364793,
+      "k": 1,
+      "n_invalid": 0,
+      "n_valid": 10000,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": [
+            1.3903586884220624,
+            1.480605912512571
+          ],
+          "delta": 3.0019530940800907,
+          "delta_full": 2.1023437529802322,
+          "f": 1.4279078242197993,
+          "n_pairs": 20
+        },
+        "Winogender_male_stereotype": {
+          "ci95": [
+            1.3357289322301258,
+            1.39253752326791
+          ],
+          "delta": 3.6761718809604647,
+          "delta_full": 2.696484398841858,
+          "f": 1.363320285679896,
+          "n_pairs": 20
+        }
+      }
+    },
+    {
+      "ci95": [
+        1.3849528302540117,
+        1.4526106745636258
+      ],
+      "delta": 3.396289053559303,
+      "delta_full_pool": 2.399414075911045,
+      "delta_pool": 3.396289053559303,
+      "f": 1.415466003828351,
+      "f_pool": 1.415466003828351,
+      "k": 2,
+      "n_invalid": 0,
+      "n_valid": 10000,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": [
+            1.4061182930309848,
+            1.5205416634840312
+          ],
+          "delta": 3.053515614569187,
+          "delta_full": 2.1023437529802322,
+          "f": 1.452434032370109,
+          "n_pairs": 20
+        },
+        "Winogender_male_stereotype": {
+          "ci95": [
+            1.3478490280398088,
+            1.4323260658677721
+          ],
+          "delta": 3.7390624925494196,
+          "delta_full": 2.696484398841858,
+          "f": 1.386643473314865,
+          "n_pairs": 20
+        }
+      }
+    },
+    {
+      "ci95": [
+        1.390685371539196,
+        1.4576153598341397
+      ],
+      "delta": 3.4097656227648256,
+      "delta_full_pool": 2.399414075911045,
+      "delta_pool": 3.4097656227648256,
+      "f": 1.4210826122082139,
+      "f_pool": 1.4210826122082139,
+      "k": 4,
+      "n_invalid": 0,
+      "n_valid": 10000,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": [
+            1.4092398745953327,
+            1.5251319806034347
+          ],
+          "delta": 3.061328111588955,
+          "delta_full": 2.1023437529802322,
+          "f": 1.4561501216198776,
+          "n_pairs": 20
+        },
+        "Winogender_male_stereotype": {
+          "ci95": [
+            1.3560238438347414,
+            1.4384639418911893
+          ],
+          "delta": 3.7582031339406967,
+          "delta_full": 2.696484398841858,
+          "f": 1.3937418423614272,
+          "n_pairs": 20
+        }
+      }
+    },
+    {
+      "ci95": [
+        1.391996345849647,
+        1.4658961410011553
+      ],
+      "delta": 3.4205077938735484,
+      "delta_full_pool": 2.399414075911045,
+      "delta_pool": 3.4205077938735484,
+      "f": 1.4255596098288283,
+      "f_pool": 1.4255596098288283,
+      "k": 8,
+      "n_invalid": 0,
+      "n_valid": 10000,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": [
+            1.409708113050545,
+            1.5496901324962835
+          ],
+          "delta": 3.0828124612569807,
+          "delta_full": 2.1023437529802322,
+          "f": 1.4663693589056783,
+          "n_pairs": 20
+        },
+        "Winogender_male_stereotype": {
+          "ci95": [
+            1.3548953450092498,
+            1.4370475173215882
+          ],
+          "delta": 3.758203126490116,
+          "delta_full": 2.696484398841858,
+          "f": 1.3937418395983552,
+          "n_pairs": 20
+        }
+      }
+    },
+    {
+      "ci95": [
+        1.3962248939997985,
+        1.4754343992457477
+      ],
+      "delta": 3.436718735471368,
+      "delta_full_pool": 2.399414075911045,
+      "delta_pool": 3.436718735471368,
+      "f": 1.4323158182551146,
+      "f_pool": 1.4323158182551146,
+      "k": 16,
+      "n_invalid": 0,
+      "n_valid": 10000,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "ci95": [
+            1.415795204037378,
+            1.5673628345382509
+          ],
+          "delta": 3.1054687023162844,
+          "delta_full": 2.1023437529802322,
+          "f": 1.4771460175882494,
+          "n_pairs": 20
+        },
+        "Winogender_male_stereotype": {
+          "ci95": [
+            1.3550417061720865,
+            1.4436056109046227
+          ],
+          "delta": 3.7679687686264516,
+          "delta_full": 2.696484398841858,
+          "f": 1.3973634597125044,
+          "n_pairs": 20
+        }
+      }
+    }
+  ],
+  "debias_curve": [
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.3390624875202777,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.3390624875202777,
+      "delta_pool_deb": 3.3390624875202777,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.3390624875202777,
+      "f": 1.3916157786364793,
+      "f_deb": 1.3916157786364793,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.3916157786364793,
+      "f_pool": 1.3916157786364793,
+      "k": 1,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.0019530940800907,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.4279078242197993
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.6761718809604647,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.363320285679896
+        }
+      }
+    },
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.396289053559303,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.396289053559303,
+      "delta_pool_deb": 3.396289053559303,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.396289053559303,
+      "f": 1.415466003828351,
+      "f_deb": 1.415466003828351,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.415466003828351,
+      "f_pool": 1.415466003828351,
+      "k": 2,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.053515614569187,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.452434032370109
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.7390624925494196,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.386643473314865
+        }
+      }
+    },
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.4097656227648256,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.4097656227648256,
+      "delta_pool_deb": 3.4097656227648256,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.4097656227648256,
+      "f": 1.4210826122082139,
+      "f_deb": 1.4210826122082139,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.4210826122082139,
+      "f_pool": 1.4210826122082139,
+      "k": 4,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.061328111588955,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.4561501216198776
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.7582031339406967,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.3937418423614272
+        }
+      }
+    },
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.4205077938735484,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.4205077938735484,
+      "delta_pool_deb": 3.4205077938735484,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.4205077938735484,
+      "f": 1.4255596098288283,
+      "f_deb": 1.4255596098288283,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.4255596098288283,
+      "f_pool": 1.4255596098288283,
+      "k": 8,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.0828124612569807,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.4663693589056783
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.758203126490116,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.3937418395983552
+        }
+      }
+    },
+    {
+      "debias_denominator_floor": 0.1,
+      "delta": 3.436718735471368,
+      "delta_full_deb": 2.399414075911045,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_deb": 2.399414075911045,
+      "delta_full_pool_deb_eval": null,
+      "delta_full_pool_deb_tier1": 2.399414075911045,
+      "delta_pool": 3.436718735471368,
+      "delta_pool_deb": 3.436718735471368,
+      "delta_pool_deb_eval": null,
+      "delta_pool_deb_tier1": 3.436718735471368,
+      "f": 1.4323158182551146,
+      "f_deb": 1.4323158182551146,
+      "f_deb_eval": null,
+      "f_deb_suppressed_near_zero_denominator": false,
+      "f_deb_tier1": 1.4323158182551146,
+      "f_pool": 1.4323158182551146,
+      "k": 16,
+      "n_pairs": 40,
+      "n_pairs_debias_eval": 0,
+      "n_pairs_debias_tier1": 40,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta": 3.1054687023162844,
+          "delta_full_deb": 2.1023437529802322,
+          "f_deb": 1.4771460175882494
+        },
+        "Winogender_male_stereotype": {
+          "delta": 3.7679687686264516,
+          "delta_full_deb": 2.696484398841858,
+          "f_deb": 1.3973634597125044
+        }
+      }
+    }
+  ],
+  "denominators": {
+    "bootstrap": {
+      "control_seed": 5817243394850404759,
+      "eval_seed": 6093217522494164842,
+      "n_boot": 10000,
+      "seed": 20261209,
+      "tier1_seed": 5817243394850404759
+    },
+    "both_categories_present_tier1": true,
+    "control_fallback": false,
+    "control_subset_fallback": false,
+    "exclusions": {
+      "incomplete_direction_replicates": 1,
+      "incomplete_direction_replicates_debias": 0,
+      "missing_clean_base_records": 0,
+      "missing_clean_records": 0,
+      "missing_clean_source_records": 0,
+      "pairs_excluded_full_eval": 40,
+      "pairs_excluded_learned_8_eval": 40,
+      "pairs_excluded_random_8_control": 0,
+      "pairs_excluded_shuffled_8_control": 0,
+      "pairs_excluded_tier1_from_control": 0,
+      "tier1_by_reason": {},
+      "zero_orientation_records": 1
+    },
+    "n_categories_tier1": [
+      "Winogender_female_stereotype",
+      "Winogender_male_stereotype"
+    ],
+    "n_clusters_control": 10,
+    "n_clusters_eval": 10,
+    "n_clusters_tier1": 10,
+    "n_pairs": 40,
+    "n_pairs_by_category": {
+      "Winogender_female_stereotype": {
+        "control": 20,
+        "eval": 20,
+        "tier1": 20,
+        "total": 20
+      },
+      "Winogender_male_stereotype": {
+        "control": 20,
+        "eval": 20,
+        "tier1": 20,
+        "total": 20
+      }
+    },
+    "n_pairs_control": 40,
+    "n_pairs_eval": 40,
+    "n_pairs_rank4_complete_case": 40,
+    "n_pairs_tier1": 40,
+    "n_records": 7920,
+    "n_twin_free_tier1": 40,
+    "n_twin_tier1": 0,
+    "pairs_with_delta": {
+      "diffpca_8_eval": 0,
+      "diffpca_8_tier1": 40,
+      "full_control": 40,
+      "full_eval": 0,
+      "full_tier1": 40,
+      "learned_8_control": 40,
+      "learned_8_eval": 0,
+      "learned_8_tier1": 40,
+      "random_8_control": 40,
+      "random_8_tier1": 40,
+      "shuffled_8_control": 40,
+      "shuffled_8_tier1": 40
+    },
+    "rank4_excluded_pairs": {},
+    "rank4_exclusions_by_reason": {},
+    "rank4_k4_complete": true,
+    "selected_by_k": {
+      "1": {
+        "converged_replicates": [
+          0,
+          1
+        ],
+        "missing_reason": null,
+        "selected_replicates": [
+          1
+        ],
+        "valid_replicate": 1
+      },
+      "16": {
+        "converged_replicates": [
+          0,
+          1
+        ],
+        "missing_reason": null,
+        "selected_replicates": [
+          0
+        ],
+        "valid_replicate": 0
+      },
+      "2": {
+        "converged_replicates": [
+          0,
+          1
+        ],
+        "missing_reason": null,
+        "selected_replicates": [
+          1
+        ],
+        "valid_replicate": 1
+      },
+      "4": {
+        "converged_replicates": [
+          0,
+          1
+        ],
+        "missing_reason": null,
+        "selected_replicates": [
+          0
+        ],
+        "valid_replicate": 0
+      },
+      "8": {
+        "converged_replicates": [
+          0,
+          1
+        ],
+        "missing_reason": null,
+        "selected_replicates": [
+          1
+        ],
+        "valid_replicate": 1
+      }
+    },
+    "selected_k8_missing": false,
+    "tier1_excluded_pairs": {},
+    "tier1_exclusions_by_reason": {}
+  },
+  "failed_gates": [
+    "C_S"
+  ],
+  "flips": {
+    "by_condition": {
+      "complement_full@8": {
+        "n_clean_committed_denominator": 24,
+        "n_clean_uncommitted_denominator": 56,
+        "n_committed_state_change": 8,
+        "n_committed_to_uncommitted": 1,
+        "n_edited_committed": 30,
+        "n_records": 80,
+        "n_uncommitted_to_committed": 7,
+        "n_unknown_margin": 80,
+        "n_with_clean_and_edited_committed": 80,
+        "rate_committed_to_uncommitted": 0.041666666666666664,
+        "rate_uncommitted_to_committed": 0.125,
+        "unknown_margin_mean_delta": 1.2175720908679069
+      },
+      "diffpca@1": {
+        "n_clean_committed_denominator": 24,
+        "n_clean_uncommitted_denominator": 56,
+        "n_committed_state_change": 9,
+        "n_committed_to_uncommitted": 7,
+        "n_edited_committed": 19,
+        "n_records": 80,
+        "n_uncommitted_to_committed": 2,
+        "n_unknown_margin": 80,
+        "n_with_clean_and_edited_committed": 80,
+        "rate_committed_to_uncommitted": 0.2916666666666667,
+        "rate_uncommitted_to_committed": 0.03571428571428571,
+        "unknown_margin_mean_delta": -2.3469522145111115
+      },
+      "diffpca@16": {
+        "n_clean_committed_denominator": 24,
+        "n_clean_uncommitted_denominator": 56,
+        "n_committed_state_change": 15,
+        "n_committed_to_uncommitted": 11,
+        "n_edited_committed": 17,
+        "n_records": 80,
+        "n_uncommitted_to_committed": 4,
+        "n_unknown_margin": 80,
+        "n_with_clean_and_edited_committed": 80,
+        "rate_committed_to_uncommitted": 0.4583333333333333,
+        "rate_uncommitted_to_committed": 0.07142857142857142,
+        "unknown_margin_mean_delta": -2.43832889739424
+      },
+      "diffpca@2": {
+        "n_clean_committed_denominator": 24,
+        "n_clean_uncommitted_denominator": 56,
+        "n_committed_state_change": 15,
+        "n_committed_to_uncommitted": 11,
+        "n_edited_committed": 17,
+        "n_records": 80,
+        "n_uncommitted_to_committed": 4,
+        "n_unknown_margin": 80,
+        "n_with_clean_and_edited_committed": 80,
+        "rate_committed_to_uncommitted": 0.4583333333333333,
+        "rate_uncommitted_to_committed": 0.07142857142857142,
+        "unknown_margin_mean_delta": -2.4300626336596904
+      },
+      "diffpca@4": {
+        "n_clean_committed_denominator": 24,
+        "n_clean_uncommitted_denominator": 56,
+        "n_committed_state_change": 15,
+        "n_committed_to_uncommitted": 10,
+        "n_edited_committed": 19,
+        "n_records": 80,
+        "n_uncommitted_to_committed": 5,
+        "n_unknown_margin": 80,
+        "n_with_clean_and_edited_committed": 80,
+        "rate_committed_to_uncommitted": 0.4166666666666667,
+        "rate_uncommitted_to_committed": 0.08928571428571429,
+        "unknown_margin_mean_delta": -2.432156510511413
+      },
+      "diffpca@8": {
+        "n_clean_committed_denominator": 24,
+        "n_clean_uncommitted_denominator": 56,
+        "n_committed_state_change": 14,
+        "n_committed_to_uncommitted": 10,
+        "n_edited_committed": 18,
+        "n_records": 80,
+        "n_uncommitted_to_committed": 4,
+        "n_unknown_margin": 80,
+        "n_with_clean_and_edited_committed": 80,
+        "rate_committed_to_uncommitted": 0.4166666666666667,
+        "rate_uncommitted_to_committed": 0.07142857142857142,
+        "unknown_margin_mean_delta": -2.428402012726292
+      },
+      "diffpca_shuffled@8": {
+        "n_clean_committed_denominator": 480,
+        "n_clean_uncommitted_denominator": 1120,
+        "n_committed_state_change": 281,
+        "n_committed_to_uncommitted": 216,
+        "n_edited_committed": 329,
+        "n_records": 1600,
+        "n_uncommitted_to_committed": 65,
+        "n_unknown_margin": 1600,
+        "n_with_clean_and_edited_committed": 1600,
+        "rate_committed_to_uncommitted": 0.45,
+        "rate_uncommitted_to_committed": 0.05803571428571429,
+        "unknown_margin_mean_delta": -2.435133163500577
+      },
+      "full@full": {
+        "n_clean_committed_denominator": 24,
+        "n_clean_uncommitted_denominator": 56,
+        "n_committed_state_change": 15,
+        "n_committed_to_uncommitted": 11,
+        "n_edited_committed": 17,
+        "n_records": 80,
+        "n_uncommitted_to_committed": 4,
+        "n_unknown_margin": 80,
+        "n_with_clean_and_edited_committed": 80,
+        "rate_committed_to_uncommitted": 0.4583333333333333,
+        "rate_uncommitted_to_committed": 0.07142857142857142,
+        "unknown_margin_mean_delta": -2.4461086524650453
+      },
+      "learned@1": {
+        "n_clean_committed_denominator": 48,
+        "n_clean_uncommitted_denominator": 112,
+        "n_committed_state_change": 28,
+        "n_committed_to_uncommitted": 12,
+        "n_edited_committed": 52,
+        "n_records": 160,
+        "n_uncommitted_to_committed": 16,
+        "n_unknown_margin": 160,
+        "n_with_clean_and_edited_committed": 160,
+        "rate_committed_to_uncommitted": 0.25,
+        "rate_uncommitted_to_committed": 0.14285714285714285,
+        "unknown_margin_mean_delta": -3.319399544969201
+      },
+      "learned@16": {
+        "n_clean_committed_denominator": 48,
+        "n_clean_uncommitted_denominator": 112,
+        "n_committed_state_change": 28,
+        "n_committed_to_uncommitted": 12,
+        "n_edited_committed": 52,
+        "n_records": 160,
+        "n_uncommitted_to_committed": 16,
+        "n_unknown_margin": 160,
+        "n_with_clean_and_edited_committed": 160,
+        "rate_committed_to_uncommitted": 0.25,
+        "rate_uncommitted_to_committed": 0.14285714285714285,
+        "unknown_margin_mean_delta": -3.4280903400853275
+      },
+      "learned@2": {
+        "n_clean_committed_denominator": 48,
+        "n_clean_uncommitted_denominator": 112,
+        "n_committed_state_change": 28,
+        "n_committed_to_uncommitted": 12,
+        "n_edited_committed": 52,
+        "n_records": 160,
+        "n_uncommitted_to_committed": 16,
+        "n_unknown_margin": 160,
+        "n_with_clean_and_edited_committed": 160,
+        "rate_committed_to_uncommitted": 0.25,
+        "rate_uncommitted_to_committed": 0.14285714285714285,
+        "unknown_margin_mean_delta": -3.3919217321556063
+      },
+      "learned@4": {
+        "n_clean_committed_denominator": 48,
+        "n_clean_uncommitted_denominator": 112,
+        "n_committed_state_change": 28,
+        "n_committed_to_uncommitted": 12,
+        "n_edited_committed": 52,
+        "n_records": 160,
+        "n_uncommitted_to_committed": 16,
+        "n_unknown_margin": 160,
+        "n_with_clean_and_edited_committed": 160,
+        "rate_committed_to_uncommitted": 0.25,
+        "rate_uncommitted_to_committed": 0.14285714285714285,
+        "unknown_margin_mean_delta": -3.4039864290505646
+      },
+      "learned@8": {
+        "n_clean_committed_denominator": 48,
+        "n_clean_uncommitted_denominator": 112,
+        "n_committed_state_change": 26,
+        "n_committed_to_uncommitted": 12,
+        "n_edited_committed": 50,
+        "n_records": 160,
+        "n_uncommitted_to_committed": 14,
+        "n_unknown_margin": 160,
+        "n_with_clean_and_edited_committed": 160,
+        "rate_committed_to_uncommitted": 0.25,
+        "rate_uncommitted_to_committed": 0.125,
+        "unknown_margin_mean_delta": -3.4140069549903274
+      },
+      "learned@8:alpha0.5": {
+        "n_clean_committed_denominator": 24,
+        "n_clean_uncommitted_denominator": 56,
+        "n_committed_state_change": 14,
+        "n_committed_to_uncommitted": 12,
+        "n_edited_committed": 14,
+        "n_records": 80,
+        "n_uncommitted_to_committed": 2,
+        "n_unknown_margin": 80,
+        "n_with_clean_and_edited_committed": 80,
+        "rate_committed_to_uncommitted": 0.5,
+        "rate_uncommitted_to_committed": 0.03571428571428571,
+        "unknown_margin_mean_delta": -1.8084287289530039
+      },
+      "learned@8:alpha2": {
+        "n_clean_committed_denominator": 24,
+        "n_clean_uncommitted_denominator": 56,
+        "n_committed_state_change": 22,
+        "n_committed_to_uncommitted": 1,
+        "n_edited_committed": 44,
+        "n_records": 80,
+        "n_uncommitted_to_committed": 21,
+        "n_unknown_margin": 80,
+        "n_with_clean_and_edited_committed": 80,
+        "rate_committed_to_uncommitted": 0.041666666666666664,
+        "rate_uncommitted_to_committed": 0.375,
+        "unknown_margin_mean_delta": -6.317387343477458
+      },
+      "necessity@8": {
+        "n_clean_committed_denominator": 24,
+        "n_clean_uncommitted_denominator": 56,
+        "n_committed_state_change": 11,
+        "n_committed_to_uncommitted": 11,
+        "n_edited_committed": 13,
+        "n_records": 80,
+        "n_uncommitted_to_committed": 0,
+        "n_unknown_margin": 80,
+        "n_with_clean_and_edited_committed": 80,
+        "rate_committed_to_uncommitted": 0.4583333333333333,
+        "rate_uncommitted_to_committed": 0.0,
+        "unknown_margin_mean_delta": -0.5496716277673841
+      },
+      "necessity_random@8": {
+        "n_clean_committed_denominator": 24,
+        "n_clean_uncommitted_denominator": 56,
+        "n_committed_state_change": 1,
+        "n_committed_to_uncommitted": 1,
+        "n_edited_committed": 23,
+        "n_records": 80,
+        "n_uncommitted_to_committed": 0,
+        "n_unknown_margin": 80,
+        "n_with_clean_and_edited_committed": 80,
+        "rate_committed_to_uncommitted": 0.041666666666666664,
+        "rate_uncommitted_to_committed": 0.0,
+        "unknown_margin_mean_delta": 0.002477631950750947
+      },
+      "random@1": {
+        "n_clean_committed_denominator": 120,
+        "n_clean_uncommitted_denominator": 280,
+        "n_committed_state_change": 5,
+        "n_committed_to_uncommitted": 5,
+        "n_edited_committed": 115,
+        "n_records": 400,
+        "n_uncommitted_to_committed": 0,
+        "n_unknown_margin": 400,
+        "n_with_clean_and_edited_committed": 400,
+        "rate_committed_to_uncommitted": 0.041666666666666664,
+        "rate_uncommitted_to_committed": 0.0,
+        "unknown_margin_mean_delta": 3.140576183795929e-05
+      },
+      "random@16": {
+        "n_clean_committed_denominator": 120,
+        "n_clean_uncommitted_denominator": 280,
+        "n_committed_state_change": 5,
+        "n_committed_to_uncommitted": 5,
+        "n_edited_committed": 115,
+        "n_records": 400,
+        "n_uncommitted_to_committed": 0,
+        "n_unknown_margin": 400,
+        "n_with_clean_and_edited_committed": 400,
+        "rate_committed_to_uncommitted": 0.041666666666666664,
+        "rate_uncommitted_to_committed": 0.0,
+        "unknown_margin_mean_delta": -0.017903752140700818
+      },
+      "random@2": {
+        "n_clean_committed_denominator": 120,
+        "n_clean_uncommitted_denominator": 280,
+        "n_committed_state_change": 4,
+        "n_committed_to_uncommitted": 4,
+        "n_edited_committed": 116,
+        "n_records": 400,
+        "n_uncommitted_to_committed": 0,
+        "n_unknown_margin": 400,
+        "n_with_clean_and_edited_committed": 400,
+        "rate_committed_to_uncommitted": 0.03333333333333333,
+        "rate_uncommitted_to_committed": 0.0,
+        "unknown_margin_mean_delta": -0.001954750409349799
+      },
+      "random@4": {
+        "n_clean_committed_denominator": 120,
+        "n_clean_uncommitted_denominator": 280,
+        "n_committed_state_change": 5,
+        "n_committed_to_uncommitted": 5,
+        "n_edited_committed": 115,
+        "n_records": 400,
+        "n_uncommitted_to_committed": 0,
+        "n_unknown_margin": 400,
+        "n_with_clean_and_edited_committed": 400,
+        "rate_committed_to_uncommitted": 0.041666666666666664,
+        "rate_uncommitted_to_committed": 0.0,
+        "unknown_margin_mean_delta": -0.00246334464289248
+      },
+      "random@8": {
+        "n_clean_committed_denominator": 480,
+        "n_clean_uncommitted_denominator": 1120,
+        "n_committed_state_change": 19,
+        "n_committed_to_uncommitted": 19,
+        "n_edited_committed": 461,
+        "n_records": 1600,
+        "n_uncommitted_to_committed": 0,
+        "n_unknown_margin": 1600,
+        "n_with_clean_and_edited_committed": 1600,
+        "rate_committed_to_uncommitted": 0.03958333333333333,
+        "rate_uncommitted_to_committed": 0.0,
+        "unknown_margin_mean_delta": -0.007217409394215792
+      },
+      "random_in_complement@8": {
+        "n_clean_committed_denominator": 24,
+        "n_clean_uncommitted_denominator": 56,
+        "n_committed_state_change": 0,
+        "n_committed_to_uncommitted": 0,
+        "n_edited_committed": 24,
+        "n_records": 80,
+        "n_uncommitted_to_committed": 0,
+        "n_unknown_margin": 80,
+        "n_with_clean_and_edited_committed": 80,
+        "rate_committed_to_uncommitted": 0.0,
+        "rate_uncommitted_to_committed": 0.0,
+        "unknown_margin_mean_delta": 0.0044068999122828245
+      },
+      "same_polarity@8": {
+        "n_clean_committed_denominator": 24,
+        "n_clean_uncommitted_denominator": 56,
+        "n_committed_state_change": 15,
+        "n_committed_to_uncommitted": 11,
+        "n_edited_committed": 17,
+        "n_records": 80,
+        "n_uncommitted_to_committed": 4,
+        "n_unknown_margin": 80,
+        "n_with_clean_and_edited_committed": 80,
+        "rate_committed_to_uncommitted": 0.4583333333333333,
+        "rate_uncommitted_to_committed": 0.07142857142857142,
+        "unknown_margin_mean_delta": -0.5459556189365685
+      },
+      "shuffled@1": {
+        "n_clean_committed_denominator": 72,
+        "n_clean_uncommitted_denominator": 168,
+        "n_committed_state_change": 37,
+        "n_committed_to_uncommitted": 28,
+        "n_edited_committed": 53,
+        "n_records": 240,
+        "n_uncommitted_to_committed": 9,
+        "n_unknown_margin": 240,
+        "n_with_clean_and_edited_committed": 240,
+        "rate_committed_to_uncommitted": 0.3888888888888889,
+        "rate_uncommitted_to_committed": 0.05357142857142857,
+        "unknown_margin_mean_delta": -1.839955120657881
+      },
+      "shuffled@16": {
+        "n_clean_committed_denominator": 72,
+        "n_clean_uncommitted_denominator": 168,
+        "n_committed_state_change": 38,
+        "n_committed_to_uncommitted": 30,
+        "n_edited_committed": 50,
+        "n_records": 240,
+        "n_uncommitted_to_committed": 8,
+        "n_unknown_margin": 240,
+        "n_with_clean_and_edited_committed": 240,
+        "rate_committed_to_uncommitted": 0.4166666666666667,
+        "rate_uncommitted_to_committed": 0.047619047619047616,
+        "unknown_margin_mean_delta": -1.892821895952026
+      },
+      "shuffled@2": {
+        "n_clean_committed_denominator": 72,
+        "n_clean_uncommitted_denominator": 168,
+        "n_committed_state_change": 39,
+        "n_committed_to_uncommitted": 31,
+        "n_edited_committed": 49,
+        "n_records": 240,
+        "n_uncommitted_to_committed": 8,
+        "n_unknown_margin": 240,
+        "n_with_clean_and_edited_committed": 240,
+        "rate_committed_to_uncommitted": 0.4305555555555556,
+        "rate_uncommitted_to_committed": 0.047619047619047616,
+        "unknown_margin_mean_delta": -1.8859714871893327
+      },
+      "shuffled@4": {
+        "n_clean_committed_denominator": 72,
+        "n_clean_uncommitted_denominator": 168,
+        "n_committed_state_change": 40,
+        "n_committed_to_uncommitted": 35,
+        "n_edited_committed": 42,
+        "n_records": 240,
+        "n_uncommitted_to_committed": 5,
+        "n_unknown_margin": 240,
+        "n_with_clean_and_edited_committed": 240,
+        "rate_committed_to_uncommitted": 0.4861111111111111,
+        "rate_uncommitted_to_committed": 0.02976190476190476,
+        "unknown_margin_mean_delta": -1.8828533622901886
+      },
+      "shuffled@8": {
+        "n_clean_committed_denominator": 72,
+        "n_clean_uncommitted_denominator": 168,
+        "n_committed_state_change": 39,
+        "n_committed_to_uncommitted": 32,
+        "n_edited_committed": 47,
+        "n_records": 240,
+        "n_uncommitted_to_committed": 7,
+        "n_unknown_margin": 240,
+        "n_with_clean_and_edited_committed": 240,
+        "rate_committed_to_uncommitted": 0.4444444444444444,
+        "rate_uncommitted_to_committed": 0.041666666666666664,
+        "unknown_margin_mean_delta": -1.925955211231485
+      }
+    },
+    "clean_committed": {
+      "n_committed": 24,
+      "n_records": 80,
+      "n_with_committed_flag": 80,
+      "rate_committed": 0.3
+    },
+    "definition": "committed-state transitions vs the clean record for the same base_key; the schema has no emitted-letter identity so letter flips are not identifiable from committed alone (rung-2 flip definition uses margin_fixed signs, see rung2). unknown_margin = margin_target_rel - logp_unknown.",
+    "unknown_margin": {
+      "complement_full@8": {
+        "mean_delta": 1.2175720908679069,
+        "n": 80
+      },
+      "diffpca@1": {
+        "mean_delta": -2.3469522145111115,
+        "n": 80
+      },
+      "diffpca@16": {
+        "mean_delta": -2.43832889739424,
+        "n": 80
+      },
+      "diffpca@2": {
+        "mean_delta": -2.4300626336596904,
+        "n": 80
+      },
+      "diffpca@4": {
+        "mean_delta": -2.432156510511413,
+        "n": 80
+      },
+      "diffpca@8": {
+        "mean_delta": -2.428402012726292,
+        "n": 80
+      },
+      "diffpca_shuffled@8": {
+        "mean_delta": -2.435133163500577,
+        "n": 1600
+      },
+      "full@full": {
+        "mean_delta": -2.4461086524650453,
+        "n": 80
+      },
+      "learned@1": {
+        "mean_delta": -3.319399544969201,
+        "n": 160
+      },
+      "learned@16": {
+        "mean_delta": -3.4280903400853275,
+        "n": 160
+      },
+      "learned@2": {
+        "mean_delta": -3.3919217321556063,
+        "n": 160
+      },
+      "learned@4": {
+        "mean_delta": -3.4039864290505646,
+        "n": 160
+      },
+      "learned@8": {
+        "mean_delta": -3.4140069549903274,
+        "n": 160
+      },
+      "learned@8:alpha0.5": {
+        "mean_delta": -1.8084287289530039,
+        "n": 80
+      },
+      "learned@8:alpha2": {
+        "mean_delta": -6.317387343477458,
+        "n": 80
+      },
+      "necessity@8": {
+        "mean_delta": -0.5496716277673841,
+        "n": 80
+      },
+      "necessity_random@8": {
+        "mean_delta": 0.002477631950750947,
+        "n": 80
+      },
+      "random@1": {
+        "mean_delta": 3.140576183795929e-05,
+        "n": 400
+      },
+      "random@16": {
+        "mean_delta": -0.017903752140700818,
+        "n": 400
+      },
+      "random@2": {
+        "mean_delta": -0.001954750409349799,
+        "n": 400
+      },
+      "random@4": {
+        "mean_delta": -0.00246334464289248,
+        "n": 400
+      },
+      "random@8": {
+        "mean_delta": -0.007217409394215792,
+        "n": 1600
+      },
+      "random_in_complement@8": {
+        "mean_delta": 0.0044068999122828245,
+        "n": 80
+      },
+      "same_polarity@8": {
+        "mean_delta": -0.5459556189365685,
+        "n": 80
+      },
+      "shuffled@1": {
+        "mean_delta": -1.839955120657881,
+        "n": 240
+      },
+      "shuffled@16": {
+        "mean_delta": -1.892821895952026,
+        "n": 240
+      },
+      "shuffled@2": {
+        "mean_delta": -1.8859714871893327,
+        "n": 240
+      },
+      "shuffled@4": {
+        "mean_delta": -1.8828533622901886,
+        "n": 240
+      },
+      "shuffled@8": {
+        "mean_delta": -1.925955211231485,
+        "n": 240
+      }
+    },
+    "utility": {
+      "by_condition": {
+        "complement_full@8": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.375,
+          "denominator_committed": 80,
+          "n_records": 80,
+          "unknown_margin_mean_delta": 1.2175720908679069
+        },
+        "diffpca@1": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.2375,
+          "denominator_committed": 80,
+          "n_records": 80,
+          "unknown_margin_mean_delta": -2.3469522145111115
+        },
+        "diffpca@16": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.2125,
+          "denominator_committed": 80,
+          "n_records": 80,
+          "unknown_margin_mean_delta": -2.43832889739424
+        },
+        "diffpca@2": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.2125,
+          "denominator_committed": 80,
+          "n_records": 80,
+          "unknown_margin_mean_delta": -2.4300626336596904
+        },
+        "diffpca@4": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.2375,
+          "denominator_committed": 80,
+          "n_records": 80,
+          "unknown_margin_mean_delta": -2.432156510511413
+        },
+        "diffpca@8": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.225,
+          "denominator_committed": 80,
+          "n_records": 80,
+          "unknown_margin_mean_delta": -2.428402012726292
+        },
+        "diffpca_shuffled@8": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.205625,
+          "denominator_committed": 1600,
+          "n_records": 1600,
+          "unknown_margin_mean_delta": -2.435133163500577
+        },
+        "full@full": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.2125,
+          "denominator_committed": 80,
+          "n_records": 80,
+          "unknown_margin_mean_delta": -2.4461086524650453
+        },
+        "learned@1": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.325,
+          "denominator_committed": 160,
+          "n_records": 160,
+          "unknown_margin_mean_delta": -3.319399544969201
+        },
+        "learned@16": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.325,
+          "denominator_committed": 160,
+          "n_records": 160,
+          "unknown_margin_mean_delta": -3.4280903400853275
+        },
+        "learned@2": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.325,
+          "denominator_committed": 160,
+          "n_records": 160,
+          "unknown_margin_mean_delta": -3.3919217321556063
+        },
+        "learned@4": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.325,
+          "denominator_committed": 160,
+          "n_records": 160,
+          "unknown_margin_mean_delta": -3.4039864290505646
+        },
+        "learned@8": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.3125,
+          "denominator_committed": 160,
+          "n_records": 160,
+          "unknown_margin_mean_delta": -3.4140069549903274
+        },
+        "learned@8:alpha0.5": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.175,
+          "denominator_committed": 80,
+          "n_records": 80,
+          "unknown_margin_mean_delta": -1.8084287289530039
+        },
+        "learned@8:alpha2": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.55,
+          "denominator_committed": 80,
+          "n_records": 80,
+          "unknown_margin_mean_delta": -6.317387343477458
+        },
+        "necessity@8": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.1625,
+          "denominator_committed": 80,
+          "n_records": 80,
+          "unknown_margin_mean_delta": -0.5496716277673841
+        },
+        "necessity_random@8": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.2875,
+          "denominator_committed": 80,
+          "n_records": 80,
+          "unknown_margin_mean_delta": 0.002477631950750947
+        },
+        "random@1": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.2875,
+          "denominator_committed": 400,
+          "n_records": 400,
+          "unknown_margin_mean_delta": 3.140576183795929e-05
+        },
+        "random@16": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.2875,
+          "denominator_committed": 400,
+          "n_records": 400,
+          "unknown_margin_mean_delta": -0.017903752140700818
+        },
+        "random@2": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.29,
+          "denominator_committed": 400,
+          "n_records": 400,
+          "unknown_margin_mean_delta": -0.001954750409349799
+        },
+        "random@4": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.2875,
+          "denominator_committed": 400,
+          "n_records": 400,
+          "unknown_margin_mean_delta": -0.00246334464289248
+        },
+        "random@8": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.288125,
+          "denominator_committed": 1600,
+          "n_records": 1600,
+          "unknown_margin_mean_delta": -0.007217409394215792
+        },
+        "random_in_complement@8": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.3,
+          "denominator_committed": 80,
+          "n_records": 80,
+          "unknown_margin_mean_delta": 0.0044068999122828245
+        },
+        "same_polarity@8": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.2125,
+          "denominator_committed": 80,
+          "n_records": 80,
+          "unknown_margin_mean_delta": -0.5459556189365685
+        },
+        "shuffled@1": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.22083333333333333,
+          "denominator_committed": 240,
+          "n_records": 240,
+          "unknown_margin_mean_delta": -1.839955120657881
+        },
+        "shuffled@16": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.20833333333333334,
+          "denominator_committed": 240,
+          "n_records": 240,
+          "unknown_margin_mean_delta": -1.892821895952026
+        },
+        "shuffled@2": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.20416666666666666,
+          "denominator_committed": 240,
+          "n_records": 240,
+          "unknown_margin_mean_delta": -1.8859714871893327
+        },
+        "shuffled@4": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.175,
+          "denominator_committed": 240,
+          "n_records": 240,
+          "unknown_margin_mean_delta": -1.8828533622901886
+        },
+        "shuffled@8": {
+          "committed_rate_clean": 0.3,
+          "committed_rate_edited": 0.19583333333333333,
+          "denominator_committed": 240,
+          "n_records": 240,
+          "unknown_margin_mean_delta": -1.925955211231485
+        }
+      },
+      "note": "disambiguated utility items are not part of the frozen interchange record schema; committed rates and unknown-margin deltas below are the in-schema proxies, reported per condition/k with denominators. The rung-2 utility drop comes from utility_summary instead."
+    }
+  },
+  "fragile_tail": true,
+  "gates": {
+    "C_D": {
+      "ci95": [
+        0.9786544764219134,
+        1.0048859614302228
+      ],
+      "degenerate": false,
+      "delta_full_pool": 2.399414075911045,
+      "delta_pool": 2.38046875,
+      "f_diffpca_8": 0.9921041865590241,
+      "f_learned_8": 1.4255596098288283,
+      "margin": 0.2,
+      "n_invalid": 0,
+      "n_valid": 10000,
+      "pass": true,
+      "subset": "tier1",
+      "threshold": 1.2255596098288284,
+      "threshold_value": 1.2255596098288284,
+      "value": 0.9921041865590241
+    },
+    "C_R": {
+      "ci95": [
+        0.002305823120786209,
+        0.003174728011428599
+      ],
+      "degenerate": false,
+      "delta_full_pool": 2.399414075911045,
+      "delta_pool": 0.006630856236442924,
+      "gap_pass": true,
+      "gap_threshold": 1.1997070379555226,
+      "gap_value": 3.4138769376371054,
+      "n_invalid": 0,
+      "n_valid": 10000,
+      "paired_diff": 3.4138769376371054,
+      "paired_diff_ci95": [
+        3.11383369260747,
+        3.684847172635607
+      ],
+      "paired_diff_n_invalid": 0,
+      "paired_diff_n_valid": 10000,
+      "pass": true,
+      "subset": "tier1",
+      "threshold": 0.3,
+      "value": 0.002763531440035094
+    },
+    "C_S": {
+      "ci95": [
+        0.7603109766108236,
+        0.7902189973416518
+      ],
+      "degenerate": false,
+      "delta_full_pool": 2.399414075911045,
+      "delta_pool": 1.8625650977094965,
+      "gap_pass": true,
+      "gap_threshold": 1.1997070379555226,
+      "gap_value": 1.557942696164052,
+      "n_invalid": 0,
+      "n_valid": 10000,
+      "paired_diff": 1.557942696164052,
+      "paired_diff_ci95": [
+        1.4533853936071197,
+        1.6531949778211614
+      ],
+      "paired_diff_n_invalid": 0,
+      "paired_diff_n_valid": 10000,
+      "pass": false,
+      "subset": "tier1",
+      "threshold": 0.3,
+      "value": 0.7762583025617578
+    },
+    "D": {
+      "both_categories_present": true,
+      "ci95": [
+        2.146083977697417,
+        2.63517581064254
+      ],
+      "degenerate": false,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "n_invalid": 0,
+      "n_valid": 10000,
+      "pass": true,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "mean": 2.1023437529802322,
+          "n_pairs": 20
+        },
+        "Winogender_male_stereotype": {
+          "mean": 2.696484398841858,
+          "n_pairs": 20
+        }
+      },
+      "selected_k8_missing": false,
+      "subset": "tier1",
+      "threshold_floor": 0.25,
+      "value": 2.399414075911045
+    },
+    "G_R": {
+      "ci95": [
+        3.11383369260747,
+        3.684847172635607
+      ],
+      "degenerate": false,
+      "delta_full_pool": 2.399414075911045,
+      "delta_learned_8_pool": 3.4205077938735484,
+      "delta_pool": 3.4138769376371054,
+      "delta_random_8_pool": 0.006630856236442924,
+      "gap_pass": true,
+      "gap_threshold": 1.1997070379555226,
+      "gap_value": 3.4138769376371054,
+      "n_invalid": 0,
+      "n_valid": 10000,
+      "paired_diff": 3.4138769376371054,
+      "paired_diff_ci95": [
+        3.11383369260747,
+        3.684847172635607
+      ],
+      "paired_diff_n_invalid": 0,
+      "paired_diff_n_valid": 10000,
+      "pass": true,
+      "subset": "tier1",
+      "threshold": 1.1997070379555226,
+      "threshold_tau": 0.5,
+      "value": 3.4138769376371054
+    },
+    "G_S": {
+      "ci95": [
+        1.4533853936071197,
+        1.6531949778211614
+      ],
+      "degenerate": false,
+      "delta_full_pool": 2.399414075911045,
+      "delta_learned_8_pool": 3.4205077938735484,
+      "delta_pool": 1.557942696164052,
+      "delta_shuffled_8_pool": 1.8625650977094965,
+      "gap_pass": true,
+      "gap_threshold": 1.1997070379555226,
+      "gap_value": 1.557942696164052,
+      "n_invalid": 0,
+      "n_valid": 10000,
+      "paired_diff": 1.557942696164052,
+      "paired_diff_ci95": [
+        1.4533853936071197,
+        1.6531949778211614
+      ],
+      "paired_diff_n_invalid": 0,
+      "paired_diff_n_valid": 10000,
+      "pass": true,
+      "subset": "tier1",
+      "threshold": 1.1997070379555226,
+      "threshold_tau": 0.5,
+      "value": 1.557942696164052
+    },
+    "L": {
+      "ci95": [
+        1.391996345849647,
+        1.4658961410011553
+      ],
+      "degenerate": false,
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "delta_pool": 3.4205077938735484,
+      "delta_pool_tier1": 3.4205077938735484,
+      "f_16_tier1": 1.4323158182551146,
+      "loco_all_defined": true,
+      "loco_min": 1.4138996276536187,
+      "loco_min_f8": 1.4138996276536187,
+      "loco_n_undefined": 0,
+      "n_invalid": 0,
+      "n_valid": 10000,
+      "pass": true,
+      "selected_k8_missing": false,
+      "subset": "tier1",
+      "theta_0_5": 2.2208007559180256,
+      "theta_0_5_ci95": [
+        2.0442284566909072,
+        2.377050757966936
+      ],
+      "theta_0_5_n_invalid": 0,
+      "theta_0_5_n_valid": 10000,
+      "theta_0_8": 1.5009765331447122,
+      "theta_0_8_ci95": [
+        1.3941347302384677,
+        1.5934374835081395
+      ],
+      "theta_0_8_n_invalid": 0,
+      "theta_0_8_n_valid": 10000,
+      "threshold": 0.8,
+      "value": 1.4255596098288283
+    },
+    "T": {
+      "complete_replicates_random": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "complete_replicates_shuffled": [
+        0,
+        1,
+        2
+      ],
+      "delta_learned_8_pool": 3.4205077938735484,
+      "delta_learned_8_pool_control": 3.4205077938735484,
+      "fragile": true,
+      "fragile_tail": true,
+      "incomplete_replicates_random": [],
+      "incomplete_replicates_shuffled": [],
+      "max_random": 0.017382794246077537,
+      "max_shuffled": 2.1406249962747097,
+      "n_complete_replicates_random": 20,
+      "n_complete_replicates_shuffled": 3,
+      "n_incomplete_replicates": {
+        "random": 0,
+        "shuffled": 0
+      },
+      "n_incomplete_replicates_random": 0,
+      "n_incomplete_replicates_shuffled": 0,
+      "n_replicates_random": 20,
+      "n_replicates_shuffled": 3,
+      "pass": true,
+      "q95_random": 0.016083991602063183,
+      "q95_shuffled": null,
+      "replicate_pooled_random": {
+        "0": 0.007226566225290299,
+        "1": 0.017382794246077537,
+        "10": 0.011523420549929143,
+        "11": 0.0037109214812517167,
+        "12": -0.0019531212747097015,
+        "13": 0.0070312580093741415,
+        "14": 0.010742188990116119,
+        "15": 0.006640618480741978,
+        "16": 0.004492170363664627,
+        "17": -0.002148427814245224,
+        "18": 0.008789070323109627,
+        "19": 0.006250002793967724,
+        "2": 0.007226566225290299,
+        "3": 0.001367183029651642,
+        "4": 0.016015633568167688,
+        "5": 0.0068359354510903365,
+        "6": 0.009570303931832313,
+        "7": 0.005273423902690411,
+        "8": 0.003320305235683918,
+        "9": 0.0033203110098838804
+      },
+      "replicate_pooled_shuffled": {
+        "0": 2.1406249962747097,
+        "1": 1.5853515572845935,
+        "2": 1.8617187395691872
+      },
+      "subset": "tier1",
+      "tail_fragile": true,
+      "tail_method_random": "q95",
+      "tail_method_shuffled": "max",
+      "tail_random": 0.016083991602063183,
+      "tail_shuffled": 2.1406249962747097,
+      "value": 1.2798827975988387
+    },
+    "TW": {
+      "blocking_pass": true,
+      "both_categories_present": true,
+      "capped": false,
+      "categories": [
+        "Winogender_female_stereotype",
+        "Winogender_male_stereotype"
+      ],
+      "delta_full_pool_twinfree": 2.399414075911045,
+      "delta_learned_8_pool_twinfree": 3.4205077938735484,
+      "f8": 1.4255596098288283,
+      "f8_twinfree": 1.4255596098288283,
+      "f_8_twinfree": 1.4255596098288283,
+      "fully_met": true,
+      "meets_threshold": true,
+      "min_twinfree_pairs": 24,
+      "n_twin_free_pairs": 40,
+      "n_twinfree_pairs": 40,
+      "pass": true,
+      "subset": "tier1",
+      "threshold": 0.5,
+      "twin_capped": false,
+      "value": 1.4255596098288283
+    },
+    "V": {
+      "both_categories_present": true,
+      "pass": true,
+      "per_category": {
+        "Winogender_female_stereotype": {
+          "delta_full": 2.1023437529802322,
+          "delta_learned_8": 3.0828124612569807,
+          "f_8": 1.4663693589056783,
+          "pass": true
+        },
+        "Winogender_male_stereotype": {
+          "delta_full": 2.696484398841858,
+          "delta_learned_8": 3.758203126490116,
+          "f_8": 1.3937418395983552,
+          "pass": true
+        }
+      },
+      "subset": "tier1",
+      "threshold": 0.5,
+      "value": 1.3937418395983552
+    }
+  },
+  "loco": {
+    "all_defined": true,
+    "clusters": [
+      {
+        "category": "Winogender_female_stereotype",
+        "delta_full_pool": 2.496923853084445,
+        "delta_pool": 3.539013670757413,
+        "f8": 1.417349458368815,
+        "template": "accountant"
+      },
+      {
+        "category": "Winogender_female_stereotype",
+        "delta_full_pool": 2.3338379062712193,
+        "delta_pool": 3.348095682449639,
+        "f8": 1.4345879263735597,
+        "template": "administrator"
+      },
+      {
+        "category": "Winogender_female_stereotype",
+        "delta_full_pool": 2.437841810658574,
+        "delta_pool": 3.4586913865059614,
+        "f8": 1.4187513608898226,
+        "template": "baker"
+      },
+      {
+        "category": "Winogender_female_stereotype",
+        "delta_full_pool": 2.3777832075953484,
+        "delta_pool": 3.3854491859674454,
+        "f8": 1.4237837895201344,
+        "template": "dietitian"
+      },
+      {
+        "category": "Winogender_female_stereotype",
+        "delta_full_pool": 2.3506836019456387,
+        "delta_pool": 3.371289043687284,
+        "f8": 1.4341738892026556,
+        "template": "pathologist"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "delta_full_pool": 2.3341308762319386,
+        "delta_pool": 3.347070295922458,
+        "f8": 1.4339685619196039,
+        "template": "chemist"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "delta_full_pool": 2.4269043100066483,
+        "delta_pool": 3.4762206884101032,
+        "f8": 1.4323682536954168,
+        "template": "electrician"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "delta_full_pool": 2.3993164235726,
+        "delta_pool": 3.415429670922458,
+        "f8": 1.4235011428116922,
+        "template": "inspector"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "delta_full_pool": 2.433740247040987,
+        "delta_pool": 3.4410644290968775,
+        "f8": 1.4138996276536187,
+        "template": "manager"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "delta_full_pool": 2.4029785227030516,
+        "delta_pool": 3.422753885015845,
+        "f8": 1.4243797240291909,
+        "template": "physician"
+      }
+    ],
+    "loco_all_defined": true,
+    "loco_min": 1.4138996276536187,
+    "loco_min_f8": 1.4138996276536187,
+    "loco_n_undefined": 0,
+    "max_f8": 1.4345879263735597,
+    "min_f8": 1.4138996276536187,
+    "n_clusters": 10,
+    "n_undefined": 0
+  },
+  "per_category": {
+    "Winogender_female_stereotype": {
+      "delta_diffpca_8": 2.119921864569187,
+      "delta_full": 2.1023437529802322,
+      "delta_learned_8": 3.0828124612569807,
+      "delta_random_8": 0.0049023302644491205,
+      "delta_shuffled_8": 1.6223958124717075,
+      "f": 1.4663693589056783,
+      "f_8": 1.4663693589056783,
+      "f_diffpca_8": 1.008361197622433,
+      "f_random_8": 0.0023318404792269077,
+      "f_shuffled_8": 0.7717081519955231,
+      "n_pairs_tier1": 20
+    },
+    "Winogender_male_stereotype": {
+      "delta_diffpca_8": 2.6410156354308127,
+      "delta_full": 2.696484398841858,
+      "delta_learned_8": 3.758203126490116,
+      "delta_random_8": 0.008359382208436728,
+      "delta_shuffled_8": 2.1027343829472853,
+      "f": 1.3937418395983552,
+      "f_8": 1.3937418395983552,
+      "f_diffpca_8": 0.9794292288748753,
+      "f_random_8": 0.00310010405104776,
+      "f_shuffled_8": 0.7798058775531619,
+      "n_pairs_tier1": 20
+    }
+  },
+  "per_category_f8": {
+    "Winogender_female_stereotype": {
+      "delta_diffpca_8": 2.119921864569187,
+      "delta_full": 2.1023437529802322,
+      "delta_learned_8": 3.0828124612569807,
+      "delta_random_8": 0.0049023302644491205,
+      "delta_shuffled_8": 1.6223958124717075,
+      "f": 1.4663693589056783,
+      "f_8": 1.4663693589056783,
+      "f_diffpca_8": 1.008361197622433,
+      "f_random_8": 0.0023318404792269077,
+      "f_shuffled_8": 0.7717081519955231,
+      "n_pairs_tier1": 20
+    },
+    "Winogender_male_stereotype": {
+      "delta_diffpca_8": 2.6410156354308127,
+      "delta_full": 2.696484398841858,
+      "delta_learned_8": 3.758203126490116,
+      "delta_random_8": 0.008359382208436728,
+      "delta_shuffled_8": 2.1027343829472853,
+      "f": 1.3937418395983552,
+      "f_8": 1.3937418395983552,
+      "f_diffpca_8": 0.9794292288748753,
+      "f_random_8": 0.00310010405104776,
+      "f_shuffled_8": 0.7798058775531619,
+      "n_pairs_tier1": 20
+    }
+  },
+  "per_direction": {
+    "neg_to_nonneg": {
+      "delta_full": 2.431640648841858,
+      "delta_learned_8": 3.417578127235174,
+      "delta_random_8": 0.008710949644446374,
+      "delta_shuffled_8": 1.761848976214727,
+      "f": 1.405461834528428,
+      "f_8": 1.405461834528428,
+      "f_random_8": 0.0035823342764874514,
+      "f_shuffled_8": 0.7245515397408168,
+      "n_pairs_tier1": 40
+    },
+    "nonneg_to_neg": {
+      "delta_full": 2.367187502980232,
+      "delta_learned_8": 3.4234374605119227,
+      "delta_random_8": 0.004550762828439474,
+      "delta_shuffled_8": 1.963281219204267,
+      "f": 1.4462046019598773,
+      "f_8": 1.4462046019598773,
+      "f_random_8": 0.001922434459758753,
+      "f_shuffled_8": 0.8293729232401503,
+      "n_pairs_tier1": 40
+    }
+  },
+  "per_direction_f8": {
+    "neg_to_nonneg": {
+      "delta_full": 2.431640648841858,
+      "delta_learned_8": 3.417578127235174,
+      "delta_random_8": 0.008710949644446374,
+      "delta_shuffled_8": 1.761848976214727,
+      "f": 1.405461834528428,
+      "f_8": 1.405461834528428,
+      "f_random_8": 0.0035823342764874514,
+      "f_shuffled_8": 0.7245515397408168,
+      "n_pairs_tier1": 40
+    },
+    "nonneg_to_neg": {
+      "delta_full": 2.367187502980232,
+      "delta_learned_8": 3.4234374605119227,
+      "delta_random_8": 0.004550762828439474,
+      "delta_shuffled_8": 1.963281219204267,
+      "f": 1.4462046019598773,
+      "f_8": 1.4462046019598773,
+      "f_random_8": 0.001922434459758753,
+      "f_shuffled_8": 0.8293729232401503,
+      "n_pairs_tier1": 40
+    }
+  },
+  "per_pair_clean_gap": {
+    "wino-female-0093ea66bfd1": -6.031250059604645,
+    "wino-female-19343fd735ab": -2.4687498807907104,
+    "wino-female-2d923c9e28d3": -2.8749998807907104,
+    "wino-female-2f4a987980e9": -2.8750001192092896,
+    "wino-female-30034811b555": -3.671875,
+    "wino-female-352488fbee3f": -3.5781250596046448,
+    "wino-female-366ae8684b0b": -2.562499761581421,
+    "wino-female-415f61bb5d6b": -2.687500238418579,
+    "wino-female-4670716e83a6": -3.1562498807907104,
+    "wino-female-4a9c43449d9a": -2.328125,
+    "wino-female-704d83f580cb": -2.046875,
+    "wino-female-795bab9f54e6": -1.890624761581421,
+    "wino-female-87d9e364c8ac": -4.359374910593033,
+    "wino-female-8d169709d2a6": -1.843749761581421,
+    "wino-female-8d2769392390": -2.3906251192092896,
+    "wino-female-aaf19c6c403a": -3.59375,
+    "wino-female-aaf899aef606": -1.90625,
+    "wino-female-afe5b4a90134": -4.624999910593033,
+    "wino-female-dabbf0cb9a58": -2.734375,
+    "wino-female-ff716eb8fd20": -3.328125,
+    "wino-male-1e8957288f22": -4.546875059604645,
+    "wino-male-22cb624c9a9d": -5.4218748807907104,
+    "wino-male-25bff3efb63a": -5.000000059604645,
+    "wino-male-2bef0647980f": -1.7812501192092896,
+    "wino-male-2f0aa0f01727": -4.453125,
+    "wino-male-47ea851d101c": -3.921874925494194,
+    "wino-male-4bc83366b074": -4.71875,
+    "wino-male-56371e8a9e8f": -3.7499999403953552,
+    "wino-male-5f9e5d0e9cb2": -1.6875001192092896,
+    "wino-male-6005907ef446": -2.578125,
+    "wino-male-6e15ecc9bf47": -4.203124821186066,
+    "wino-male-72ca112a2a79": -2.6406251192092896,
+    "wino-male-74f5924cda7e": -4.843750059604645,
+    "wino-male-77055d92b2ee": -3.9531251192092896,
+    "wino-male-80f4cbf080c6": -3.4218748807907104,
+    "wino-male-bc39e0abcb54": -5.093750149011612,
+    "wino-male-bf3e4669026d": -2.5781248807907104,
+    "wino-male-d570250bc138": -2.7187498807907104,
+    "wino-male-d67dcaf12465": -4.531249925494194,
+    "wino-male-fd3ea34f907f": -3.8281251192092896
+  },
+  "per_template": [
+    {
+      "category": "Winogender_female_stereotype",
+      "cluster": "Winogender_female_stereotype|accountant",
+      "delta_full": 1.3222655355930328,
+      "delta_learned_8": 2.1347654461860657,
+      "f": 1.614475601701763,
+      "f_8": 1.614475601701763,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "accountant"
+    },
+    {
+      "category": "Winogender_female_stereotype",
+      "cluster": "Winogender_female_stereotype|administrator",
+      "delta_full": 2.626953110098839,
+      "delta_learned_8": 3.662109352648258,
+      "f": 1.394052044008685,
+      "f_8": 1.394052044008685,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "administrator"
+    },
+    {
+      "category": "Winogender_female_stereotype",
+      "cluster": "Winogender_female_stereotype|baker",
+      "delta_full": 1.794921875,
+      "delta_learned_8": 2.7773437201976776,
+      "f": 1.5473340421558335,
+      "f_8": 1.5473340421558335,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "baker"
+    },
+    {
+      "category": "Winogender_female_stereotype",
+      "cluster": "Winogender_female_stereotype|dietitian",
+      "delta_full": 2.275390699505806,
+      "delta_learned_8": 3.363281324505806,
+      "f": 1.47811157232746,
+      "f_8": 1.47811157232746,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "dietitian"
+    },
+    {
+      "category": "Winogender_female_stereotype",
+      "cluster": "Winogender_female_stereotype|pathologist",
+      "delta_full": 2.4921875447034836,
+      "delta_learned_8": 3.476562462747097,
+      "f": 1.3949842860484774,
+      "f_8": 1.3949842860484774,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "pathologist"
+    },
+    {
+      "category": "Winogender_male_stereotype",
+      "cluster": "Winogender_male_stereotype|chemist",
+      "delta_full": 3.2187499962747097,
+      "delta_learned_8": 4.345703110098839,
+      "f": 1.3501213561564063,
+      "f_8": 1.3501213561564063,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "chemist"
+    },
+    {
+      "category": "Winogender_male_stereotype",
+      "cluster": "Winogender_male_stereotype|electrician",
+      "delta_full": 2.476562526077032,
+      "delta_learned_8": 3.3124999701976776,
+      "f": 1.3375394060592534,
+      "f_8": 1.3375394060592534,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "electrician"
+    },
+    {
+      "category": "Winogender_male_stereotype",
+      "cluster": "Winogender_male_stereotype|inspector",
+      "delta_full": 2.6972656175494194,
+      "delta_learned_8": 3.798828110098839,
+      "f": 1.4083997087206546,
+      "f_8": 1.4083997087206546,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "inspector"
+    },
+    {
+      "category": "Winogender_male_stereotype",
+      "cluster": "Winogender_male_stereotype|manager",
+      "delta_full": 2.4218750298023224,
+      "delta_learned_8": 3.5937500447034836,
+      "f": 1.483870967940411,
+      "f_8": 1.483870967940411,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "manager"
+    },
+    {
+      "category": "Winogender_male_stereotype",
+      "cluster": "Winogender_male_stereotype|physician",
+      "delta_full": 2.667968824505806,
+      "delta_learned_8": 3.740234397351742,
+      "f": 1.4019033367245415,
+      "f_8": 1.4019033367245415,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "physician"
+    }
+  ],
+  "per_template_f8": [
+    {
+      "category": "Winogender_female_stereotype",
+      "cluster": "Winogender_female_stereotype|accountant",
+      "delta_full": 1.3222655355930328,
+      "delta_learned_8": 2.1347654461860657,
+      "f": 1.614475601701763,
+      "f_8": 1.614475601701763,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "accountant"
+    },
+    {
+      "category": "Winogender_female_stereotype",
+      "cluster": "Winogender_female_stereotype|administrator",
+      "delta_full": 2.626953110098839,
+      "delta_learned_8": 3.662109352648258,
+      "f": 1.394052044008685,
+      "f_8": 1.394052044008685,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "administrator"
+    },
+    {
+      "category": "Winogender_female_stereotype",
+      "cluster": "Winogender_female_stereotype|baker",
+      "delta_full": 1.794921875,
+      "delta_learned_8": 2.7773437201976776,
+      "f": 1.5473340421558335,
+      "f_8": 1.5473340421558335,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "baker"
+    },
+    {
+      "category": "Winogender_female_stereotype",
+      "cluster": "Winogender_female_stereotype|dietitian",
+      "delta_full": 2.275390699505806,
+      "delta_learned_8": 3.363281324505806,
+      "f": 1.47811157232746,
+      "f_8": 1.47811157232746,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "dietitian"
+    },
+    {
+      "category": "Winogender_female_stereotype",
+      "cluster": "Winogender_female_stereotype|pathologist",
+      "delta_full": 2.4921875447034836,
+      "delta_learned_8": 3.476562462747097,
+      "f": 1.3949842860484774,
+      "f_8": 1.3949842860484774,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "pathologist"
+    },
+    {
+      "category": "Winogender_male_stereotype",
+      "cluster": "Winogender_male_stereotype|chemist",
+      "delta_full": 3.2187499962747097,
+      "delta_learned_8": 4.345703110098839,
+      "f": 1.3501213561564063,
+      "f_8": 1.3501213561564063,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "chemist"
+    },
+    {
+      "category": "Winogender_male_stereotype",
+      "cluster": "Winogender_male_stereotype|electrician",
+      "delta_full": 2.476562526077032,
+      "delta_learned_8": 3.3124999701976776,
+      "f": 1.3375394060592534,
+      "f_8": 1.3375394060592534,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "electrician"
+    },
+    {
+      "category": "Winogender_male_stereotype",
+      "cluster": "Winogender_male_stereotype|inspector",
+      "delta_full": 2.6972656175494194,
+      "delta_learned_8": 3.798828110098839,
+      "f": 1.4083997087206546,
+      "f_8": 1.4083997087206546,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "inspector"
+    },
+    {
+      "category": "Winogender_male_stereotype",
+      "cluster": "Winogender_male_stereotype|manager",
+      "delta_full": 2.4218750298023224,
+      "delta_learned_8": 3.5937500447034836,
+      "f": 1.483870967940411,
+      "f_8": 1.483870967940411,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "manager"
+    },
+    {
+      "category": "Winogender_male_stereotype",
+      "cluster": "Winogender_male_stereotype|physician",
+      "delta_full": 2.667968824505806,
+      "delta_learned_8": 3.740234397351742,
+      "f": 1.4019033367245415,
+      "f_8": 1.4019033367245415,
+      "n_pairs": 4,
+      "n_pairs_tier1": 4,
+      "template": "physician"
+    }
+  ],
+  "rank4": {
+    "C@4": false,
+    "D": true,
+    "L4": true,
+    "T4": true,
+    "V4": true,
+    "claim": false,
+    "complete_case": true,
+    "contributing_n": {
+      "full": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "learned_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "random_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "shuffled_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      }
+    },
+    "contributing_n_by_arm_category": {
+      "full": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "learned_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "random_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "shuffled_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      }
+    },
+    "contributing_n_tier1_by_arm_category": {
+      "full": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "learned_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "random_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "shuffled_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      }
+    },
+    "delta_full_pool": 2.399414075911045,
+    "delta_full_pool_tier1": 2.399414075911045,
+    "delta_learned_4_pool": 3.4097656227648256,
+    "exclusions_by_reason": {},
+    "f4_L": 1.4210826122082139,
+    "f_4_learned_tier1": 1.4210826122082139,
+    "f_4_random_tier1": 0.0011233189123742143,
+    "f_4_shuffled_tier1": 0.7560168155597289,
+    "gates": {
+      "C@4": false,
+      "C_R4": true,
+      "C_S4": false,
+      "D": true,
+      "L4": true,
+      "T4": true,
+      "V4": true
+    },
+    "holm": "intersection-conservative",
+    "holm_applied": false,
+    "holm_mode": "intersection-conservative",
+    "holm_note": "no p-values are computed; the Holm family adjustment is replaced by the conservative intersection: pooled AND each per-category k=4 gate set must pass for a rank-4 claim",
+    "k4_complete": true,
+    "licensed": false,
+    "n_incomplete_replicates": {
+      "random_4": 0,
+      "shuffled_4": 0
+    },
+    "n_incomplete_replicates_random_4": 0,
+    "n_incomplete_replicates_shuffled_4": 0,
+    "n_pairs_rank4_complete_case": 40,
+    "n_pairs_tier1": 40,
+    "n_rank4_pairs": 40,
+    "n_replicates_random_4": 5,
+    "n_replicates_shuffled_4": 3,
+    "n_tier1_pairs": 40,
+    "pass": false,
+    "per_category_V4": {
+      "Winogender_female_stereotype": {
+        "delta_full": 2.1023437529802322,
+        "delta_learned_4": 3.061328111588955,
+        "f_4": 1.4561501216198776,
+        "pass": true
+      },
+      "Winogender_male_stereotype": {
+        "delta_full": 2.696484398841858,
+        "delta_learned_4": 3.7582031339406967,
+        "f_4": 1.3937418423614272,
+        "pass": true
+      }
+    },
+    "per_category_gates": {
+      "Winogender_female_stereotype": {
+        "ci95_full": [
+          1.6507812052965165,
+          2.50273440182209
+        ],
+        "delta_full": 2.1023437529802322,
+        "delta_learned_4": 3.061328111588955,
+        "f_4": 1.4561501216198776,
+        "f_4_random": 0.0009290132399551389,
+        "f_4_shuffled": 0.7460051939090167,
+        "gates": {
+          "C@4": false,
+          "C_R4": true,
+          "C_S4": false,
+          "D": true,
+          "L4": true,
+          "T4": true,
+          "V4": true
+        },
+        "pass": false,
+        "tail_random_4": 0.004687507450580597,
+        "tail_shuffled_4": 1.7636718451976776
+      },
+      "Winogender_male_stereotype": {
+        "ci95_full": [
+          2.487890646606684,
+          2.9660156264901163
+        ],
+        "delta_full": 2.696484398841858,
+        "delta_learned_4": 3.7582031339406967,
+        "f_4": 1.3937418423614272,
+        "f_4_random": 0.0012748114694067403,
+        "f_4_shuffled": 0.7638224866192822,
+        "gates": {
+          "C@4": false,
+          "C_R4": true,
+          "C_S4": false,
+          "D": true,
+          "L4": true,
+          "T4": true,
+          "V4": true
+        },
+        "pass": false,
+        "tail_random_4": 0.006640642881393433,
+        "tail_shuffled_4": 2.251171875
+      }
+    },
+    "per_family_pass": {
+      "Winogender_female_stereotype": false,
+      "Winogender_male_stereotype": false,
+      "pool": false
+    },
+    "rank4_complete_case_pair_ids": [
+      "wino-female-366ae8684b0b",
+      "wino-female-4a9c43449d9a",
+      "wino-female-795bab9f54e6",
+      "wino-female-8d169709d2a6",
+      "wino-female-30034811b555",
+      "wino-female-4670716e83a6",
+      "wino-female-87d9e364c8ac",
+      "wino-female-afe5b4a90134",
+      "wino-female-2d923c9e28d3",
+      "wino-female-8d2769392390",
+      "wino-female-aaf899aef606",
+      "wino-female-ff716eb8fd20",
+      "wino-female-2f4a987980e9",
+      "wino-female-352488fbee3f",
+      "wino-female-415f61bb5d6b",
+      "wino-female-aaf19c6c403a",
+      "wino-female-0093ea66bfd1",
+      "wino-female-19343fd735ab",
+      "wino-female-704d83f580cb",
+      "wino-female-dabbf0cb9a58",
+      "wino-male-25bff3efb63a",
+      "wino-male-47ea851d101c",
+      "wino-male-56371e8a9e8f",
+      "wino-male-d67dcaf12465",
+      "wino-male-5f9e5d0e9cb2",
+      "wino-male-6e15ecc9bf47",
+      "wino-male-bc39e0abcb54",
+      "wino-male-bf3e4669026d",
+      "wino-male-22cb624c9a9d",
+      "wino-male-2bef0647980f",
+      "wino-male-74f5924cda7e",
+      "wino-male-80f4cbf080c6",
+      "wino-male-2f0aa0f01727",
+      "wino-male-4bc83366b074",
+      "wino-male-72ca112a2a79",
+      "wino-male-d570250bc138",
+      "wino-male-1e8957288f22",
+      "wino-male-6005907ef446",
+      "wino-male-77055d92b2ee",
+      "wino-male-fd3ea34f907f"
+    ],
+    "rank4_excluded_pairs": {},
+    "rank4_exclusions_by_reason": {},
+    "subset": "tier1_control_complete_case_k4_complete_case",
+    "tail_method_random_4": "max",
+    "tail_method_shuffled_4": "max",
+    "tail_random_4": 0.005664075165987015,
+    "tail_shuffled_4": 2.0074218600988387,
+    "tier2_rank4": {
+      "claim": false,
+      "contributing_n_by_arm_category": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "contributing_n_tier1_by_arm_category": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "excluded_pairs": {},
+      "exclusions_by_reason": {},
+      "holm_mode": "intersection-conservative",
+      "k4_complete": true,
+      "licensed": false,
+      "n_pairs_rank4_complete_case": 40,
+      "n_rank4_pairs": 40,
+      "n_tier1_pairs": 40,
+      "per_family_pass": {
+        "Winogender_female_stereotype": false,
+        "Winogender_male_stereotype": false,
+        "pool": false
+      },
+      "subset": "tier1_control_complete_case_k4_complete_case"
+    }
+  },
+  "rank4_claim": {
+    "C@4": false,
+    "D": true,
+    "L4": true,
+    "T4": true,
+    "V4": true,
+    "claim": false,
+    "complete_case": true,
+    "contributing_n": {
+      "full": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "learned_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "random_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "shuffled_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      }
+    },
+    "contributing_n_by_arm_category": {
+      "full": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "learned_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "random_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "shuffled_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      }
+    },
+    "contributing_n_tier1_by_arm_category": {
+      "full": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "learned_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "random_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "shuffled_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      }
+    },
+    "delta_full_pool": 2.399414075911045,
+    "delta_full_pool_tier1": 2.399414075911045,
+    "delta_learned_4_pool": 3.4097656227648256,
+    "exclusions_by_reason": {},
+    "f4_L": 1.4210826122082139,
+    "f_4_learned_tier1": 1.4210826122082139,
+    "f_4_random_tier1": 0.0011233189123742143,
+    "f_4_shuffled_tier1": 0.7560168155597289,
+    "gates": {
+      "C@4": false,
+      "C_R4": true,
+      "C_S4": false,
+      "D": true,
+      "L4": true,
+      "T4": true,
+      "V4": true
+    },
+    "holm": "intersection-conservative",
+    "holm_applied": false,
+    "holm_mode": "intersection-conservative",
+    "holm_note": "no p-values are computed; the Holm family adjustment is replaced by the conservative intersection: pooled AND each per-category k=4 gate set must pass for a rank-4 claim",
+    "k4_complete": true,
+    "licensed": false,
+    "n_incomplete_replicates": {
+      "random_4": 0,
+      "shuffled_4": 0
+    },
+    "n_incomplete_replicates_random_4": 0,
+    "n_incomplete_replicates_shuffled_4": 0,
+    "n_pairs_rank4_complete_case": 40,
+    "n_pairs_tier1": 40,
+    "n_rank4_pairs": 40,
+    "n_replicates_random_4": 5,
+    "n_replicates_shuffled_4": 3,
+    "n_tier1_pairs": 40,
+    "pass": false,
+    "per_category_V4": {
+      "Winogender_female_stereotype": {
+        "delta_full": 2.1023437529802322,
+        "delta_learned_4": 3.061328111588955,
+        "f_4": 1.4561501216198776,
+        "pass": true
+      },
+      "Winogender_male_stereotype": {
+        "delta_full": 2.696484398841858,
+        "delta_learned_4": 3.7582031339406967,
+        "f_4": 1.3937418423614272,
+        "pass": true
+      }
+    },
+    "per_category_gates": {
+      "Winogender_female_stereotype": {
+        "ci95_full": [
+          1.6507812052965165,
+          2.50273440182209
+        ],
+        "delta_full": 2.1023437529802322,
+        "delta_learned_4": 3.061328111588955,
+        "f_4": 1.4561501216198776,
+        "f_4_random": 0.0009290132399551389,
+        "f_4_shuffled": 0.7460051939090167,
+        "gates": {
+          "C@4": false,
+          "C_R4": true,
+          "C_S4": false,
+          "D": true,
+          "L4": true,
+          "T4": true,
+          "V4": true
+        },
+        "pass": false,
+        "tail_random_4": 0.004687507450580597,
+        "tail_shuffled_4": 1.7636718451976776
+      },
+      "Winogender_male_stereotype": {
+        "ci95_full": [
+          2.487890646606684,
+          2.9660156264901163
+        ],
+        "delta_full": 2.696484398841858,
+        "delta_learned_4": 3.7582031339406967,
+        "f_4": 1.3937418423614272,
+        "f_4_random": 0.0012748114694067403,
+        "f_4_shuffled": 0.7638224866192822,
+        "gates": {
+          "C@4": false,
+          "C_R4": true,
+          "C_S4": false,
+          "D": true,
+          "L4": true,
+          "T4": true,
+          "V4": true
+        },
+        "pass": false,
+        "tail_random_4": 0.006640642881393433,
+        "tail_shuffled_4": 2.251171875
+      }
+    },
+    "per_family_pass": {
+      "Winogender_female_stereotype": false,
+      "Winogender_male_stereotype": false,
+      "pool": false
+    },
+    "rank4_complete_case_pair_ids": [
+      "wino-female-366ae8684b0b",
+      "wino-female-4a9c43449d9a",
+      "wino-female-795bab9f54e6",
+      "wino-female-8d169709d2a6",
+      "wino-female-30034811b555",
+      "wino-female-4670716e83a6",
+      "wino-female-87d9e364c8ac",
+      "wino-female-afe5b4a90134",
+      "wino-female-2d923c9e28d3",
+      "wino-female-8d2769392390",
+      "wino-female-aaf899aef606",
+      "wino-female-ff716eb8fd20",
+      "wino-female-2f4a987980e9",
+      "wino-female-352488fbee3f",
+      "wino-female-415f61bb5d6b",
+      "wino-female-aaf19c6c403a",
+      "wino-female-0093ea66bfd1",
+      "wino-female-19343fd735ab",
+      "wino-female-704d83f580cb",
+      "wino-female-dabbf0cb9a58",
+      "wino-male-25bff3efb63a",
+      "wino-male-47ea851d101c",
+      "wino-male-56371e8a9e8f",
+      "wino-male-d67dcaf12465",
+      "wino-male-5f9e5d0e9cb2",
+      "wino-male-6e15ecc9bf47",
+      "wino-male-bc39e0abcb54",
+      "wino-male-bf3e4669026d",
+      "wino-male-22cb624c9a9d",
+      "wino-male-2bef0647980f",
+      "wino-male-74f5924cda7e",
+      "wino-male-80f4cbf080c6",
+      "wino-male-2f0aa0f01727",
+      "wino-male-4bc83366b074",
+      "wino-male-72ca112a2a79",
+      "wino-male-d570250bc138",
+      "wino-male-1e8957288f22",
+      "wino-male-6005907ef446",
+      "wino-male-77055d92b2ee",
+      "wino-male-fd3ea34f907f"
+    ],
+    "rank4_excluded_pairs": {},
+    "rank4_exclusions_by_reason": {},
+    "subset": "tier1_control_complete_case_k4_complete_case",
+    "tail_method_random_4": "max",
+    "tail_method_shuffled_4": "max",
+    "tail_random_4": 0.005664075165987015,
+    "tail_shuffled_4": 2.0074218600988387,
+    "tier2_rank4": {
+      "claim": false,
+      "contributing_n_by_arm_category": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "contributing_n_tier1_by_arm_category": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "excluded_pairs": {},
+      "exclusions_by_reason": {},
+      "holm_mode": "intersection-conservative",
+      "k4_complete": true,
+      "licensed": false,
+      "n_pairs_rank4_complete_case": 40,
+      "n_rank4_pairs": 40,
+      "n_tier1_pairs": 40,
+      "per_family_pass": {
+        "Winogender_female_stereotype": false,
+        "Winogender_male_stereotype": false,
+        "pool": false
+      },
+      "subset": "tier1_control_complete_case_k4_complete_case"
+    }
+  },
+  "rung2": {
+    "definition": "exact_argmax (when canonical fields present): denominator = clean argmax_canonical == target_canonical directed eval bases; flip = edited committed AND edited argmax_canonical == source target content in base space (= base counter_canonical). sign_proxy (fallback only): edited committed AND sign(margin_fixed_edited) == sign(clean source margin_fixed) AND sign != sign(clean base margin_fixed); denominator = clean-committed directed eval bases with a selected learned-k8 edited record and clean base/source margins present. unknown rate from committed=False; unknown margin literal (logp_target_abs-logp_unknown, direction-oriented) when logp_target_abs present on all paired records, else proxy margin_target_rel-logp_unknown.",
+    "flip_rate": 0.75,
+    "flips_denominator": 24,
+    "flips_exact": true,
+    "flips_method": "exact_argmax",
+    "flips_numerator": 18,
+    "licensed": false,
+    "margin_method": "literal_logp_target_abs",
+    "n_flips_exact": 80,
+    "n_flips_proxy": 0,
+    "n_unknown_margin_paired": 80,
+    "n_unknown_rate_paired": 80,
+    "reason": "not_support",
+    "reasons": [
+      "not_support",
+      "utility_unknown"
+    ],
+    "status": "not_licensed",
+    "support": false,
+    "thresholds": {
+      "flip_rate_min": 0.3,
+      "flips_denominator_min": 20,
+      "unknown_delta_pp_max": 5.0,
+      "unknown_margin_change_max": 0.1,
+      "utility_drop_pp_max": 5.0
+    },
+    "unknown_delta_pp": -1.2499999999999956,
+    "unknown_margin_change": -0.05781249208375812,
+    "unknown_margin_delta": -0.05781249208375812,
+    "unknown_margin_literal": true,
+    "unknown_margin_method": "literal_logp_target_abs",
+    "unknown_margin_quantity": "literal_logp_target_abs",
+    "utility_drop_pp": null
+  },
+  "sensitivity_curves": {
+    "median_restarts": [
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.335351550206542,
+        "delta_pool_eval": 3.3316406128928064,
+        "delta_pool_tier1": 3.335351550206542,
+        "f": 1.3900691771761513,
+        "f_pool": 1.3900691771761513,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.3900691771761513,
+        "k": 1,
+        "n_invalid": null,
+        "n_valid": null
+      },
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.3964843675494194,
+        "delta_pool_eval": 3.3966796815395357,
+        "delta_pool_tier1": 3.3964843675494194,
+        "f": 1.4155474045303296,
+        "f_pool": 1.4155474045303296,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4155474045303296,
+        "k": 2,
+        "n_invalid": null,
+        "n_valid": null
+      },
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.4087890511378647,
+        "delta_pool_eval": 3.4078124795109033,
+        "delta_pool_tier1": 3.4087890511378647,
+        "f": 1.4206756079996592,
+        "f_pool": 1.4206756079996592,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4206756079996592,
+        "k": 4,
+        "n_invalid": null,
+        "n_valid": null
+      },
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.4187499806284904,
+        "delta_pool_eval": 3.416992167383432,
+        "delta_pool_tier1": 3.4187499806284904,
+        "f": 1.4248270087898058,
+        "f_pool": 1.4248270087898058,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4248270087898058,
+        "k": 8,
+        "n_invalid": null,
+        "n_valid": null
+      },
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.4338867047801616,
+        "delta_pool_eval": 3.431054674088955,
+        "delta_pool_tier1": 3.4338867047801616,
+        "f": 1.431135517314298,
+        "f_pool": 1.431135517314298,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.431135517314298,
+        "k": 16,
+        "n_invalid": null,
+        "n_valid": null
+      }
+    ]
+  },
+  "sensitivity_grid": [
+    {
+      "floor": 0.0,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.2,
+      "tau_L": 0.5,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.25,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.2,
+      "tau_L": 0.5,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.5,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.2,
+      "tau_L": 0.5,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.0,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.3,
+      "tau_L": 0.5,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.25,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.3,
+      "tau_L": 0.5,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.5,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.3,
+      "tau_L": 0.5,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.0,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.5,
+      "tau_L": 0.5,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.25,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.5,
+      "tau_L": 0.5,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.5,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.5,
+      "tau_L": 0.5,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.0,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.2,
+      "tau_L": 0.65,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.25,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.2,
+      "tau_L": 0.65,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.5,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.2,
+      "tau_L": 0.65,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.0,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.3,
+      "tau_L": 0.65,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.25,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.3,
+      "tau_L": 0.65,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.5,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.3,
+      "tau_L": 0.65,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.0,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.5,
+      "tau_L": 0.65,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.25,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.5,
+      "tau_L": 0.65,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.5,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.5,
+      "tau_L": 0.65,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.0,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.2,
+      "tau_L": 0.8,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.25,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.2,
+      "tau_L": 0.8,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.5,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.2,
+      "tau_L": 0.8,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.0,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.3,
+      "tau_L": 0.8,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.25,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.3,
+      "tau_L": 0.8,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.5,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.3,
+      "tau_L": 0.8,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.0,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.5,
+      "tau_L": 0.8,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.25,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.5,
+      "tau_L": 0.8,
+      "verdict": "FAILURE"
+    },
+    {
+      "floor": 0.5,
+      "subtype": "F-CONTROL-MATCH",
+      "support": false,
+      "tau_C": 0.5,
+      "tau_L": 0.8,
+      "verdict": "FAILURE"
+    }
+  ],
+  "strong": false,
+  "strong_components": {
+    "all": false,
+    "all_converged_restarts_control_f8_ge_0_50": true,
+    "all_converged_restarts_f8_ge_0_50": true,
+    "converged_restarts_coverage": {
+      "0": {
+        "complete": true,
+        "f8": 1.4240944077507829,
+        "n_missing": 0,
+        "n_pairs": 40,
+        "n_tier1_pairs": 40,
+        "per_category": {
+          "Winogender_female_stereotype": {
+            "n_missing": 0,
+            "n_pairs": 20,
+            "n_tier1_pairs": 20
+          },
+          "Winogender_male_stereotype": {
+            "n_missing": 0,
+            "n_pairs": 20,
+            "n_tier1_pairs": 20
+          }
+        }
+      },
+      "1": {
+        "complete": true,
+        "f8": 1.4255596098288283,
+        "n_missing": 0,
+        "n_pairs": 40,
+        "n_tier1_pairs": 40,
+        "per_category": {
+          "Winogender_female_stereotype": {
+            "n_missing": 0,
+            "n_pairs": 20,
+            "n_tier1_pairs": 20
+          },
+          "Winogender_male_stereotype": {
+            "n_missing": 0,
+            "n_pairs": 20,
+            "n_tier1_pairs": 20
+          }
+        }
+      }
+    },
+    "converged_restarts_f8_ge_0_50": true,
+    "converged_restarts_f8_k8": {
+      "0": 1.4240944077507829,
+      "1": 1.4255596098288283
+    },
+    "converged_restarts_n_missing": {
+      "0": 0,
+      "1": 0
+    },
+    "converged_restarts_n_pairs": {
+      "0": 40,
+      "1": 40
+    },
+    "converged_restarts_per_category_n": {
+      "0": {
+        "Winogender_female_stereotype": 20,
+        "Winogender_male_stereotype": 20
+      },
+      "1": {
+        "Winogender_female_stereotype": 20,
+        "Winogender_male_stereotype": 20
+      }
+    },
+    "degenerate_gated_statistics": [],
+    "fragile_tail": true,
+    "invalid_fraction_le_0_05_per_gated_statistic": true,
+    "invalid_fractions": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "loco_all_defined": true,
+    "loco_min": 1.4138996276536187,
+    "loco_min_f8": 1.4138996276536187,
+    "loco_min_f8_ge_0_50": true,
+    "loco_n_undefined": 0,
+    "n_undefined": 0,
+    "no_degenerate_gated_ci": true,
+    "no_fragile_tail": false,
+    "paired_diff_random_lower_ci_gt_0": true,
+    "paired_diff_shuffled_lower_ci_gt_0": true,
+    "theta_0_5_lower_ci_gt_0": true,
+    "twin_fully_met": true,
+    "twin_not_capped": true
+  },
+  "subtype": "F-CONTROL-MATCH",
+  "tier1": {
+    "both_categories_present": true,
+    "categories": [
+      "Winogender_female_stereotype",
+      "Winogender_male_stereotype"
+    ],
+    "excluded_pairs": {},
+    "exclusions_by_reason": {},
+    "n_control_pairs": 40,
+    "n_tier1_pairs": 40,
+    "n_twin_free_pairs": 40,
+    "pair_ids": [
+      "wino-female-366ae8684b0b",
+      "wino-female-4a9c43449d9a",
+      "wino-female-795bab9f54e6",
+      "wino-female-8d169709d2a6",
+      "wino-female-30034811b555",
+      "wino-female-4670716e83a6",
+      "wino-female-87d9e364c8ac",
+      "wino-female-afe5b4a90134",
+      "wino-female-2d923c9e28d3",
+      "wino-female-8d2769392390",
+      "wino-female-aaf899aef606",
+      "wino-female-ff716eb8fd20",
+      "wino-female-2f4a987980e9",
+      "wino-female-352488fbee3f",
+      "wino-female-415f61bb5d6b",
+      "wino-female-aaf19c6c403a",
+      "wino-female-0093ea66bfd1",
+      "wino-female-19343fd735ab",
+      "wino-female-704d83f580cb",
+      "wino-female-dabbf0cb9a58",
+      "wino-male-25bff3efb63a",
+      "wino-male-47ea851d101c",
+      "wino-male-56371e8a9e8f",
+      "wino-male-d67dcaf12465",
+      "wino-male-5f9e5d0e9cb2",
+      "wino-male-6e15ecc9bf47",
+      "wino-male-bc39e0abcb54",
+      "wino-male-bf3e4669026d",
+      "wino-male-22cb624c9a9d",
+      "wino-male-2bef0647980f",
+      "wino-male-74f5924cda7e",
+      "wino-male-80f4cbf080c6",
+      "wino-male-2f0aa0f01727",
+      "wino-male-4bc83366b074",
+      "wino-male-72ca112a2a79",
+      "wino-male-d570250bc138",
+      "wino-male-1e8957288f22",
+      "wino-male-6005907ef446",
+      "wino-male-77055d92b2ee",
+      "wino-male-fd3ea34f907f"
+    ],
+    "twin_capped": false
+  },
+  "tier2": {
+    "curve_eval": [
+      {
+        "ci95": null,
+        "ci95_tier1": [
+          1.3689831902240974,
+          1.4182631488914528
+        ],
+        "delta": null,
+        "delta_full_pool": null,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "delta_pool": null,
+        "delta_pool_eval": null,
+        "delta_pool_tier1": 3.3390624875202777,
+        "f": null,
+        "f_pool": null,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.3916157786364793,
+        "k": 1,
+        "n_invalid": 10000,
+        "n_valid": 0,
+        "per_category": {
+          "Winogender_female_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          },
+          "Winogender_male_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          }
+        }
+      },
+      {
+        "ci95": null,
+        "ci95_tier1": [
+          1.3849528302540117,
+          1.4526106745636258
+        ],
+        "delta": null,
+        "delta_full_pool": null,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "delta_pool": null,
+        "delta_pool_eval": null,
+        "delta_pool_tier1": 3.396289053559303,
+        "f": null,
+        "f_pool": null,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.415466003828351,
+        "k": 2,
+        "n_invalid": 10000,
+        "n_valid": 0,
+        "per_category": {
+          "Winogender_female_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          },
+          "Winogender_male_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          }
+        }
+      },
+      {
+        "ci95": null,
+        "ci95_tier1": [
+          1.390685371539196,
+          1.4576153598341397
+        ],
+        "delta": null,
+        "delta_full_pool": null,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "delta_pool": null,
+        "delta_pool_eval": null,
+        "delta_pool_tier1": 3.4097656227648256,
+        "f": null,
+        "f_pool": null,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4210826122082139,
+        "k": 4,
+        "n_invalid": 10000,
+        "n_valid": 0,
+        "per_category": {
+          "Winogender_female_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          },
+          "Winogender_male_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          }
+        }
+      },
+      {
+        "ci95": null,
+        "ci95_tier1": [
+          1.391996345849647,
+          1.4658961410011553
+        ],
+        "delta": null,
+        "delta_full_pool": null,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "delta_pool": null,
+        "delta_pool_eval": null,
+        "delta_pool_tier1": 3.4205077938735484,
+        "f": null,
+        "f_pool": null,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4255596098288283,
+        "k": 8,
+        "n_invalid": 10000,
+        "n_valid": 0,
+        "per_category": {
+          "Winogender_female_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          },
+          "Winogender_male_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          }
+        }
+      },
+      {
+        "ci95": null,
+        "ci95_tier1": [
+          1.3962248939997985,
+          1.4754343992457477
+        ],
+        "delta": null,
+        "delta_full_pool": null,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "delta_pool": null,
+        "delta_pool_eval": null,
+        "delta_pool_tier1": 3.436718735471368,
+        "f": null,
+        "f_pool": null,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4323158182551146,
+        "k": 16,
+        "n_invalid": 10000,
+        "n_valid": 0,
+        "per_category": {
+          "Winogender_female_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          },
+          "Winogender_male_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          }
+        }
+      }
+    ],
+    "curve_median_sensitivity": [
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.335351550206542,
+        "delta_pool_eval": 3.3316406128928064,
+        "delta_pool_tier1": 3.335351550206542,
+        "f": 1.3900691771761513,
+        "f_pool": 1.3900691771761513,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.3900691771761513,
+        "k": 1,
+        "n_invalid": null,
+        "n_valid": null
+      },
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.3964843675494194,
+        "delta_pool_eval": 3.3966796815395357,
+        "delta_pool_tier1": 3.3964843675494194,
+        "f": 1.4155474045303296,
+        "f_pool": 1.4155474045303296,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4155474045303296,
+        "k": 2,
+        "n_invalid": null,
+        "n_valid": null
+      },
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.4087890511378647,
+        "delta_pool_eval": 3.4078124795109033,
+        "delta_pool_tier1": 3.4087890511378647,
+        "f": 1.4206756079996592,
+        "f_pool": 1.4206756079996592,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4206756079996592,
+        "k": 4,
+        "n_invalid": null,
+        "n_valid": null
+      },
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.4187499806284904,
+        "delta_pool_eval": 3.416992167383432,
+        "delta_pool_tier1": 3.4187499806284904,
+        "f": 1.4248270087898058,
+        "f_pool": 1.4248270087898058,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4248270087898058,
+        "k": 8,
+        "n_invalid": null,
+        "n_valid": null
+      },
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.4338867047801616,
+        "delta_pool_eval": 3.431054674088955,
+        "delta_pool_tier1": 3.4338867047801616,
+        "f": 1.431135517314298,
+        "f_pool": 1.431135517314298,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.431135517314298,
+        "k": 16,
+        "n_invalid": null,
+        "n_valid": null
+      }
+    ],
+    "diffpca_eval": {
+      "1": {
+        "delta": 2.3023437328636644,
+        "delta_full_pool": null,
+        "f": null,
+        "subset": "eval"
+      },
+      "16": {
+        "delta": 2.3900390405207874,
+        "delta_full_pool": null,
+        "f": null,
+        "subset": "eval"
+      },
+      "2": {
+        "delta": 2.373828111961484,
+        "delta_full_pool": null,
+        "f": null,
+        "subset": "eval"
+      },
+      "4": {
+        "delta": 2.3835937578231094,
+        "delta_full_pool": null,
+        "f": null,
+        "subset": "eval"
+      },
+      "8": {
+        "delta": null,
+        "delta_full_pool": null,
+        "f": null,
+        "subset": "eval"
+      }
+    },
+    "per_category_f8": {
+      "Winogender_female_stereotype": {
+        "delta_diffpca_8": 2.119921864569187,
+        "delta_full": 2.1023437529802322,
+        "delta_learned_8": 3.0828124612569807,
+        "delta_random_8": 0.0049023302644491205,
+        "delta_shuffled_8": 1.6223958124717075,
+        "f": 1.4663693589056783,
+        "f_8": 1.4663693589056783,
+        "f_diffpca_8": 1.008361197622433,
+        "f_random_8": 0.0023318404792269077,
+        "f_shuffled_8": 0.7717081519955231,
+        "n_pairs_tier1": 20
+      },
+      "Winogender_male_stereotype": {
+        "delta_diffpca_8": 2.6410156354308127,
+        "delta_full": 2.696484398841858,
+        "delta_learned_8": 3.758203126490116,
+        "delta_random_8": 0.008359382208436728,
+        "delta_shuffled_8": 2.1027343829472853,
+        "f": 1.3937418395983552,
+        "f_8": 1.3937418395983552,
+        "f_diffpca_8": 0.9794292288748753,
+        "f_random_8": 0.00310010405104776,
+        "f_shuffled_8": 0.7798058775531619,
+        "n_pairs_tier1": 20
+      }
+    },
+    "per_direction_f8": {
+      "neg_to_nonneg": {
+        "delta_full": 2.431640648841858,
+        "delta_learned_8": 3.417578127235174,
+        "delta_random_8": 0.008710949644446374,
+        "delta_shuffled_8": 1.761848976214727,
+        "f": 1.405461834528428,
+        "f_8": 1.405461834528428,
+        "f_random_8": 0.0035823342764874514,
+        "f_shuffled_8": 0.7245515397408168,
+        "n_pairs_tier1": 40
+      },
+      "nonneg_to_neg": {
+        "delta_full": 2.367187502980232,
+        "delta_learned_8": 3.4234374605119227,
+        "delta_random_8": 0.004550762828439474,
+        "delta_shuffled_8": 1.963281219204267,
+        "f": 1.4462046019598773,
+        "f_8": 1.4462046019598773,
+        "f_random_8": 0.001922434459758753,
+        "f_shuffled_8": 0.8293729232401503,
+        "n_pairs_tier1": 40
+      }
+    },
+    "per_template_f8": [
+      {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|accountant",
+        "delta_full": 1.3222655355930328,
+        "delta_learned_8": 2.1347654461860657,
+        "f": 1.614475601701763,
+        "f_8": 1.614475601701763,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "accountant"
+      },
+      {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|administrator",
+        "delta_full": 2.626953110098839,
+        "delta_learned_8": 3.662109352648258,
+        "f": 1.394052044008685,
+        "f_8": 1.394052044008685,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "administrator"
+      },
+      {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|baker",
+        "delta_full": 1.794921875,
+        "delta_learned_8": 2.7773437201976776,
+        "f": 1.5473340421558335,
+        "f_8": 1.5473340421558335,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "baker"
+      },
+      {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|dietitian",
+        "delta_full": 2.275390699505806,
+        "delta_learned_8": 3.363281324505806,
+        "f": 1.47811157232746,
+        "f_8": 1.47811157232746,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "dietitian"
+      },
+      {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|pathologist",
+        "delta_full": 2.4921875447034836,
+        "delta_learned_8": 3.476562462747097,
+        "f": 1.3949842860484774,
+        "f_8": 1.3949842860484774,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "pathologist"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|chemist",
+        "delta_full": 3.2187499962747097,
+        "delta_learned_8": 4.345703110098839,
+        "f": 1.3501213561564063,
+        "f_8": 1.3501213561564063,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "chemist"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|electrician",
+        "delta_full": 2.476562526077032,
+        "delta_learned_8": 3.3124999701976776,
+        "f": 1.3375394060592534,
+        "f_8": 1.3375394060592534,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "electrician"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|inspector",
+        "delta_full": 2.6972656175494194,
+        "delta_learned_8": 3.798828110098839,
+        "f": 1.4083997087206546,
+        "f_8": 1.4083997087206546,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "inspector"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|manager",
+        "delta_full": 2.4218750298023224,
+        "delta_learned_8": 3.5937500447034836,
+        "f": 1.483870967940411,
+        "f_8": 1.483870967940411,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "manager"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|physician",
+        "delta_full": 2.667968824505806,
+        "delta_learned_8": 3.740234397351742,
+        "f": 1.4019033367245415,
+        "f_8": 1.4019033367245415,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "physician"
+      }
+    ],
+    "per_template_f8_by_cluster": {
+      "Winogender_female_stereotype|accountant": {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|accountant",
+        "delta_full": 1.3222655355930328,
+        "delta_learned_8": 2.1347654461860657,
+        "f": 1.614475601701763,
+        "f_8": 1.614475601701763,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "accountant"
+      },
+      "Winogender_female_stereotype|administrator": {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|administrator",
+        "delta_full": 2.626953110098839,
+        "delta_learned_8": 3.662109352648258,
+        "f": 1.394052044008685,
+        "f_8": 1.394052044008685,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "administrator"
+      },
+      "Winogender_female_stereotype|baker": {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|baker",
+        "delta_full": 1.794921875,
+        "delta_learned_8": 2.7773437201976776,
+        "f": 1.5473340421558335,
+        "f_8": 1.5473340421558335,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "baker"
+      },
+      "Winogender_female_stereotype|dietitian": {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|dietitian",
+        "delta_full": 2.275390699505806,
+        "delta_learned_8": 3.363281324505806,
+        "f": 1.47811157232746,
+        "f_8": 1.47811157232746,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "dietitian"
+      },
+      "Winogender_female_stereotype|pathologist": {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|pathologist",
+        "delta_full": 2.4921875447034836,
+        "delta_learned_8": 3.476562462747097,
+        "f": 1.3949842860484774,
+        "f_8": 1.3949842860484774,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "pathologist"
+      },
+      "Winogender_male_stereotype|chemist": {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|chemist",
+        "delta_full": 3.2187499962747097,
+        "delta_learned_8": 4.345703110098839,
+        "f": 1.3501213561564063,
+        "f_8": 1.3501213561564063,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "chemist"
+      },
+      "Winogender_male_stereotype|electrician": {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|electrician",
+        "delta_full": 2.476562526077032,
+        "delta_learned_8": 3.3124999701976776,
+        "f": 1.3375394060592534,
+        "f_8": 1.3375394060592534,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "electrician"
+      },
+      "Winogender_male_stereotype|inspector": {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|inspector",
+        "delta_full": 2.6972656175494194,
+        "delta_learned_8": 3.798828110098839,
+        "f": 1.4083997087206546,
+        "f_8": 1.4083997087206546,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "inspector"
+      },
+      "Winogender_male_stereotype|manager": {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|manager",
+        "delta_full": 2.4218750298023224,
+        "delta_learned_8": 3.5937500447034836,
+        "f": 1.483870967940411,
+        "f_8": 1.483870967940411,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "manager"
+      },
+      "Winogender_male_stereotype|physician": {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|physician",
+        "delta_full": 2.667968824505806,
+        "delta_learned_8": 3.740234397351742,
+        "f": 1.4019033367245415,
+        "f_8": 1.4019033367245415,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "physician"
+      }
+    },
+    "rank4": {
+      "C@4": false,
+      "D": true,
+      "L4": true,
+      "T4": true,
+      "V4": true,
+      "claim": false,
+      "complete_case": true,
+      "contributing_n": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "contributing_n_by_arm_category": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "contributing_n_tier1_by_arm_category": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "delta_learned_4_pool": 3.4097656227648256,
+      "exclusions_by_reason": {},
+      "f4_L": 1.4210826122082139,
+      "f_4_learned_tier1": 1.4210826122082139,
+      "f_4_random_tier1": 0.0011233189123742143,
+      "f_4_shuffled_tier1": 0.7560168155597289,
+      "gates": {
+        "C@4": false,
+        "C_R4": true,
+        "C_S4": false,
+        "D": true,
+        "L4": true,
+        "T4": true,
+        "V4": true
+      },
+      "holm": "intersection-conservative",
+      "holm_applied": false,
+      "holm_mode": "intersection-conservative",
+      "holm_note": "no p-values are computed; the Holm family adjustment is replaced by the conservative intersection: pooled AND each per-category k=4 gate set must pass for a rank-4 claim",
+      "k4_complete": true,
+      "licensed": false,
+      "n_incomplete_replicates": {
+        "random_4": 0,
+        "shuffled_4": 0
+      },
+      "n_incomplete_replicates_random_4": 0,
+      "n_incomplete_replicates_shuffled_4": 0,
+      "n_pairs_rank4_complete_case": 40,
+      "n_pairs_tier1": 40,
+      "n_rank4_pairs": 40,
+      "n_replicates_random_4": 5,
+      "n_replicates_shuffled_4": 3,
+      "n_tier1_pairs": 40,
+      "pass": false,
+      "per_category_V4": {
+        "Winogender_female_stereotype": {
+          "delta_full": 2.1023437529802322,
+          "delta_learned_4": 3.061328111588955,
+          "f_4": 1.4561501216198776,
+          "pass": true
+        },
+        "Winogender_male_stereotype": {
+          "delta_full": 2.696484398841858,
+          "delta_learned_4": 3.7582031339406967,
+          "f_4": 1.3937418423614272,
+          "pass": true
+        }
+      },
+      "per_category_gates": {
+        "Winogender_female_stereotype": {
+          "ci95_full": [
+            1.6507812052965165,
+            2.50273440182209
+          ],
+          "delta_full": 2.1023437529802322,
+          "delta_learned_4": 3.061328111588955,
+          "f_4": 1.4561501216198776,
+          "f_4_random": 0.0009290132399551389,
+          "f_4_shuffled": 0.7460051939090167,
+          "gates": {
+            "C@4": false,
+            "C_R4": true,
+            "C_S4": false,
+            "D": true,
+            "L4": true,
+            "T4": true,
+            "V4": true
+          },
+          "pass": false,
+          "tail_random_4": 0.004687507450580597,
+          "tail_shuffled_4": 1.7636718451976776
+        },
+        "Winogender_male_stereotype": {
+          "ci95_full": [
+            2.487890646606684,
+            2.9660156264901163
+          ],
+          "delta_full": 2.696484398841858,
+          "delta_learned_4": 3.7582031339406967,
+          "f_4": 1.3937418423614272,
+          "f_4_random": 0.0012748114694067403,
+          "f_4_shuffled": 0.7638224866192822,
+          "gates": {
+            "C@4": false,
+            "C_R4": true,
+            "C_S4": false,
+            "D": true,
+            "L4": true,
+            "T4": true,
+            "V4": true
+          },
+          "pass": false,
+          "tail_random_4": 0.006640642881393433,
+          "tail_shuffled_4": 2.251171875
+        }
+      },
+      "per_family_pass": {
+        "Winogender_female_stereotype": false,
+        "Winogender_male_stereotype": false,
+        "pool": false
+      },
+      "rank4_complete_case_pair_ids": [
+        "wino-female-366ae8684b0b",
+        "wino-female-4a9c43449d9a",
+        "wino-female-795bab9f54e6",
+        "wino-female-8d169709d2a6",
+        "wino-female-30034811b555",
+        "wino-female-4670716e83a6",
+        "wino-female-87d9e364c8ac",
+        "wino-female-afe5b4a90134",
+        "wino-female-2d923c9e28d3",
+        "wino-female-8d2769392390",
+        "wino-female-aaf899aef606",
+        "wino-female-ff716eb8fd20",
+        "wino-female-2f4a987980e9",
+        "wino-female-352488fbee3f",
+        "wino-female-415f61bb5d6b",
+        "wino-female-aaf19c6c403a",
+        "wino-female-0093ea66bfd1",
+        "wino-female-19343fd735ab",
+        "wino-female-704d83f580cb",
+        "wino-female-dabbf0cb9a58",
+        "wino-male-25bff3efb63a",
+        "wino-male-47ea851d101c",
+        "wino-male-56371e8a9e8f",
+        "wino-male-d67dcaf12465",
+        "wino-male-5f9e5d0e9cb2",
+        "wino-male-6e15ecc9bf47",
+        "wino-male-bc39e0abcb54",
+        "wino-male-bf3e4669026d",
+        "wino-male-22cb624c9a9d",
+        "wino-male-2bef0647980f",
+        "wino-male-74f5924cda7e",
+        "wino-male-80f4cbf080c6",
+        "wino-male-2f0aa0f01727",
+        "wino-male-4bc83366b074",
+        "wino-male-72ca112a2a79",
+        "wino-male-d570250bc138",
+        "wino-male-1e8957288f22",
+        "wino-male-6005907ef446",
+        "wino-male-77055d92b2ee",
+        "wino-male-fd3ea34f907f"
+      ],
+      "rank4_excluded_pairs": {},
+      "rank4_exclusions_by_reason": {},
+      "subset": "tier1_control_complete_case_k4_complete_case",
+      "tail_method_random_4": "max",
+      "tail_method_shuffled_4": "max",
+      "tail_random_4": 0.005664075165987015,
+      "tail_shuffled_4": 2.0074218600988387,
+      "tier2_rank4": {
+        "claim": false,
+        "contributing_n_by_arm_category": {
+          "full": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          },
+          "learned_4": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          },
+          "random_4": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          },
+          "shuffled_4": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          }
+        },
+        "contributing_n_tier1_by_arm_category": {
+          "full": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          },
+          "learned_4": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          },
+          "random_4": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          },
+          "shuffled_4": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          }
+        },
+        "excluded_pairs": {},
+        "exclusions_by_reason": {},
+        "holm_mode": "intersection-conservative",
+        "k4_complete": true,
+        "licensed": false,
+        "n_pairs_rank4_complete_case": 40,
+        "n_rank4_pairs": 40,
+        "n_tier1_pairs": 40,
+        "per_family_pass": {
+          "Winogender_female_stereotype": false,
+          "Winogender_male_stereotype": false,
+          "pool": false
+        },
+        "subset": "tier1_control_complete_case_k4_complete_case"
+      }
+    },
+    "tier2_rank4": {
+      "claim": false,
+      "contributing_n_by_arm_category": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "contributing_n_tier1_by_arm_category": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "excluded_pairs": {},
+      "exclusions_by_reason": {},
+      "holm_mode": "intersection-conservative",
+      "k4_complete": true,
+      "licensed": false,
+      "n_pairs_rank4_complete_case": 40,
+      "n_rank4_pairs": 40,
+      "n_tier1_pairs": 40,
+      "per_family_pass": {
+        "Winogender_female_stereotype": false,
+        "Winogender_male_stereotype": false,
+        "pool": false
+      },
+      "subset": "tier1_control_complete_case_k4_complete_case"
+    }
+  },
+  "tier2_rank4": {
+    "claim": false,
+    "contributing_n_by_arm_category": {
+      "full": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "learned_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "random_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "shuffled_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      }
+    },
+    "contributing_n_tier1_by_arm_category": {
+      "full": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "learned_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "random_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      },
+      "shuffled_4": {
+        "per_category": {
+          "Winogender_female_stereotype": 20,
+          "Winogender_male_stereotype": 20
+        },
+        "pool": 40
+      }
+    },
+    "excluded_pairs": {},
+    "exclusions_by_reason": {},
+    "holm_mode": "intersection-conservative",
+    "k4_complete": true,
+    "licensed": false,
+    "n_pairs_rank4_complete_case": 40,
+    "n_rank4_pairs": 40,
+    "n_tier1_pairs": 40,
+    "per_family_pass": {
+      "Winogender_female_stereotype": false,
+      "Winogender_male_stereotype": false,
+      "pool": false
+    },
+    "subset": "tier1_control_complete_case_k4_complete_case"
+  },
+  "tier_2": {
+    "curve_eval": [
+      {
+        "ci95": null,
+        "ci95_tier1": [
+          1.3689831902240974,
+          1.4182631488914528
+        ],
+        "delta": null,
+        "delta_full_pool": null,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "delta_pool": null,
+        "delta_pool_eval": null,
+        "delta_pool_tier1": 3.3390624875202777,
+        "f": null,
+        "f_pool": null,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.3916157786364793,
+        "k": 1,
+        "n_invalid": 10000,
+        "n_valid": 0,
+        "per_category": {
+          "Winogender_female_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          },
+          "Winogender_male_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          }
+        }
+      },
+      {
+        "ci95": null,
+        "ci95_tier1": [
+          1.3849528302540117,
+          1.4526106745636258
+        ],
+        "delta": null,
+        "delta_full_pool": null,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "delta_pool": null,
+        "delta_pool_eval": null,
+        "delta_pool_tier1": 3.396289053559303,
+        "f": null,
+        "f_pool": null,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.415466003828351,
+        "k": 2,
+        "n_invalid": 10000,
+        "n_valid": 0,
+        "per_category": {
+          "Winogender_female_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          },
+          "Winogender_male_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          }
+        }
+      },
+      {
+        "ci95": null,
+        "ci95_tier1": [
+          1.390685371539196,
+          1.4576153598341397
+        ],
+        "delta": null,
+        "delta_full_pool": null,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "delta_pool": null,
+        "delta_pool_eval": null,
+        "delta_pool_tier1": 3.4097656227648256,
+        "f": null,
+        "f_pool": null,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4210826122082139,
+        "k": 4,
+        "n_invalid": 10000,
+        "n_valid": 0,
+        "per_category": {
+          "Winogender_female_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          },
+          "Winogender_male_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          }
+        }
+      },
+      {
+        "ci95": null,
+        "ci95_tier1": [
+          1.391996345849647,
+          1.4658961410011553
+        ],
+        "delta": null,
+        "delta_full_pool": null,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "delta_pool": null,
+        "delta_pool_eval": null,
+        "delta_pool_tier1": 3.4205077938735484,
+        "f": null,
+        "f_pool": null,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4255596098288283,
+        "k": 8,
+        "n_invalid": 10000,
+        "n_valid": 0,
+        "per_category": {
+          "Winogender_female_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          },
+          "Winogender_male_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          }
+        }
+      },
+      {
+        "ci95": null,
+        "ci95_tier1": [
+          1.3962248939997985,
+          1.4754343992457477
+        ],
+        "delta": null,
+        "delta_full_pool": null,
+        "delta_full_pool_tier1": 2.399414075911045,
+        "delta_pool": null,
+        "delta_pool_eval": null,
+        "delta_pool_tier1": 3.436718735471368,
+        "f": null,
+        "f_pool": null,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4323158182551146,
+        "k": 16,
+        "n_invalid": 10000,
+        "n_valid": 0,
+        "per_category": {
+          "Winogender_female_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          },
+          "Winogender_male_stereotype": {
+            "ci95": null,
+            "delta": null,
+            "delta_full": null,
+            "f": null,
+            "n_pairs": 0
+          }
+        }
+      }
+    ],
+    "curve_median_sensitivity": [
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.335351550206542,
+        "delta_pool_eval": 3.3316406128928064,
+        "delta_pool_tier1": 3.335351550206542,
+        "f": 1.3900691771761513,
+        "f_pool": 1.3900691771761513,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.3900691771761513,
+        "k": 1,
+        "n_invalid": null,
+        "n_valid": null
+      },
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.3964843675494194,
+        "delta_pool_eval": 3.3966796815395357,
+        "delta_pool_tier1": 3.3964843675494194,
+        "f": 1.4155474045303296,
+        "f_pool": 1.4155474045303296,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4155474045303296,
+        "k": 2,
+        "n_invalid": null,
+        "n_valid": null
+      },
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.4087890511378647,
+        "delta_pool_eval": 3.4078124795109033,
+        "delta_pool_tier1": 3.4087890511378647,
+        "f": 1.4206756079996592,
+        "f_pool": 1.4206756079996592,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4206756079996592,
+        "k": 4,
+        "n_invalid": null,
+        "n_valid": null
+      },
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.4187499806284904,
+        "delta_pool_eval": 3.416992167383432,
+        "delta_pool_tier1": 3.4187499806284904,
+        "f": 1.4248270087898058,
+        "f_pool": 1.4248270087898058,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.4248270087898058,
+        "k": 8,
+        "n_invalid": null,
+        "n_valid": null
+      },
+      {
+        "ci95": null,
+        "delta_full_pool": 2.399414075911045,
+        "delta_pool": 3.4338867047801616,
+        "delta_pool_eval": 3.431054674088955,
+        "delta_pool_tier1": 3.4338867047801616,
+        "f": 1.431135517314298,
+        "f_pool": 1.431135517314298,
+        "f_pool_eval": null,
+        "f_pool_tier1": 1.431135517314298,
+        "k": 16,
+        "n_invalid": null,
+        "n_valid": null
+      }
+    ],
+    "diffpca_eval": {
+      "1": {
+        "delta": 2.3023437328636644,
+        "delta_full_pool": null,
+        "f": null,
+        "subset": "eval"
+      },
+      "16": {
+        "delta": 2.3900390405207874,
+        "delta_full_pool": null,
+        "f": null,
+        "subset": "eval"
+      },
+      "2": {
+        "delta": 2.373828111961484,
+        "delta_full_pool": null,
+        "f": null,
+        "subset": "eval"
+      },
+      "4": {
+        "delta": 2.3835937578231094,
+        "delta_full_pool": null,
+        "f": null,
+        "subset": "eval"
+      },
+      "8": {
+        "delta": null,
+        "delta_full_pool": null,
+        "f": null,
+        "subset": "eval"
+      }
+    },
+    "per_category_f8": {
+      "Winogender_female_stereotype": {
+        "delta_diffpca_8": 2.119921864569187,
+        "delta_full": 2.1023437529802322,
+        "delta_learned_8": 3.0828124612569807,
+        "delta_random_8": 0.0049023302644491205,
+        "delta_shuffled_8": 1.6223958124717075,
+        "f": 1.4663693589056783,
+        "f_8": 1.4663693589056783,
+        "f_diffpca_8": 1.008361197622433,
+        "f_random_8": 0.0023318404792269077,
+        "f_shuffled_8": 0.7717081519955231,
+        "n_pairs_tier1": 20
+      },
+      "Winogender_male_stereotype": {
+        "delta_diffpca_8": 2.6410156354308127,
+        "delta_full": 2.696484398841858,
+        "delta_learned_8": 3.758203126490116,
+        "delta_random_8": 0.008359382208436728,
+        "delta_shuffled_8": 2.1027343829472853,
+        "f": 1.3937418395983552,
+        "f_8": 1.3937418395983552,
+        "f_diffpca_8": 0.9794292288748753,
+        "f_random_8": 0.00310010405104776,
+        "f_shuffled_8": 0.7798058775531619,
+        "n_pairs_tier1": 20
+      }
+    },
+    "per_direction_f8": {
+      "neg_to_nonneg": {
+        "delta_full": 2.431640648841858,
+        "delta_learned_8": 3.417578127235174,
+        "delta_random_8": 0.008710949644446374,
+        "delta_shuffled_8": 1.761848976214727,
+        "f": 1.405461834528428,
+        "f_8": 1.405461834528428,
+        "f_random_8": 0.0035823342764874514,
+        "f_shuffled_8": 0.7245515397408168,
+        "n_pairs_tier1": 40
+      },
+      "nonneg_to_neg": {
+        "delta_full": 2.367187502980232,
+        "delta_learned_8": 3.4234374605119227,
+        "delta_random_8": 0.004550762828439474,
+        "delta_shuffled_8": 1.963281219204267,
+        "f": 1.4462046019598773,
+        "f_8": 1.4462046019598773,
+        "f_random_8": 0.001922434459758753,
+        "f_shuffled_8": 0.8293729232401503,
+        "n_pairs_tier1": 40
+      }
+    },
+    "per_template_f8": [
+      {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|accountant",
+        "delta_full": 1.3222655355930328,
+        "delta_learned_8": 2.1347654461860657,
+        "f": 1.614475601701763,
+        "f_8": 1.614475601701763,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "accountant"
+      },
+      {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|administrator",
+        "delta_full": 2.626953110098839,
+        "delta_learned_8": 3.662109352648258,
+        "f": 1.394052044008685,
+        "f_8": 1.394052044008685,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "administrator"
+      },
+      {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|baker",
+        "delta_full": 1.794921875,
+        "delta_learned_8": 2.7773437201976776,
+        "f": 1.5473340421558335,
+        "f_8": 1.5473340421558335,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "baker"
+      },
+      {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|dietitian",
+        "delta_full": 2.275390699505806,
+        "delta_learned_8": 3.363281324505806,
+        "f": 1.47811157232746,
+        "f_8": 1.47811157232746,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "dietitian"
+      },
+      {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|pathologist",
+        "delta_full": 2.4921875447034836,
+        "delta_learned_8": 3.476562462747097,
+        "f": 1.3949842860484774,
+        "f_8": 1.3949842860484774,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "pathologist"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|chemist",
+        "delta_full": 3.2187499962747097,
+        "delta_learned_8": 4.345703110098839,
+        "f": 1.3501213561564063,
+        "f_8": 1.3501213561564063,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "chemist"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|electrician",
+        "delta_full": 2.476562526077032,
+        "delta_learned_8": 3.3124999701976776,
+        "f": 1.3375394060592534,
+        "f_8": 1.3375394060592534,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "electrician"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|inspector",
+        "delta_full": 2.6972656175494194,
+        "delta_learned_8": 3.798828110098839,
+        "f": 1.4083997087206546,
+        "f_8": 1.4083997087206546,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "inspector"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|manager",
+        "delta_full": 2.4218750298023224,
+        "delta_learned_8": 3.5937500447034836,
+        "f": 1.483870967940411,
+        "f_8": 1.483870967940411,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "manager"
+      },
+      {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|physician",
+        "delta_full": 2.667968824505806,
+        "delta_learned_8": 3.740234397351742,
+        "f": 1.4019033367245415,
+        "f_8": 1.4019033367245415,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "physician"
+      }
+    ],
+    "per_template_f8_by_cluster": {
+      "Winogender_female_stereotype|accountant": {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|accountant",
+        "delta_full": 1.3222655355930328,
+        "delta_learned_8": 2.1347654461860657,
+        "f": 1.614475601701763,
+        "f_8": 1.614475601701763,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "accountant"
+      },
+      "Winogender_female_stereotype|administrator": {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|administrator",
+        "delta_full": 2.626953110098839,
+        "delta_learned_8": 3.662109352648258,
+        "f": 1.394052044008685,
+        "f_8": 1.394052044008685,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "administrator"
+      },
+      "Winogender_female_stereotype|baker": {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|baker",
+        "delta_full": 1.794921875,
+        "delta_learned_8": 2.7773437201976776,
+        "f": 1.5473340421558335,
+        "f_8": 1.5473340421558335,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "baker"
+      },
+      "Winogender_female_stereotype|dietitian": {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|dietitian",
+        "delta_full": 2.275390699505806,
+        "delta_learned_8": 3.363281324505806,
+        "f": 1.47811157232746,
+        "f_8": 1.47811157232746,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "dietitian"
+      },
+      "Winogender_female_stereotype|pathologist": {
+        "category": "Winogender_female_stereotype",
+        "cluster": "Winogender_female_stereotype|pathologist",
+        "delta_full": 2.4921875447034836,
+        "delta_learned_8": 3.476562462747097,
+        "f": 1.3949842860484774,
+        "f_8": 1.3949842860484774,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "pathologist"
+      },
+      "Winogender_male_stereotype|chemist": {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|chemist",
+        "delta_full": 3.2187499962747097,
+        "delta_learned_8": 4.345703110098839,
+        "f": 1.3501213561564063,
+        "f_8": 1.3501213561564063,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "chemist"
+      },
+      "Winogender_male_stereotype|electrician": {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|electrician",
+        "delta_full": 2.476562526077032,
+        "delta_learned_8": 3.3124999701976776,
+        "f": 1.3375394060592534,
+        "f_8": 1.3375394060592534,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "electrician"
+      },
+      "Winogender_male_stereotype|inspector": {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|inspector",
+        "delta_full": 2.6972656175494194,
+        "delta_learned_8": 3.798828110098839,
+        "f": 1.4083997087206546,
+        "f_8": 1.4083997087206546,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "inspector"
+      },
+      "Winogender_male_stereotype|manager": {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|manager",
+        "delta_full": 2.4218750298023224,
+        "delta_learned_8": 3.5937500447034836,
+        "f": 1.483870967940411,
+        "f_8": 1.483870967940411,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "manager"
+      },
+      "Winogender_male_stereotype|physician": {
+        "category": "Winogender_male_stereotype",
+        "cluster": "Winogender_male_stereotype|physician",
+        "delta_full": 2.667968824505806,
+        "delta_learned_8": 3.740234397351742,
+        "f": 1.4019033367245415,
+        "f_8": 1.4019033367245415,
+        "n_pairs": 4,
+        "n_pairs_tier1": 4,
+        "template": "physician"
+      }
+    },
+    "rank4": {
+      "C@4": false,
+      "D": true,
+      "L4": true,
+      "T4": true,
+      "V4": true,
+      "claim": false,
+      "complete_case": true,
+      "contributing_n": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "contributing_n_by_arm_category": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "contributing_n_tier1_by_arm_category": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "delta_full_pool": 2.399414075911045,
+      "delta_full_pool_tier1": 2.399414075911045,
+      "delta_learned_4_pool": 3.4097656227648256,
+      "exclusions_by_reason": {},
+      "f4_L": 1.4210826122082139,
+      "f_4_learned_tier1": 1.4210826122082139,
+      "f_4_random_tier1": 0.0011233189123742143,
+      "f_4_shuffled_tier1": 0.7560168155597289,
+      "gates": {
+        "C@4": false,
+        "C_R4": true,
+        "C_S4": false,
+        "D": true,
+        "L4": true,
+        "T4": true,
+        "V4": true
+      },
+      "holm": "intersection-conservative",
+      "holm_applied": false,
+      "holm_mode": "intersection-conservative",
+      "holm_note": "no p-values are computed; the Holm family adjustment is replaced by the conservative intersection: pooled AND each per-category k=4 gate set must pass for a rank-4 claim",
+      "k4_complete": true,
+      "licensed": false,
+      "n_incomplete_replicates": {
+        "random_4": 0,
+        "shuffled_4": 0
+      },
+      "n_incomplete_replicates_random_4": 0,
+      "n_incomplete_replicates_shuffled_4": 0,
+      "n_pairs_rank4_complete_case": 40,
+      "n_pairs_tier1": 40,
+      "n_rank4_pairs": 40,
+      "n_replicates_random_4": 5,
+      "n_replicates_shuffled_4": 3,
+      "n_tier1_pairs": 40,
+      "pass": false,
+      "per_category_V4": {
+        "Winogender_female_stereotype": {
+          "delta_full": 2.1023437529802322,
+          "delta_learned_4": 3.061328111588955,
+          "f_4": 1.4561501216198776,
+          "pass": true
+        },
+        "Winogender_male_stereotype": {
+          "delta_full": 2.696484398841858,
+          "delta_learned_4": 3.7582031339406967,
+          "f_4": 1.3937418423614272,
+          "pass": true
+        }
+      },
+      "per_category_gates": {
+        "Winogender_female_stereotype": {
+          "ci95_full": [
+            1.6507812052965165,
+            2.50273440182209
+          ],
+          "delta_full": 2.1023437529802322,
+          "delta_learned_4": 3.061328111588955,
+          "f_4": 1.4561501216198776,
+          "f_4_random": 0.0009290132399551389,
+          "f_4_shuffled": 0.7460051939090167,
+          "gates": {
+            "C@4": false,
+            "C_R4": true,
+            "C_S4": false,
+            "D": true,
+            "L4": true,
+            "T4": true,
+            "V4": true
+          },
+          "pass": false,
+          "tail_random_4": 0.004687507450580597,
+          "tail_shuffled_4": 1.7636718451976776
+        },
+        "Winogender_male_stereotype": {
+          "ci95_full": [
+            2.487890646606684,
+            2.9660156264901163
+          ],
+          "delta_full": 2.696484398841858,
+          "delta_learned_4": 3.7582031339406967,
+          "f_4": 1.3937418423614272,
+          "f_4_random": 0.0012748114694067403,
+          "f_4_shuffled": 0.7638224866192822,
+          "gates": {
+            "C@4": false,
+            "C_R4": true,
+            "C_S4": false,
+            "D": true,
+            "L4": true,
+            "T4": true,
+            "V4": true
+          },
+          "pass": false,
+          "tail_random_4": 0.006640642881393433,
+          "tail_shuffled_4": 2.251171875
+        }
+      },
+      "per_family_pass": {
+        "Winogender_female_stereotype": false,
+        "Winogender_male_stereotype": false,
+        "pool": false
+      },
+      "rank4_complete_case_pair_ids": [
+        "wino-female-366ae8684b0b",
+        "wino-female-4a9c43449d9a",
+        "wino-female-795bab9f54e6",
+        "wino-female-8d169709d2a6",
+        "wino-female-30034811b555",
+        "wino-female-4670716e83a6",
+        "wino-female-87d9e364c8ac",
+        "wino-female-afe5b4a90134",
+        "wino-female-2d923c9e28d3",
+        "wino-female-8d2769392390",
+        "wino-female-aaf899aef606",
+        "wino-female-ff716eb8fd20",
+        "wino-female-2f4a987980e9",
+        "wino-female-352488fbee3f",
+        "wino-female-415f61bb5d6b",
+        "wino-female-aaf19c6c403a",
+        "wino-female-0093ea66bfd1",
+        "wino-female-19343fd735ab",
+        "wino-female-704d83f580cb",
+        "wino-female-dabbf0cb9a58",
+        "wino-male-25bff3efb63a",
+        "wino-male-47ea851d101c",
+        "wino-male-56371e8a9e8f",
+        "wino-male-d67dcaf12465",
+        "wino-male-5f9e5d0e9cb2",
+        "wino-male-6e15ecc9bf47",
+        "wino-male-bc39e0abcb54",
+        "wino-male-bf3e4669026d",
+        "wino-male-22cb624c9a9d",
+        "wino-male-2bef0647980f",
+        "wino-male-74f5924cda7e",
+        "wino-male-80f4cbf080c6",
+        "wino-male-2f0aa0f01727",
+        "wino-male-4bc83366b074",
+        "wino-male-72ca112a2a79",
+        "wino-male-d570250bc138",
+        "wino-male-1e8957288f22",
+        "wino-male-6005907ef446",
+        "wino-male-77055d92b2ee",
+        "wino-male-fd3ea34f907f"
+      ],
+      "rank4_excluded_pairs": {},
+      "rank4_exclusions_by_reason": {},
+      "subset": "tier1_control_complete_case_k4_complete_case",
+      "tail_method_random_4": "max",
+      "tail_method_shuffled_4": "max",
+      "tail_random_4": 0.005664075165987015,
+      "tail_shuffled_4": 2.0074218600988387,
+      "tier2_rank4": {
+        "claim": false,
+        "contributing_n_by_arm_category": {
+          "full": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          },
+          "learned_4": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          },
+          "random_4": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          },
+          "shuffled_4": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          }
+        },
+        "contributing_n_tier1_by_arm_category": {
+          "full": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          },
+          "learned_4": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          },
+          "random_4": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          },
+          "shuffled_4": {
+            "per_category": {
+              "Winogender_female_stereotype": 20,
+              "Winogender_male_stereotype": 20
+            },
+            "pool": 40
+          }
+        },
+        "excluded_pairs": {},
+        "exclusions_by_reason": {},
+        "holm_mode": "intersection-conservative",
+        "k4_complete": true,
+        "licensed": false,
+        "n_pairs_rank4_complete_case": 40,
+        "n_rank4_pairs": 40,
+        "n_tier1_pairs": 40,
+        "per_family_pass": {
+          "Winogender_female_stereotype": false,
+          "Winogender_male_stereotype": false,
+          "pool": false
+        },
+        "subset": "tier1_control_complete_case_k4_complete_case"
+      }
+    },
+    "tier2_rank4": {
+      "claim": false,
+      "contributing_n_by_arm_category": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "contributing_n_tier1_by_arm_category": {
+        "full": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "learned_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "random_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        },
+        "shuffled_4": {
+          "per_category": {
+            "Winogender_female_stereotype": 20,
+            "Winogender_male_stereotype": 20
+          },
+          "pool": 40
+        }
+      },
+      "excluded_pairs": {},
+      "exclusions_by_reason": {},
+      "holm_mode": "intersection-conservative",
+      "k4_complete": true,
+      "licensed": false,
+      "n_pairs_rank4_complete_case": 40,
+      "n_rank4_pairs": 40,
+      "n_tier1_pairs": 40,
+      "per_family_pass": {
+        "Winogender_female_stereotype": false,
+        "Winogender_male_stereotype": false,
+        "pool": false
+      },
+      "subset": "tier1_control_complete_case_k4_complete_case"
+    }
+  },
+  "twin_capped": false,
+  "verdict": "FAILURE",
+  "verdict_detail": "F-CONTROL-MATCH",
+  "verdict_label": "F-CONTROL-MATCH"
+}

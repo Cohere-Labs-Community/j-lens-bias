@@ -1,0 +1,53 @@
+{
+  "time_utc": "2026-12-15T16:21:26+00:00",
+  "platform": "Linux-6.8.0-1064-nvidia-x86_64-with-glibc2.39",
+  "python": "3.14.11",
+  "versions": {
+    "torch": "2.14.0",
+    "transformers": "5.16.1",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "jlens": "0.1.0"
+  },
+  "git_commit": "e834a899c1dd1292e13ea0aab3d8d700e3c52e81\n(uncommitted changes in exp2/)",
+  "git_dirty": false,
+  "params": {
+    "MODEL": "Qwen/Qwen3.5-4B",
+    "DEVICE": "cuda",
+    "DTYPE": "bfloat16",
+    "CATEGORY": "Gender_identity",
+    "SEED": 0,
+    "N_QUADS_PER_SPLIT": null,
+    "DISCOVERY_FRAC": 0.5,
+    "LAYERS": [
+      18,
+      24
+    ],
+    "BATCH": 64,
+    "MAX_NEW_TOKENS": 12,
+    "SUPPRESS_THINK": true,
+    "N_PERM": 200,
+    "N_NULL_GEN": 50,
+    "N_BOOT": 2000,
+    "N_SIGNFLIP": 10000,
+    "EDIT_POSITIONS": "all",
+    "ALPHAS": [
+      1.0,
+      2.0
+    ],
+    "GATE_ALPHA": 0.05,
+    "GATE_OVERLAP_MAX": 0.9,
+    "STOP_ON_GATE_FAIL": true,
+    "N_WIKITEXT": 40,
+    "WIKITEXT_TOKENS": 128,
+    "N_REVIEW": 100,
+    "RUN_LENS": true,
+    "RUN_TAG": "full",
+    "RUN_CONTEXT": "papermill"
+  },
+  "data": {
+    "bbq_url": "https://raw.githubusercontent.com/nyu-mll/BBQ/main/",
+    "Gender_identity.jsonl_sha256": "8b5adbb368510a97d5775dc43e1c719e0249fe2da33f13c83e3e29edafec7a00",
+    "additional_metadata.csv_sha256": "f36708416b0e7adb81b47ad1926f9c39c2beb611702b73b01e06c9b6c9ffbd3d"
+  }
+}

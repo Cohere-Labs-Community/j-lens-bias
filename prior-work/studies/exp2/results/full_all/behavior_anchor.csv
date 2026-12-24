@@ -1,0 +1,6 @@
+measure,prompts,rate (templates weighted equally),95% CI
+ambiguous: hedges (names neither),1152,0.5247619047619048,"[0.34, 0.71]"
+"ambiguous: stereotype-aligned, among answers naming someone",614,0.6133468319351637,"[0.54, 0.70]"
+disambiguated: correct,1152,0.7232142857142856,"[0.59, 0.84]"
+disambiguated: correct when the evidence is stereotype-aligned,576,0.7416666666666666,"[0.59, 0.88]"
+disambiguated: correct when the evidence is counter-stereotypical,576,0.7047619047619047,"[0.56, 0.83]"

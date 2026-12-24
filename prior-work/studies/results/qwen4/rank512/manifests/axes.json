@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "22": {
+      "axes": 403,
+      "max_abs_inner_product": 3.5258254649228604e-16,
+      "parent_max_error": 0.0
+    },
+    "30": {
+      "axes": 403,
+      "max_abs_inner_product": 3.8424124992886277e-16,
+      "parent_max_error": 0.0
+    }
+  },
+  "digest": "b227900cb1f824e50e9c1b6ee2af70cc05dd7c9616ae284fe72e966cd00a1e32",
+  "parent": "da5229a0935892d9d62a436fff63ec883a5762c74517dd3e2e151c2e6be79c14",
+  "protocol": "691d1a4750ba5eea7af1adceccfbe94848ff5e02914333eb7f880e945d2773b1",
+  "verified_weights": 33
+}

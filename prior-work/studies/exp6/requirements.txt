@@ -1,0 +1,11 @@
+torch>=2.4
+transformers==5.11.0
+tokenizers>=0.22,<0.23
+huggingface-hub>=1.5,<2
+accelerate>=1.0
+safetensors>=0.4
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8

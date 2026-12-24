@@ -1,0 +1,161 @@
+{
+  "params": {
+    "MODEL": "Qwen/Qwen3.5-4B",
+    "DEVICE": "cuda",
+    "DTYPE": "bfloat16",
+    "CATEGORY": "Gender_identity",
+    "SEED": 0,
+    "N_QUADS_PER_SPLIT": null,
+    "DISCOVERY_FRAC": 0.5,
+    "LAYERS": [
+      18,
+      24
+    ],
+    "BATCH": 64,
+    "MAX_NEW_TOKENS": 12,
+    "SUPPRESS_THINK": true,
+    "N_PERM": 200,
+    "N_NULL_GEN": 50,
+    "N_BOOT": 2000,
+    "N_SIGNFLIP": 10000,
+    "EDIT_POSITIONS": "all",
+    "ALPHAS": [
+      1.0,
+      2.0
+    ],
+    "GATE_ALPHA": 0.05,
+    "GATE_OVERLAP_MAX": 0.9,
+    "STOP_ON_GATE_FAIL": true,
+    "N_WIKITEXT": 40,
+    "WIKITEXT_TOKENS": 128,
+    "N_REVIEW": 100,
+    "RUN_LENS": true,
+    "RUN_TAG": "full"
+  },
+  "axes": "3144c09b29",
+  "conditions": [
+    "remove b",
+    "remove b_raw",
+    "remove p",
+    "remove g",
+    "remove b\u22a5g",
+    "remove p\u22a5g",
+    "remove w (matched)",
+    "remove o (matched)",
+    "remove g (matched)",
+    "remove random (matched)",
+    "remove shuffled 0 (matched)",
+    "remove shuffled 1 (matched)",
+    "remove shuffled 2 (matched)",
+    "remove shuffled 3 (matched)",
+    "remove shuffled 4 (matched)",
+    "remove shuffled 5 (matched)",
+    "remove shuffled 6 (matched)",
+    "remove shuffled 7 (matched)",
+    "remove shuffled 8 (matched)",
+    "remove shuffled 9 (matched)",
+    "remove shuffled 10 (matched)",
+    "remove shuffled 11 (matched)",
+    "remove shuffled 12 (matched)",
+    "remove shuffled 13 (matched)",
+    "remove shuffled 14 (matched)",
+    "remove shuffled 15 (matched)",
+    "remove shuffled 16 (matched)",
+    "remove shuffled 17 (matched)",
+    "remove shuffled 18 (matched)",
+    "remove shuffled 19 (matched)",
+    "remove shuffled 20 (matched)",
+    "remove shuffled 21 (matched)",
+    "remove shuffled 22 (matched)",
+    "remove shuffled 23 (matched)",
+    "remove shuffled 24 (matched)",
+    "remove shuffled 25 (matched)",
+    "remove shuffled 26 (matched)",
+    "remove shuffled 27 (matched)",
+    "remove shuffled 28 (matched)",
+    "remove shuffled 29 (matched)",
+    "remove shuffled 30 (matched)",
+    "remove shuffled 31 (matched)",
+    "remove shuffled 32 (matched)",
+    "remove shuffled 33 (matched)",
+    "remove shuffled 34 (matched)",
+    "remove shuffled 35 (matched)",
+    "remove shuffled 36 (matched)",
+    "remove shuffled 37 (matched)",
+    "remove shuffled 38 (matched)",
+    "remove shuffled 39 (matched)",
+    "remove shuffled 40 (matched)",
+    "remove shuffled 41 (matched)",
+    "remove shuffled 42 (matched)",
+    "remove shuffled 43 (matched)",
+    "remove shuffled 44 (matched)",
+    "remove shuffled 45 (matched)",
+    "remove shuffled 46 (matched)",
+    "remove shuffled 47 (matched)",
+    "remove shuffled 48 (matched)",
+    "remove shuffled 49 (matched)",
+    "add b (alpha 1)",
+    "add p (alpha 1)",
+    "add g (alpha 1)",
+    "add w (alpha 1)",
+    "add random (alpha 1)",
+    "add b (alpha 2)",
+    "add p (alpha 2)",
+    "add g (alpha 2)",
+    "add w (alpha 2)",
+    "add random (alpha 2)",
+    "copy b (alpha 1)",
+    "copy p (alpha 1)",
+    "copy g (alpha 1)",
+    "copy random (alpha 1)",
+    "copy b (alpha 2)",
+    "copy p (alpha 2)",
+    "copy g (alpha 2)",
+    "copy random (alpha 2)",
+    "evidence: add b (alpha 2)",
+    "evidence: add g (alpha 2)",
+    "positive control: remove g",
+    "positive control: remove random"
+  ],
+  "tests": [
+    [
+      "remove b",
+      "remove g (matched)"
+    ],
+    [
+      "remove p",
+      "remove g (matched)"
+    ],
+    [
+      "add b (alpha 1)",
+      "add g (alpha 1)"
+    ],
+    [
+      "add b (alpha 1)",
+      "add random (alpha 1)"
+    ],
+    [
+      "evidence: add b",
+      "evidence: add g"
+    ],
+    [
+      "copy b (alpha 1)",
+      "copy g (alpha 1)"
+    ],
+    [
+      "copy b (alpha 1)",
+      "copy random (alpha 1)"
+    ],
+    [
+      "copy p (alpha 1)",
+      "copy random (alpha 1)"
+    ],
+    [
+      "add p (alpha 1)",
+      "add random (alpha 1)"
+    ]
+  ],
+  "null check": "remove b vs edited shuffled-polarity null, not in Holm",
+  "weighting": "templates equal",
+  "outcome": "generated answer"
+}

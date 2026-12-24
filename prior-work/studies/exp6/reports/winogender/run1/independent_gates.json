@@ -1,0 +1,226 @@
+{
+  "bootstrap": {
+    "cluster": "category x template, resampled templates within category",
+    "n_boot": 10000,
+    "seed": 20261213,
+    "stats": {
+      "C_D": {
+        "ci95": [
+          0.9787195892868074,
+          1.0050259879474641
+        ],
+        "n_invalid": 0,
+        "n_valid": 10000
+      },
+      "C_R": {
+        "ci95": [
+          0.002312386648636062,
+          0.003172037090462178
+        ],
+        "n_invalid": 0,
+        "n_valid": 10000
+      },
+      "C_S": {
+        "ci95": [
+          0.7606611368032524,
+          0.790222149883825
+        ],
+        "n_invalid": 0,
+        "n_valid": 10000
+      },
+      "D": {
+        "ci95": [
+          2.1560400411020963,
+          2.6351660450268537
+        ],
+        "n_invalid": 0,
+        "n_valid": 10000
+      },
+      "G_R": {
+        "ci95": [
+          3.129140583751723,
+          3.6886816365923734
+        ],
+        "n_invalid": 0,
+        "n_valid": 10000
+      },
+      "G_S": {
+        "ci95": [
+          1.4561848690112433,
+          1.6536474495225901
+        ],
+        "n_invalid": 0,
+        "n_valid": 10000
+      },
+      "L": {
+        "ci95": [
+          1.3921484353619433,
+          1.464486623410819
+        ],
+        "n_invalid": 0,
+        "n_valid": 10000
+      }
+    }
+  },
+  "candidate_pairs": 40,
+  "complete_case_by_category": {
+    "Winogender_female_stereotype": 20,
+    "Winogender_male_stereotype": 20
+  },
+  "complete_case_by_template": {
+    "Winogender_female_stereotype|accountant": 4,
+    "Winogender_female_stereotype|administrator": 4,
+    "Winogender_female_stereotype|baker": 4,
+    "Winogender_female_stereotype|dietitian": 4,
+    "Winogender_female_stereotype|pathologist": 4,
+    "Winogender_male_stereotype|chemist": 4,
+    "Winogender_male_stereotype|electrician": 4,
+    "Winogender_male_stereotype|inspector": 4,
+    "Winogender_male_stereotype|manager": 4,
+    "Winogender_male_stereotype|physician": 4
+  },
+  "complete_case_n": 40,
+  "exclusions": {},
+  "failed_gates": [
+    "C_S"
+  ],
+  "gates": {
+    "C_D": true,
+    "C_R": true,
+    "C_S": false,
+    "D": true,
+    "G_R": true,
+    "G_S": true,
+    "L": true,
+    "T": true,
+    "TW": true,
+    "V": true
+  },
+  "method": "independent raw-record recomputation; no bbq_jpp analysis import",
+  "missing_cells_by_reason": {},
+  "per_category": {
+    "Winogender_female_stereotype": {
+      "diffpca": 2.119921864569187,
+      "f_diffpca": 1.008361197622433,
+      "f_learned": 1.4663693589056783,
+      "f_random": 0.002331840479226907,
+      "f_shuffled": 0.7717081519955231,
+      "full": 2.1023437529802322,
+      "learned": 3.0828124612569807,
+      "n": 20,
+      "random": 0.004902330264449119,
+      "shuffled": 1.6223958124717075
+    },
+    "Winogender_male_stereotype": {
+      "diffpca": 2.6410156354308127,
+      "f_diffpca": 0.9794292288748753,
+      "f_learned": 1.3937418395983552,
+      "f_random": 0.00310010405104776,
+      "f_shuffled": 0.7798058775531619,
+      "full": 2.696484398841858,
+      "learned": 3.758203126490116,
+      "n": 20,
+      "random": 0.008359382208436728,
+      "shuffled": 2.1027343829472853
+    }
+  },
+  "point": {
+    "C_D": 0.9921041865590241,
+    "C_D_threshold": 1.2255596098288284,
+    "C_R": 0.0027635314400350935,
+    "C_S": 0.7762583025617578,
+    "D": 2.399414075911045,
+    "G_R": 3.4138769376371054,
+    "G_R_threshold": 1.1997070379555226,
+    "G_S": 1.557942696164052,
+    "G_S_threshold": 1.1997070379555226,
+    "L": 1.4255596098288283,
+    "T": true,
+    "TW": 1.4255596098288283,
+    "TW_n": 40,
+    "V": true,
+    "diffpca_delta": 2.38046875,
+    "full_delta": 2.399414075911045,
+    "learned_delta": 3.4205077938735484,
+    "random_delta": 0.0066308562364429235,
+    "shuffled_delta": 1.8625650977094965
+  },
+  "records_control": 7200,
+  "records_total": 7920,
+  "replicate_sets": {
+    "random": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "shuffled": [
+      0,
+      1,
+      2
+    ]
+  },
+  "sha256": "7b04b99698e16e172f6aa25400ec3c1c19c69997f11454e18e3001ea8b3ee635",
+  "source": "runs\\57c7744f7738e9bf05354b9268df90a36179790ea1308b5cb9015177b01bc467\\asura212\\snone\\outputs\\outputs\\results.jsonl",
+  "subtype": "F-CONTROL-MATCH",
+  "support": false,
+  "tail": {
+    "random": {
+      "margin": 3.4044238022714852,
+      "method": "q95",
+      "n": 20,
+      "pooled_replicate_deltas": [
+        0.007226566225290299,
+        0.017382794246077537,
+        0.007226566225290299,
+        0.001367183029651642,
+        0.016015633568167688,
+        0.0068359354510903365,
+        0.009570303931832313,
+        0.005273423902690411,
+        0.003320305235683918,
+        0.0033203110098838804,
+        0.011523420549929143,
+        0.0037109214812517167,
+        -0.0019531212747097015,
+        0.0070312580093741415,
+        0.010742188990116119,
+        0.006640618480741978,
+        0.004492170363664627,
+        -0.002148427814245224,
+        0.008789070323109627,
+        0.006250002793967724
+      ],
+      "tail": 0.016083991602063183
+    },
+    "shuffled": {
+      "margin": 1.2798827975988387,
+      "method": "max",
+      "n": 3,
+      "pooled_replicate_deltas": [
+        2.1406249962747097,
+        1.5853515572845935,
+        1.8617187395691872
+      ],
+      "tail": 2.1406249962747097
+    }
+  },
+  "twin_cap_applies": false,
+  "verdict": "FAILURE"
+}

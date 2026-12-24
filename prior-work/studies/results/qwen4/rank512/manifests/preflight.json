@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "22": {
+      "clean_max_abs": 0.0,
+      "edited_max_abs": 0.0
+    },
+    "30": {
+      "clean_max_abs": 0.0,
+      "edited_max_abs": 0.0
+    }
+  },
+  "padding_max_abs": 0.0,
+  "ranks": 4
+}

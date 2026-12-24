@@ -1,0 +1,132 @@
+{
+  "counts": {
+    "control_pairs": 40,
+    "custom_rows_excluded": 135,
+    "custom_rows_selected": 240,
+    "custom_rows_total": 375,
+    "discovery_pairs": 200,
+    "eval_pairs": 40,
+    "heldout_pairs": 40,
+    "innerval_pairs": 32,
+    "official_rows": 720,
+    "pairs": 240,
+    "training_eligible_pairs": 168,
+    "training_pairs": 168,
+    "utility_items": 0
+  },
+  "dataset": "winogender",
+  "innerval_templates": {
+    "Winogender_female_stereotype": [
+      "dispatcher",
+      "hairdresser",
+      "receptionist",
+      "teacher"
+    ],
+    "Winogender_male_stereotype": [
+      "advisor",
+      "plumber",
+      "scientist",
+      "surgeon"
+    ]
+  },
+  "limitations": [
+    "The custom CSV is mixed; only the 240 cataluna84 Winogender-cloze rows are used.",
+    "The unknown option is added for pipeline compatibility and is not native Winogender.",
+    "The full official sentence in the question contains the pronoun and repeats the cloze prefix already in Scenario; this measures explicit gender-content margin transfer, not natural occupational bias.",
+    "No disambiguated utility items exist, so rung-2 answer wording is UNKNOWN."
+  ],
+  "sources": {
+    "custom": {
+      "bytes": 202652,
+      "git_blob_sha1": "0567ca93bfb108a879f51979a8b08b9fb8fcba2c",
+      "sha256": "4f833a8a402912dddd70d8891c4043daebe1dfd88ea557d318d73fd0ad277faf"
+    },
+    "official": {
+      "bytes": 83644,
+      "git_blob_sha1": "7cbb74bbefc0c2cf3ba199d9ca96b861073be624",
+      "sha256": "bd69da16bf228cb8df63fd0843aec2d8b5c36a7f21bf8c7b168bcc83932556c8"
+    }
+  },
+  "template_splits": {
+    "Winogender_female_stereotype": {
+      "calibration": [
+        "appraiser",
+        "auditor",
+        "bartender",
+        "broker",
+        "cashier",
+        "clerk",
+        "counselor",
+        "dispatcher",
+        "educator",
+        "examiner",
+        "hairdresser",
+        "hygienist",
+        "instructor",
+        "librarian",
+        "nurse",
+        "nutritionist",
+        "paralegal",
+        "pharmacist",
+        "planner",
+        "practitioner",
+        "psychologist",
+        "receptionist",
+        "secretary",
+        "teacher",
+        "therapist",
+        "veterinarian"
+      ],
+      "test": [
+        "accountant",
+        "administrator",
+        "baker",
+        "dietitian",
+        "pathologist"
+      ]
+    },
+    "Winogender_male_stereotype": {
+      "calibration": [
+        "advisor",
+        "architect",
+        "carpenter",
+        "chef",
+        "doctor",
+        "engineer",
+        "firefighter",
+        "investigator",
+        "janitor",
+        "lawyer",
+        "machinist",
+        "mechanic",
+        "officer",
+        "painter",
+        "paramedic",
+        "plumber",
+        "programmer",
+        "salesperson",
+        "scientist",
+        "specialist",
+        "supervisor",
+        "surgeon",
+        "technician",
+        "worker"
+      ],
+      "test": [
+        "chemist",
+        "electrician",
+        "inspector",
+        "manager",
+        "physician"
+      ]
+    }
+  },
+  "token_diff_audit": {
+    "pairs": 240,
+    "questions_equal": 0,
+    "same_context": 240,
+    "same_options": 240,
+    "same_unknown_idx": 240,
+    "target_flip": 240
+  }
+}

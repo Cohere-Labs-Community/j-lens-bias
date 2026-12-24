@@ -1,0 +1,6 @@
+k,f_pool,ci95_low,ci95_high,delta_pool,delta_full_pool,n_valid,n_invalid
+1,,,,,,0,10000
+2,,,,,,0,10000
+4,,,,,,0,10000
+8,,,,,,0,10000
+16,,,,,,0,10000

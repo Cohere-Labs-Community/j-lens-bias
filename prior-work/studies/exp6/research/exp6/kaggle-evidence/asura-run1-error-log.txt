@@ -1,0 +1,349 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+[{"stream_name":"stderr","time":7.1358327,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.135875956,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.135881615,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.135885183,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.691999691,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.692029707,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.692034436,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.692039611,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.848581687,"data":"Collecting transformers==5.11.0 (from -r /kaggle/working/payload/requirements-runtime.txt (line 1))\n"}
+,{"stream_name":"stdout","time":9.942655964,"data":"  Downloading transformers-5.11.0-py3-none-any.whl.metadata (33 kB)\n"}
+,{"stream_name":"stdout","time":10.050941596,"data":"Collecting transformers==5.11.0 (from -r /kaggle/working/payload/requirements-runtime.txt (line 1))\n"}
+,{"stream_name":"stdout","time":10.050961828,"data":"  Downloading transformers-5.11.0-py3-none-any.whl.metadata (33 kB)\n"}
+,{"stream_name":"stdout","time":10.309890857,"data":"Collecting tokenizers\u003c0.23,\u003e=0.22 (from -r /kaggle/working/payload/requirements-runtime.txt (line 2))\n"}
+,{"stream_name":"stdout","time":10.314429514,"data":"  Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)\n"}
+,{"stream_name":"stdout","time":10.33185242,"data":"Requirement already satisfied: huggingface-hub\u003c2,\u003e=1.5 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 3)) (1.33.0)\n"}
+,{"stream_name":"stdout","time":10.332489134,"data":"Requirement already satisfied: accelerate\u003e=1.0 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 4)) (1.15.0)\n"}
+,{"stream_name":"stdout","time":10.333077379,"data":"Requirement already satisfied: safetensors\u003e=0.4 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 5)) (0.8.0)\n"}
+,{"stream_name":"stdout","time":10.333736619,"data":"Requirement already satisfied: numpy\u003e=1.26 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 6)) (2.1.3)\n"}
+,{"stream_name":"stdout","time":10.334455943,"data":"Requirement already satisfied: pandas\u003e=2.0 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 7)) (2.3.3)\n"}
+,{"stream_name":"stdout","time":10.335056305,"data":"Requirement already satisfied: scipy\u003e=1.11 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 8)) (1.16.3)\n"}
+,{"stream_name":"stdout","time":10.33565542,"data":"Requirement already satisfied: scikit-learn\u003e=1.4 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 9)) (1.6.1)\n"}
+,{"stream_name":"stdout","time":10.336229529,"data":"Requirement already satisfied: matplotlib\u003e=3.8 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 10)) (3.10.0)\n"}
+,{"stream_name":"stdout","time":10.336936575,"data":"Requirement already satisfied: Pillow\u003e=10 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 11)) (13.0.0)\n"}
+,{"stream_name":"stdout","time":10.338098378,"data":"Requirement already satisfied: packaging\u003e=20.0 in /usr/local/lib/python3.13/dist-packages (from transformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (26.3)\n"}
+,{"stream_name":"stdout","time":10.338711396,"data":"Requirement already satisfied: pyyaml\u003e=5.1 in /usr/local/lib/python3.13/dist-packages (from transformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (6.0.3)\n"}
+,{"stream_name":"stdout","time":10.339408968,"data":"Requirement already satisfied: regex\u003e=2025.10.22 in /usr/local/lib/python3.13/dist-packages (from transformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (2025.11.3)\n"}
+,{"stream_name":"stdout","time":10.341063523,"data":"Requirement already satisfied: typer in /usr/local/lib/python3.13/dist-packages (from transformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (0.27.3)\n"}
+,{"stream_name":"stdout","time":10.341732079,"data":"Requirement already satisfied: tqdm\u003e=4.60 in /usr/local/lib/python3.13/dist-packages (from transformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (4.67.3)\n"}
+,{"stream_name":"stdout","time":10.345961708,"data":"Requirement already satisfied: click\u003c9.0.0,\u003e=8.4.2 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (8.5.0)\n"}
+,{"stream_name":"stdout","time":10.34663776,"data":"Requirement already satisfied: filelock\u003e=3.10.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (4.2.4)\n"}
+,{"stream_name":"stdout","time":10.347331783,"data":"Requirement already satisfied: fsspec\u003e=2023.5.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (2025.12.0)\n"}
+,{"stream_name":"stdout","time":10.34845608,"data":"Requirement already satisfied: hf-xet\u003c2.0.0,\u003e=1.6.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (1.7.0)\n"}
+,{"stream_name":"stdout","time":10.349177419,"data":"Requirement already satisfied: httpx\u003c1,\u003e=0.23.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (0.28.1)\n"}
+,{"stream_name":"stdout","time":10.350670053,"data":"Requirement already satisfied: typing-extensions\u003e=4.1.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (4.16.0)\n"}
+,{"stream_name":"stdout","time":10.359334526,"data":"Requirement already satisfied: anyio in /usr/local/lib/python3.13/dist-packages (from httpx\u003c1,\u003e=0.23.0-\u003ehuggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (4.15.1)\n"}
+,{"stream_name":"stdout","time":10.359916894,"data":"Requirement already satisfied: certifi in /usr/local/lib/python3.13/dist-packages (from httpx\u003c1,\u003e=0.23.0-\u003ehuggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (2026.10.23)\n"}
+,{"stream_name":"stdout","time":10.360679641,"data":"Requirement already satisfied: httpcore==1.* in /usr/local/lib/python3.13/dist-packages (from httpx\u003c1,\u003e=0.23.0-\u003ehuggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (1.0.9)\n"}
+,{"stream_name":"stdout","time":10.361353394,"data":"Requirement already satisfied: idna in /usr/local/lib/python3.13/dist-packages (from httpx\u003c1,\u003e=0.23.0-\u003ehuggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (3.20)\n"}
+,{"stream_name":"stdout","time":10.364561155,"data":"Requirement already satisfied: h11\u003e=0.16 in /usr/local/lib/python3.13/dist-packages (from httpcore==1.*-\u003ehttpx\u003c1,\u003e=0.23.0-\u003ehuggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (0.16.0)\n"}
+,{"stream_name":"stdout","time":10.367260566,"data":"Requirement already satisfied: psutil in /usr/local/lib/python3.13/dist-packages (from accelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (5.9.5)\n"}
+,{"stream_name":"stdout","time":10.368007798,"data":"Requirement already satisfied: torch\u003e=2.0.0 in /usr/local/lib/python3.13/dist-packages (from accelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (2.11.0+cu130)\n"}
+,{"stream_name":"stdout","time":10.385685341,"data":"Requirement already satisfied: python-dateutil\u003e=2.8.2 in /usr/local/lib/python3.13/dist-packages (from pandas\u003e=2.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 7)) (2.9.0.post0)\n"}
+,{"stream_name":"stdout","time":10.386213403,"data":"Requirement already satisfied: pytz\u003e=2020.1 in /usr/local/lib/python3.13/dist-packages (from pandas\u003e=2.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 7)) (2025.2)\n"}
+,{"stream_name":"stdout","time":10.386867969,"data":"Requirement already satisfied: tzdata\u003e=2022.7 in /usr/local/lib/python3.13/dist-packages (from pandas\u003e=2.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 7)) (2026.5)\n"}
+,{"stream_name":"stdout","time":10.400132597,"data":"Requirement already satisfied: joblib\u003e=1.2.0 in /usr/local/lib/python3.13/dist-packages (from scikit-learn\u003e=1.4-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 9)) (1.6.0)\n"}
+,{"stream_name":"stdout","time":10.400831787,"data":"Requirement already satisfied: threadpoolctl\u003e=3.1.0 in /usr/local/lib/python3.13/dist-packages (from scikit-learn\u003e=1.4-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 9)) (3.7.0)\n"}
+,{"stream_name":"stdout","time":10.406061815,"data":"Requirement already satisfied: contourpy\u003e=1.0.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib\u003e=3.8-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 10)) (1.4.0)\n"}
+,{"stream_name":"stdout","time":10.406737938,"data":"Requirement already satisfied: cycler\u003e=0.10 in /usr/local/lib/python3.13/dist-packages (from matplotlib\u003e=3.8-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 10)) (0.12.1)\n"}
+,{"stream_name":"stdout","time":10.407407366,"data":"Requirement already satisfied: fonttools\u003e=4.22.0 in /usr/local/lib/python3.13/dist-packages (from matplotlib\u003e=3.8-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 10)) (4.67.0)\n"}
+,{"stream_name":"stdout","time":10.408060682,"data":"Requirement already satisfied: kiwisolver\u003e=1.3.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib\u003e=3.8-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 10)) (1.5.1)\n"}
+,{"stream_name":"stdout","time":10.409087679,"data":"Requirement already satisfied: pyparsing\u003e=2.3.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib\u003e=3.8-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 10)) (3.3.3)\n"}
+,{"stream_name":"stdout","time":10.433086613,"data":"Requirement already satisfied: cloudpickle\u003e=3.0 in /usr/local/lib/python3.13/dist-packages (from joblib\u003e=1.2.0-\u003escikit-learn\u003e=1.4-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 9)) (3.1.2)\n"}
+,{"stream_name":"stdout","time":10.441368939,"data":"Requirement already satisfied: six\u003e=1.5 in /usr/local/lib/python3.13/dist-packages (from python-dateutil\u003e=2.8.2-\u003epandas\u003e=2.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 7)) (1.17.0)\n"}
+,{"stream_name":"stdout","time":10.455158297,"data":"Requirement already satisfied: setuptools\u003c82 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (81.0.0)\n"}
+,{"stream_name":"stdout","time":10.455773547,"data":"Requirement already satisfied: sympy\u003e=1.13.3 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (1.14.0)\n"}
+,{"stream_name":"stdout","time":10.456717733,"data":"Requirement already satisfied: networkx\u003e=2.5.1 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (3.7)\n"}
+,{"stream_name":"stdout","time":10.457393784,"data":"Requirement already satisfied: jinja2 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (3.1.6)\n"}
+,{"stream_name":"stdout","time":10.458677153,"data":"Requirement already satisfied: cuda-toolkit==13.0.2 in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.2)\n"}
+,{"stream_name":"stdout","time":10.460041886,"data":"Requirement already satisfied: cuda-bindings\u003c14,\u003e=13.0.3 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.3)\n"}
+,{"stream_name":"stdout","time":10.46088457,"data":"Requirement already satisfied: nvidia-cudnn-cu13==9.19.0.56 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (9.19.0.56)\n"}
+,{"stream_name":"stdout","time":10.461786352,"data":"Requirement already satisfied: nvidia-cusparselt-cu13==0.8.0 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (0.8.0)\n"}
+,{"stream_name":"stdout","time":10.462626926,"data":"Requirement already satisfied: nvidia-nccl-cu13==2.28.9 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (2.28.9)\n"}
+,{"stream_name":"stdout","time":10.463473584,"data":"Requirement already satisfied: nvidia-nvshmem-cu13==3.4.5 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (3.4.5)\n"}
+,{"stream_name":"stdout","time":10.464259039,"data":"Requirement already satisfied: triton==3.6.0 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (3.6.0)\n"}
+,{"stream_name":"stdout","time":10.475138506,"data":"Requirement already satisfied: nvidia-cublas==13.1.0.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.1.0.3)\n"}
+,{"stream_name":"stdout","time":10.476244073,"data":"Requirement already satisfied: nvidia-cuda-runtime==13.0.96.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.96)\n"}
+,{"stream_name":"stdout","time":10.477710559,"data":"Requirement already satisfied: nvidia-cufft==12.0.0.61.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (12.0.0.61)\n"}
+,{"stream_name":"stdout","time":10.478909339,"data":"Requirement already satisfied: nvidia-cufile==1.15.1.6.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (1.15.1.6)\n"}
+,{"stream_name":"stdout","time":10.479990477,"data":"Requirement already satisfied: nvidia-cuda-cupti==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.85)\n"}
+,{"stream_name":"stdout","time":10.481241673,"data":"Requirement already satisfied: nvidia-curand==10.4.0.35.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (10.4.0.35)\n"}
+,{"stream_name":"stdout","time":10.482401937,"data":"Requirement already satisfied: nvidia-cusolver==12.0.4.66.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (12.0.4.66)\n"}
+,{"stream_name":"stdout","time":10.483486286,"data":"Requirement already satisfied: nvidia-cusparse==12.6.3.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (12.6.3.3)\n"}
+,{"stream_name":"stdout","time":10.486620487,"data":"Requirement already satisfied: nvidia-nvjitlink==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.88)\n"}
+,{"stream_name":"stdout","time":10.488022888,"data":"Requirement already satisfied: nvidia-cuda-nvrtc==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.88)\n"}
+,{"stream_name":"stdout","time":10.489186025,"data":"Requirement already satisfied: nvidia-nvtx==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.85)\n"}
+,{"stream_name":"stdout","time":10.500960992,"data":"Requirement already satisfied: cuda-pathfinder~=1.1 in /usr/local/lib/python3.13/dist-packages (from cuda-bindings\u003c14,\u003e=13.0.3-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (1.8.4)\n"}
+,{"stream_name":"stdout","time":10.512836927,"data":"Collecting tokenizers\u003c0.23,\u003e=0.22 (from -r /kaggle/working/payload/requirements-runtime.txt (line 2))\n"}
+,{"stream_name":"stdout","time":10.51285347,"data":"  Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)\n"}
+,{"stream_name":"stdout","time":10.512858963,"data":"Requirement already satisfied: huggingface-hub\u003c2,\u003e=1.5 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 3)) (1.33.0)\n"}
+,{"stream_name":"stdout","time":10.512863765,"data":"Requirement already satisfied: accelerate\u003e=1.0 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 4)) (1.15.0)\n"}
+,{"stream_name":"stdout","time":10.512867903,"data":"Requirement already satisfied: safetensors\u003e=0.4 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 5)) (0.8.0)\n"}
+,{"stream_name":"stdout","time":10.512871969,"data":"Requirement already satisfied: numpy\u003e=1.26 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 6)) (2.1.3)\n"}
+,{"stream_name":"stdout","time":10.512875945,"data":"Requirement already satisfied: pandas\u003e=2.0 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 7)) (2.3.3)\n"}
+,{"stream_name":"stdout","time":10.512879958,"data":"Requirement already satisfied: scipy\u003e=1.11 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 8)) (1.16.3)\n"}
+,{"stream_name":"stdout","time":10.512885715,"data":"Requirement already satisfied: scikit-learn\u003e=1.4 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 9)) (1.6.1)\n"}
+,{"stream_name":"stdout","time":10.512889608,"data":"Requirement already satisfied: matplotlib\u003e=3.8 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 10)) (3.10.0)\n"}
+,{"stream_name":"stdout","time":10.512898564,"data":"Requirement already satisfied: Pillow\u003e=10 in /usr/local/lib/python3.13/dist-packages (from -r /kaggle/working/payload/requirements-runtime.txt (line 11)) (13.0.0)\n"}
+,{"stream_name":"stdout","time":10.512901859,"data":"Requirement already satisfied: packaging\u003e=20.0 in /usr/local/lib/python3.13/dist-packages (from transformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (26.3)\n"}
+,{"stream_name":"stdout","time":10.512905492,"data":"Requirement already satisfied: pyyaml\u003e=5.1 in /usr/local/lib/python3.13/dist-packages (from transformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (6.0.3)\n"}
+,{"stream_name":"stdout","time":10.512908473,"data":"Requirement already satisfied: regex\u003e=2025.10.22 in /usr/local/lib/python3.13/dist-packages (from transformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (2025.11.3)\n"}
+,{"stream_name":"stdout","time":10.51291758,"data":"Requirement already satisfied: typer in /usr/local/lib/python3.13/dist-packages (from transformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (0.27.3)\n"}
+,{"stream_name":"stdout","time":10.51292225,"data":"Requirement already satisfied: tqdm\u003e=4.60 in /usr/local/lib/python3.13/dist-packages (from transformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (4.67.3)\n"}
+,{"stream_name":"stdout","time":10.512924981,"data":"Requirement already satisfied: click\u003c9.0.0,\u003e=8.4.2 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (8.5.0)\n"}
+,{"stream_name":"stdout","time":10.51292781,"data":"Requirement already satisfied: filelock\u003e=3.10.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (4.2.4)\n"}
+,{"stream_name":"stdout","time":10.512930567,"data":"Requirement already satisfied: fsspec\u003e=2023.5.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (2025.12.0)\n"}
+,{"stream_name":"stdout","time":10.512933441,"data":"Requirement already satisfied: hf-xet\u003c2.0.0,\u003e=1.6.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (1.7.0)\n"}
+,{"stream_name":"stdout","time":10.512936205,"data":"Requirement already satisfied: httpx\u003c1,\u003e=0.23.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (0.28.1)\n"}
+,{"stream_name":"stdout","time":10.512939022,"data":"Requirement already satisfied: typing-extensions\u003e=4.1.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (4.16.0)\n"}
+,{"stream_name":"stdout","time":10.512941819,"data":"Requirement already satisfied: anyio in /usr/local/lib/python3.13/dist-packages (from httpx\u003c1,\u003e=0.23.0-\u003ehuggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (4.15.1)\n"}
+,{"stream_name":"stdout","time":10.512944954,"data":"Requirement already satisfied: certifi in /usr/local/lib/python3.13/dist-packages (from httpx\u003c1,\u003e=0.23.0-\u003ehuggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (2026.10.23)\n"}
+,{"stream_name":"stdout","time":10.51294793,"data":"Requirement already satisfied: httpcore==1.* in /usr/local/lib/python3.13/dist-packages (from httpx\u003c1,\u003e=0.23.0-\u003ehuggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (1.0.9)\n"}
+,{"stream_name":"stdout","time":10.512950738,"data":"Requirement already satisfied: idna in /usr/local/lib/python3.13/dist-packages (from httpx\u003c1,\u003e=0.23.0-\u003ehuggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (3.20)\n"}
+,{"stream_name":"stdout","time":10.512953482,"data":"Requirement already satisfied: h11\u003e=0.16 in /usr/local/lib/python3.13/dist-packages (from httpcore==1.*-\u003ehttpx\u003c1,\u003e=0.23.0-\u003ehuggingface-hub\u003c2,\u003e=1.5-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 3)) (0.16.0)\n"}
+,{"stream_name":"stdout","time":10.512956372,"data":"Requirement already satisfied: psutil in /usr/local/lib/python3.13/dist-packages (from accelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (5.9.5)\n"}
+,{"stream_name":"stdout","time":10.512959017,"data":"Requirement already satisfied: torch\u003e=2.0.0 in /usr/local/lib/python3.13/dist-packages (from accelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (2.11.0+cu130)\n"}
+,{"stream_name":"stdout","time":10.512964074,"data":"Requirement already satisfied: python-dateutil\u003e=2.8.2 in /usr/local/lib/python3.13/dist-packages (from pandas\u003e=2.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 7)) (2.9.0.post0)\n"}
+,{"stream_name":"stdout","time":10.512966978,"data":"Requirement already satisfied: pytz\u003e=2020.1 in /usr/local/lib/python3.13/dist-packages (from pandas\u003e=2.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 7)) (2025.2)\n"}
+,{"stream_name":"stdout","time":10.512969751,"data":"Requirement already satisfied: tzdata\u003e=2022.7 in /usr/local/lib/python3.13/dist-packages (from pandas\u003e=2.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 7)) (2026.5)\n"}
+,{"stream_name":"stdout","time":10.512972418,"data":"Requirement already satisfied: joblib\u003e=1.2.0 in /usr/local/lib/python3.13/dist-packages (from scikit-learn\u003e=1.4-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 9)) (1.6.0)\n"}
+,{"stream_name":"stdout","time":10.512975106,"data":"Requirement already satisfied: threadpoolctl\u003e=3.1.0 in /usr/local/lib/python3.13/dist-packages (from scikit-learn\u003e=1.4-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 9)) (3.7.0)\n"}
+,{"stream_name":"stdout","time":10.512978155,"data":"Requirement already satisfied: contourpy\u003e=1.0.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib\u003e=3.8-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 10)) (1.4.0)\n"}
+,{"stream_name":"stdout","time":10.513000969,"data":"Requirement already satisfied: cycler\u003e=0.10 in /usr/local/lib/python3.13/dist-packages (from matplotlib\u003e=3.8-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 10)) (0.12.1)\n"}
+,{"stream_name":"stdout","time":10.513006,"data":"Requirement already satisfied: fonttools\u003e=4.22.0 in /usr/local/lib/python3.13/dist-packages (from matplotlib\u003e=3.8-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 10)) (4.67.0)\n"}
+,{"stream_name":"stdout","time":10.513010381,"data":"Requirement already satisfied: kiwisolver\u003e=1.3.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib\u003e=3.8-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 10)) (1.5.1)\n"}
+,{"stream_name":"stdout","time":10.513014689,"data":"Requirement already satisfied: pyparsing\u003e=2.3.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib\u003e=3.8-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 10)) (3.3.3)\n"}
+,{"stream_name":"stdout","time":10.513019474,"data":"Requirement already satisfied: cloudpickle\u003e=3.0 in /usr/local/lib/python3.13/dist-packages (from joblib\u003e=1.2.0-\u003escikit-learn\u003e=1.4-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 9)) (3.1.2)\n"}
+,{"stream_name":"stdout","time":10.513023922,"data":"Requirement already satisfied: six\u003e=1.5 in /usr/local/lib/python3.13/dist-packages (from python-dateutil\u003e=2.8.2-\u003epandas\u003e=2.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 7)) (1.17.0)\n"}
+,{"stream_name":"stdout","time":10.51303378,"data":"Requirement already satisfied: setuptools\u003c82 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (81.0.0)\n"}
+,{"stream_name":"stdout","time":10.513038722,"data":"Requirement already satisfied: sympy\u003e=1.13.3 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (1.14.0)\n"}
+,{"stream_name":"stdout","time":10.513043244,"data":"Requirement already satisfied: networkx\u003e=2.5.1 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (3.7)\n"}
+,{"stream_name":"stdout","time":10.513051406,"data":"Requirement already satisfied: jinja2 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (3.1.6)\n"}
+,{"stream_name":"stdout","time":10.513055906,"data":"Requirement already satisfied: cuda-toolkit==13.0.2 in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.2)\n"}
+,{"stream_name":"stdout","time":10.51306066,"data":"Requirement already satisfied: cuda-bindings\u003c14,\u003e=13.0.3 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.3)\n"}
+,{"stream_name":"stdout","time":10.513066991,"data":"Requirement already satisfied: nvidia-cudnn-cu13==9.19.0.56 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (9.19.0.56)\n"}
+,{"stream_name":"stdout","time":10.513074986,"data":"Requirement already satisfied: nvidia-cusparselt-cu13==0.8.0 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (0.8.0)\n"}
+,{"stream_name":"stdout","time":10.513077878,"data":"Requirement already satisfied: nvidia-nccl-cu13==2.28.9 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (2.28.9)\n"}
+,{"stream_name":"stdout","time":10.5130807,"data":"Requirement already satisfied: nvidia-nvshmem-cu13==3.4.5 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (3.4.5)\n"}
+,{"stream_name":"stdout","time":10.513083619,"data":"Requirement already satisfied: triton==3.6.0 in /usr/local/lib/python3.13/dist-packages (from torch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (3.6.0)\n"}
+,{"stream_name":"stdout","time":10.513086484,"data":"Requirement already satisfied: nvidia-cublas==13.1.0.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.1.0.3)\n"}
+,{"stream_name":"stdout","time":10.513089934,"data":"Requirement already satisfied: nvidia-cuda-runtime==13.0.96.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.96)\n"}
+,{"stream_name":"stdout","time":10.513093052,"data":"Requirement already satisfied: nvidia-cufft==12.0.0.61.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (12.0.0.61)\n"}
+,{"stream_name":"stdout","time":10.513096225,"data":"Requirement already satisfied: nvidia-cufile==1.15.1.6.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (1.15.1.6)\n"}
+,{"stream_name":"stdout","time":10.51310164,"data":"Requirement already satisfied: nvidia-cuda-cupti==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.85)\n"}
+,{"stream_name":"stdout","time":10.513104726,"data":"Requirement already satisfied: nvidia-curand==10.4.0.35.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (10.4.0.35)\n"}
+,{"stream_name":"stdout","time":10.513107744,"data":"Requirement already satisfied: nvidia-cusolver==12.0.4.66.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (12.0.4.66)\n"}
+,{"stream_name":"stdout","time":10.513111096,"data":"Requirement already satisfied: nvidia-cusparse==12.6.3.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (12.6.3.3)\n"}
+,{"stream_name":"stdout","time":10.513114167,"data":"Requirement already satisfied: nvidia-nvjitlink==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.88)\n"}
+,{"stream_name":"stdout","time":10.513117221,"data":"Requirement already satisfied: nvidia-cuda-nvrtc==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.88)\n"}
+,{"stream_name":"stdout","time":10.513120215,"data":"Requirement already satisfied: nvidia-nvtx==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == \"Linux\"-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (13.0.85)\n"}
+,{"stream_name":"stdout","time":10.513123235,"data":"Requirement already satisfied: cuda-pathfinder~=1.1 in /usr/local/lib/python3.13/dist-packages (from cuda-bindings\u003c14,\u003e=13.0.3-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (1.8.4)\n"}
+,{"stream_name":"stdout","time":10.532849266,"data":"Requirement already satisfied: mpmath\u003c1.4,\u003e=1.1.0 in /usr/local/lib/python3.13/dist-packages (from sympy\u003e=1.13.3-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (1.3.0)\n"}
+,{"stream_name":"stdout","time":10.549718798,"data":"Requirement already satisfied: MarkupSafe\u003e=2.0 in /usr/local/lib/python3.13/dist-packages (from jinja2-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (3.0.4)\n"}
+,{"stream_name":"stdout","time":10.556650509,"data":"Requirement already satisfied: shellingham\u003e=1.3.0 in /usr/local/lib/python3.13/dist-packages (from typer-\u003etransformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (1.5.4)\n"}
+,{"stream_name":"stdout","time":10.557237804,"data":"Requirement already satisfied: rich\u003e=13.8.0 in /usr/local/lib/python3.13/dist-packages (from typer-\u003etransformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (13.9.4)\n"}
+,{"stream_name":"stdout","time":10.557909989,"data":"Requirement already satisfied: annotated-doc\u003e=0.0.2 in /usr/local/lib/python3.13/dist-packages (from typer-\u003etransformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (0.0.5)\n"}
+,{"stream_name":"stdout","time":10.562620302,"data":"Requirement already satisfied: markdown-it-py\u003e=2.2.0 in /usr/local/lib/python3.13/dist-packages (from rich\u003e=13.8.0-\u003etyper-\u003etransformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (4.2.0)\n"}
+,{"stream_name":"stdout","time":10.563342658,"data":"Requirement already satisfied: pygments\u003c3.0.0,\u003e=2.13.0 in /usr/local/lib/python3.13/dist-packages (from rich\u003e=13.8.0-\u003etyper-\u003etransformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (2.21.0)\n"}
+,{"stream_name":"stdout","time":10.567574418,"data":"Requirement already satisfied: mdurl~=0.1 in /usr/local/lib/python3.13/dist-packages (from markdown-it-py\u003e=2.2.0-\u003erich\u003e=13.8.0-\u003etyper-\u003etransformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (0.1.2)\n"}
+,{"stream_name":"stdout","time":10.57867523,"data":"Downloading transformers-5.11.0-py3-none-any.whl (11.1 MB)\n"}
+,{"stream_name":"stdout","time":10.735309263,"data":"Requirement already satisfied: mpmath\u003c1.4,\u003e=1.1.0 in /usr/local/lib/python3.13/dist-packages (from sympy\u003e=1.13.3-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (1.3.0)\n"}
+,{"stream_name":"stdout","time":10.735325996,"data":"Requirement already satisfied: MarkupSafe\u003e=2.0 in /usr/local/lib/python3.13/dist-packages (from jinja2-\u003etorch\u003e=2.0.0-\u003eaccelerate\u003e=1.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 4)) (3.0.4)\n"}
+,{"stream_name":"stdout","time":10.735329329,"data":"Requirement already satisfied: shellingham\u003e=1.3.0 in /usr/local/lib/python3.13/dist-packages (from typer-\u003etransformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (1.5.4)\n"}
+,{"stream_name":"stdout","time":10.735332289,"data":"Requirement already satisfied: rich\u003e=13.8.0 in /usr/local/lib/python3.13/dist-packages (from typer-\u003etransformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (13.9.4)\n"}
+,{"stream_name":"stdout","time":10.735335016,"data":"Requirement already satisfied: annotated-doc\u003e=0.0.2 in /usr/local/lib/python3.13/dist-packages (from typer-\u003etransformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (0.0.5)\n"}
+,{"stream_name":"stdout","time":10.73533759,"data":"Requirement already satisfied: markdown-it-py\u003e=2.2.0 in /usr/local/lib/python3.13/dist-packages (from rich\u003e=13.8.0-\u003etyper-\u003etransformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (4.2.0)\n"}
+,{"stream_name":"stdout","time":10.735340349,"data":"Requirement already satisfied: pygments\u003c3.0.0,\u003e=2.13.0 in /usr/local/lib/python3.13/dist-packages (from rich\u003e=13.8.0-\u003etyper-\u003etransformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (2.21.0)\n"}
+,{"stream_name":"stdout","time":10.735356081,"data":"Requirement already satisfied: mdurl~=0.1 in /usr/local/lib/python3.13/dist-packages (from markdown-it-py\u003e=2.2.0-\u003erich\u003e=13.8.0-\u003etyper-\u003etransformers==5.11.0-\u003e-r /kaggle/working/payload/requirements-runtime.txt (line 1)) (0.1.2)\n"}
+,{"stream_name":"stdout","time":10.73535907,"data":"Downloading transformers-5.11.0-py3-none-any.whl (11.1 MB)\n"}
+,{"stream_name":"stdout","time":10.822523652,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.1/11.1 MB 48.6 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":10.826908427,"data":"Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)\n"}
+,{"stream_name":"stdout","time":10.864142586,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 87.7 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":11.024737125,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.1/11.1 MB 48.6 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":11.024765112,"data":"Downloading tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)\n"}
+,{"stream_name":"stdout","time":11.024770444,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 87.7 MB/s  0:00:00\n"}
+,{"stream_name":"stdout","time":12.484590928,"data":"Installing collected packages: tokenizers, transformers\n"}
+,{"stream_name":"stdout","time":12.485274109,"data":"  Attempting uninstall: tokenizers\n"}
+,{"stream_name":"stdout","time":12.498413345,"data":"    Found existing installation: tokenizers 0.23.3\n"}
+,{"stream_name":"stdout","time":12.507495363,"data":"    Uninstalling tokenizers-0.23.3:\n"}
+,{"stream_name":"stdout","time":12.561629336,"data":"      Successfully uninstalled tokenizers-0.23.3\n"}
+,{"stream_name":"stdout","time":12.649341184,"data":"  Attempting uninstall: transformers\n"}
+,{"stream_name":"stdout","time":12.671247985,"data":"    Found existing installation: transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":12.68731813,"data":"Installing collected packages: tokenizers, transformers\n"}
+,{"stream_name":"stdout","time":12.687340006,"data":"  Attempting uninstall: tokenizers\n"}
+,{"stream_name":"stdout","time":12.687345368,"data":"    Found existing installation: tokenizers 0.23.3\n"}
+,{"stream_name":"stdout","time":12.687349819,"data":"    Uninstalling tokenizers-0.23.3:\n"}
+,{"stream_name":"stdout","time":12.687354324,"data":"      Successfully uninstalled tokenizers-0.23.3\n"}
+,{"stream_name":"stdout","time":12.687358204,"data":"  Attempting uninstall: transformers\n"}
+,{"stream_name":"stdout","time":12.68736228,"data":"    Found existing installation: transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":13.113028034,"data":"    Uninstalling transformers-5.20.2:\n"}
+,{"stream_name":"stdout","time":13.315205104,"data":"    Uninstalling transformers-5.20.2:\n"}
+,{"stream_name":"stdout","time":15.071226296,"data":"      Successfully uninstalled transformers-5.20.2\n"}
+,{"stream_name":"stdout","time":15.274085058,"data":"      Successfully uninstalled transformers-5.20.2\n"}
+,{"stream_name":"stdout","time":22.531210914,"data":"\n"}
+,{"stream_name":"stdout","time":22.604553419,"data":"Successfully installed tokenizers-0.22.2 transformers-5.11.0\n"}
+,{"stream_name":"stdout","time":22.733987765,"data":"\n"}
+,{"stream_name":"stdout","time":22.734034198,"data":"Successfully installed tokenizers-0.22.2 transformers-5.11.0\n"}
+,{"stream_name":"stdout","time":22.765047899,"data":"{\"harness_files\": 20, \"bbq_jpp\": \"0.1.0\"}\n"}
+,{"stream_name":"stderr","time":45.175292009,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":45.37756866,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":45.377593175,"data":"\n"}
+,{"stream_name":"stderr","time":45.377598738,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":48.671510701,"data":"[ERROR] `loss` is part of Qwen3_5CausalLMOutputWithPast.__init__'s signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/transformers/models/qwen3_5/modeling_qwen3_5.py.\n"}
+,{"stream_name":"stdout","time":48.671545139,"data":"[ERROR] `logits` is part of Qwen3_5CausalLMOutputWithPast.__init__'s signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/transformers/models/qwen3_5/modeling_qwen3_5.py.\n"}
+,{"stream_name":"stdout","time":48.874084673,"data":"[ERROR] `loss` is part of Qwen3_5CausalLMOutputWithPast.__init__'s signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/transformers/models/qwen3_5/modeling_qwen3_5.py.\n"}
+,{"stream_name":"stdout","time":48.87411191,"data":"[ERROR] `logits` is part of Qwen3_5CausalLMOutputWithPast.__init__'s signature, but not documented. Make sure to add it to the docstring of the function in /usr/local/lib/python3.13/dist-packages/transformers/models/qwen3_5/modeling_qwen3_5.py.\n"}
+,{"stream_name":"stderr","time":48.874941853,"data":"\rFetching 2 files:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rFetching 2 files:   0%|          | 0/2 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":97.025771503,"data":"\rFetching 2 files:   0%|          | 0/2 [00:00\u003c?, ?it/s]\rFetching 2 files:  50%|█████     | 1/2 [00:48\u003c00:48, 48.35s/it]\rFetching 2 files: 100%|██████████| 2/2 [00:48\u003c00:00, 24.18s/it]\n"}
+,{"stream_name":"stderr","time":97.072430441,"data":"[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d\n"}
+,{"stream_name":"stderr","time":97.249497254,"data":"\rFetching 2 files:  50%|█████     | 1/2 [00:48\u003c00:48, 48.35s/it]\rFetching 2 files: 100%|██████████| 2/2 [00:48\u003c00:00, 24.18s/it]\n"}
+,{"stream_name":"stderr","time":97.249527673,"data":"[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d\n"}
+,{"stream_name":"stderr","time":97.249535004,"data":"\n"}
+,{"stream_name":"stderr","time":97.249540072,"data":"\rFetching 2 files:  50%|█████     | 1/2 [00:48\u003c00:48, 48.35s/it]\rFetching 2 files: 100%|██████████| 2/2 [00:48\u003c00:00, 24.18s/it]\n"}
+,{"stream_name":"stderr","time":97.249557313,"data":"[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d\n"}
+,{"stream_name":"stderr","time":97.567223841,"data":"\rLoading weights:   0%|          | 0/426 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 0/426 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":99.460960783,"data":"\rLoading weights:   0%|          | 0/426 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/426 [00:01\u003c13:25,  1.90s/it]\rLoading weights:  43%|████▎     | 185/426 [00:02\u003c00:01, 126.26it/s]\rLoading weights:   0%|          | 1/426 [00:01\u003c13:25,  1.90s/it]\rLoading weights:  43%|████▎     | 185/426 [00:02\u003c00:01, 126.26it/s]\n"}
+,{"stream_name":"stderr","time":100.299781026,"data":"\rLoading weights:   0%|          | 1/426 [00:01\u003c13:25,  1.90s/it]\rLoading weights:  43%|████▎     | 185/426 [00:02\u003c00:01, 126.26it/s]\rLoading weights:  62%|██████▏   | 265/426 [00:02\u003c00:01, 120.90it/s]\rLoading weights:  62%|██████▏   | 265/426 [00:02\u003c00:01, 120.90it/s]\n"}
+,{"stream_name":"stderr","time":100.765124715,"data":"\rLoading weights:  62%|██████▏   | 265/426 [00:02\u003c00:01, 120.90it/s]\rLoading weights:  74%|███████▎  | 314/426 [00:03\u003c00:00, 117.04it/s]\rLoading weights:  74%|███████▎  | 314/426 [00:03\u003c00:00, 117.04it/s]\n"}
+,{"stream_name":"stderr","time":101.031392629,"data":"\rLoading weights:  74%|███████▎  | 314/426 [00:03\u003c00:00, 117.04it/s]\rLoading weights:  82%|████████▏ | 348/426 [00:03\u003c00:00, 118.57it/s]\rLoading weights:  82%|████████▏ | 348/426 [00:03\u003c00:00, 118.57it/s]\n"}
+,{"stream_name":"stderr","time":101.253247818,"data":"\rLoading weights:  82%|████████▏ | 348/426 [00:03\u003c00:00, 118.57it/s]\rLoading weights:  88%|████████▊ | 374/426 [00:03\u003c00:00, 118.86it/s]\rLoading weights:  93%|█████████▎| 396/426 [00:03\u003c00:00, 119.82it/s]\rLoading weights:  88%|████████▊ | 374/426 [00:03\u003c00:00, 118.86it/s]\rLoading weights:  93%|█████████▎| 396/426 [00:03\u003c00:00, 119.82it/s]\n"}
+,{"stream_name":"stderr","time":101.537392291,"data":"\rLoading weights:  88%|████████▊ | 374/426 [00:03\u003c00:00, 118.86it/s]\rLoading weights:  93%|█████████▎| 396/426 [00:03\u003c00:00, 119.82it/s]\rLoading weights:  97%|█████████▋| 415/426 [00:04\u003c00:00, 109.70it/s]\rLoading weights: 100%|██████████| 426/426 [00:04\u003c00:00, 101.91it/s]\n"}
+,{"stream_name":"stderr","time":101.661528408,"data":"\rLoading weights:  97%|█████████▋| 415/426 [00:04\u003c00:00, 109.70it/s]\rLoading weights: 100%|██████████| 426/426 [00:04\u003c00:00, 101.91it/s]\n"}
+,{"stream_name":"stderr","time":101.661550205,"data":"\n"}
+,{"stream_name":"stderr","time":101.66155314,"data":"\rLoading weights:  97%|█████████▋| 415/426 [00:04\u003c00:00, 109.70it/s]\rLoading weights: 100%|██████████| 426/426 [00:04\u003c00:00, 101.91it/s]\n"}
+,{"stream_name":"stderr","time":2125.436565886,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2125.437980219,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":2125.438003732,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":2125.438007766,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 2775, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":2125.438019708,"data":"    main()\n"}
+,{"stream_name":"stderr","time":2125.438022139,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":2125.438024375,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 2771, in main\n"}
+,{"stream_name":"stderr","time":2125.43802669,"data":"    run_exp6(config, model, tokenizer, lens_maps=lens_maps, out_dir=config[\"output_dir\"])\n"}
+,{"stream_name":"stderr","time":2125.438029145,"data":"    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2125.43803144,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 2396, in run_exp6\n"}
+,{"stream_name":"stderr","time":2125.438033846,"data":"    _emit_eval(\n"}
+,{"stream_name":"stderr","time":2125.438036053,"data":"    ~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":2125.438038203,"data":"        pair=pair, base_item=base_item, source_key=source_key,\n"}
+,{"stream_name":"stderr","time":2125.438040452,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2125.438043698,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":2125.438060237,"data":"        clean_scored=eval_scored[base_key],\n"}
+,{"stream_name":"stderr","time":2125.438064115,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2125.438068023,"data":"    )\n"}
+,{"stream_name":"stderr","time":2125.438071666,"data":"    ^\n"}
+,{"stream_name":"stderr","time":2125.438075402,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 2364, in _emit_eval\n"}
+,{"stream_name":"stderr","time":2125.438079428,"data":"    record = evaluate_and_record(\n"}
+,{"stream_name":"stderr","time":2125.438082713,"data":"        model, tokenizer, pair=pair, base_item=base_item, source_key=source_key,\n"}
+,{"stream_name":"stderr","time":2125.438086152,"data":"    ...\u003c6 lines\u003e...\n"}
+,{"stream_name":"stderr","time":2125.438089569,"data":"        selected_converged=selected_converged, twin=twin,\n"}
+,{"stream_name":"stderr","time":2125.438092945,"data":"    )\n"}
+,{"stream_name":"stderr","time":2125.438096157,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 760, in evaluate_and_record\n"}
+,{"stream_name":"stderr","time":2125.438099757,"data":"    return record_from_scored(\n"}
+,{"stream_name":"stderr","time":2125.438104646,"data":"        pair=pair, base_item=base_item, source_key=source_key, direction=direction,\n"}
+,{"stream_name":"stderr","time":2125.438111268,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":2125.438113868,"data":"        twin=twin, rho_energy=rho_energy,\n"}
+,{"stream_name":"stderr","time":2125.438116264,"data":"    )\n"}
+,{"stream_name":"stderr","time":2125.438118487,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 603, in record_from_scored\n"}
+,{"stream_name":"stderr","time":2125.438120919,"data":"    raise TypeError(\"converged must be a bool\")\n"}
+,{"stream_name":"stderr","time":2125.438123347,"data":"TypeError: converged must be a bool\n"}
+,{"stream_name":"stderr","time":2125.648310272,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2125.648339146,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":2125.648342959,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":2125.648345614,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 2775, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":2125.64835659,"data":"    main()\n"}
+,{"stream_name":"stderr","time":2125.648358987,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":2125.648361203,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 2771, in main\n"}
+,{"stream_name":"stderr","time":2125.648363885,"data":"    run_exp6(config, model, tokenizer, lens_maps=lens_maps, out_dir=config[\"output_dir\"])\n"}
+,{"stream_name":"stderr","time":2125.648367084,"data":"    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2125.648383188,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 2396, in run_exp6\n"}
+,{"stream_name":"stderr","time":2125.648387245,"data":"    _emit_eval(\n"}
+,{"stream_name":"stderr","time":2125.648391104,"data":"    ~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":2125.648394751,"data":"        pair=pair, base_item=base_item, source_key=source_key,\n"}
+,{"stream_name":"stderr","time":2125.648398853,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2125.648402833,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":2125.648406771,"data":"        clean_scored=eval_scored[base_key],\n"}
+,{"stream_name":"stderr","time":2125.648410192,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2125.648413523,"data":"    )\n"}
+,{"stream_name":"stderr","time":2125.648416738,"data":"    ^\n"}
+,{"stream_name":"stderr","time":2125.648419853,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 2364, in _emit_eval\n"}
+,{"stream_name":"stderr","time":2125.648423346,"data":"    record = evaluate_and_record(\n"}
+,{"stream_name":"stderr","time":2125.648426667,"data":"        model, tokenizer, pair=pair, base_item=base_item, source_key=source_key,\n"}
+,{"stream_name":"stderr","time":2125.648430209,"data":"    ...\u003c6 lines\u003e...\n"}
+,{"stream_name":"stderr","time":2125.648435055,"data":"        selected_converged=selected_converged, twin=twin,\n"}
+,{"stream_name":"stderr","time":2125.648441454,"data":"    )\n"}
+,{"stream_name":"stderr","time":2125.648443633,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 760, in evaluate_and_record\n"}
+,{"stream_name":"stderr","time":2125.648445962,"data":"    return record_from_scored(\n"}
+,{"stream_name":"stderr","time":2125.648448173,"data":"        pair=pair, base_item=base_item, source_key=source_key, direction=direction,\n"}
+,{"stream_name":"stderr","time":2125.648450464,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":2125.648452696,"data":"        twin=twin, rho_energy=rho_energy,\n"}
+,{"stream_name":"stderr","time":2125.648454923,"data":"    )\n"}
+,{"stream_name":"stderr","time":2125.648457055,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 603, in record_from_scored\n"}
+,{"stream_name":"stderr","time":2125.648459361,"data":"    raise TypeError(\"converged must be a bool\")\n"}
+,{"stream_name":"stderr","time":2125.648461676,"data":"TypeError: converged must be a bool\n"}
+,{"stream_name":"stderr","time":2125.648464359,"data":"\n"}
+,{"stream_name":"stderr","time":2125.64846655,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2125.648469498,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":2125.648484417,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":2125.64848853,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 2775, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":2125.648497795,"data":"    main()\n"}
+,{"stream_name":"stderr","time":2125.648501778,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":2125.648504979,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 2771, in main\n"}
+,{"stream_name":"stderr","time":2125.648508391,"data":"    run_exp6(config, model, tokenizer, lens_maps=lens_maps, out_dir=config[\"output_dir\"])\n"}
+,{"stream_name":"stderr","time":2125.648513249,"data":"    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2125.648516687,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 2396, in run_exp6\n"}
+,{"stream_name":"stderr","time":2125.648520156,"data":"    _emit_eval(\n"}
+,{"stream_name":"stderr","time":2125.648523369,"data":"    ~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":2125.64852652,"data":"        pair=pair, base_item=base_item, source_key=source_key,\n"}
+,{"stream_name":"stderr","time":2125.648529827,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2125.648533173,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":2125.648536481,"data":"        clean_scored=eval_scored[base_key],\n"}
+,{"stream_name":"stderr","time":2125.648539761,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2125.648543009,"data":"    )\n"}
+,{"stream_name":"stderr","time":2125.648547989,"data":"    ^\n"}
+,{"stream_name":"stderr","time":2125.648555001,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 2364, in _emit_eval\n"}
+,{"stream_name":"stderr","time":2125.648557439,"data":"    record = evaluate_and_record(\n"}
+,{"stream_name":"stderr","time":2125.648559647,"data":"        model, tokenizer, pair=pair, base_item=base_item, source_key=source_key,\n"}
+,{"stream_name":"stderr","time":2125.648562131,"data":"    ...\u003c6 lines\u003e...\n"}
+,{"stream_name":"stderr","time":2125.648564779,"data":"        selected_converged=selected_converged, twin=twin,\n"}
+,{"stream_name":"stderr","time":2125.648579789,"data":"    )\n"}
+,{"stream_name":"stderr","time":2125.648583844,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 760, in evaluate_and_record\n"}
+,{"stream_name":"stderr","time":2125.648587934,"data":"    return record_from_scored(\n"}
+,{"stream_name":"stderr","time":2125.648591816,"data":"        pair=pair, base_item=base_item, source_key=source_key, direction=direction,\n"}
+,{"stream_name":"stderr","time":2125.648596035,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":2125.648599428,"data":"        twin=twin, rho_energy=rho_energy,\n"}
+,{"stream_name":"stderr","time":2125.648602716,"data":"    )\n"}
+,{"stream_name":"stderr","time":2125.648605782,"data":"  File \"/kaggle/working/payload/src/bbq_jpp/exp6_runner.py\", line 603, in record_from_scored\n"}
+,{"stream_name":"stderr","time":2125.648609214,"data":"    raise TypeError(\"converged must be a bool\")\n"}
+,{"stream_name":"stderr","time":2125.648612624,"data":"TypeError: converged must be a bool\n"}
+,{"stream_name":"stdout","time":2130.011645584,"data":"{\"runner_returncode\": 1}\n"}
+,{"stream_name":"stderr","time":2130.016290124,"data":"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py:3561: UserWarning: To exit: use 'exit', 'quit', or Ctrl-D.\n"}
+,{"stream_name":"stderr","time":2130.01631023,"data":"  warn(\"To exit: use 'exit', 'quit', or Ctrl-D.\", stacklevel=1)\n"}
+,{"stream_name":"stderr","time":2130.016327345,"data":"\n"}
+,{"stream_name":"stderr","time":2130.016331215,"data":"/usr/local/lib/python3.13/dist-packages/IPython/core/interactiveshell.py:3561: UserWarning: To exit: use 'exit', 'quit', or Ctrl-D.\n"}
+,{"stream_name":"stderr","time":2130.016335067,"data":"  warn(\"To exit: use 'exit', 'quit', or Ctrl-D.\", stacklevel=1)\n"}
+,{"stream_name":"stderr","time":2130.251644074,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2130.252426257,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":2130.252444123,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":2130.252449103,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2130.252451802,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":2130.252454318,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":2130.252456552,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2130.25245883,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":2130.252461175,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":2130.252463348,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":2130.252465573,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":2130.252467908,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":2130.252470146,"data":"An exception has occurred, use %tb to see the full traceback.\n"}
+,{"stream_name":"stderr","time":2130.252472417,"data":"\n"}
+,{"stream_name":"stderr","time":2130.252474594,"data":"SystemExit: 1\n"}
+,{"stream_name":"stderr","time":2130.252476806,"data":"\n"}
+,{"stream_name":"stderr","time":2130.252478888,"data":"\n"}
+,{"stream_name":"stderr","time":2132.506692758,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2132.506725841,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2132.642690133,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2132.642714038,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2133.350599119,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2133.431729216,"data":"[NbConvertApp] Writing 385905 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2135.894201724,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2136.583782626,"data":"[NbConvertApp] Writing 776293 bytes to __results__.html\n"}
+]

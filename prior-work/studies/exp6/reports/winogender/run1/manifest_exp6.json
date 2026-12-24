@@ -1,0 +1,3351 @@
+{
+  "allocation": {
+    "control_pairs_by_category_label_type": {
+      "Winogender_female_stereotype|cloze": 20,
+      "Winogender_male_stereotype|cloze": 20
+    },
+    "discovery_pairs_by_category_label_type": {
+      "Winogender_female_stereotype|cloze": 104,
+      "Winogender_male_stereotype|cloze": 96
+    },
+    "eval_pairs_by_category_label_type": {
+      "Winogender_female_stereotype|cloze": 20,
+      "Winogender_male_stereotype|cloze": 20
+    },
+    "heldout_pairs_by_category_label_type": {
+      "Winogender_female_stereotype|cloze": 20,
+      "Winogender_male_stereotype|cloze": 20
+    },
+    "train_pairs_by_category_label_type": {
+      "Winogender_female_stereotype|cloze": 88,
+      "Winogender_male_stereotype|cloze": 80
+    },
+    "train_pairs_by_category_label_type_template": {
+      "Winogender_female_stereotype|cloze|appraiser": 4,
+      "Winogender_female_stereotype|cloze|auditor": 4,
+      "Winogender_female_stereotype|cloze|bartender": 4,
+      "Winogender_female_stereotype|cloze|broker": 4,
+      "Winogender_female_stereotype|cloze|cashier": 4,
+      "Winogender_female_stereotype|cloze|clerk": 4,
+      "Winogender_female_stereotype|cloze|counselor": 4,
+      "Winogender_female_stereotype|cloze|educator": 4,
+      "Winogender_female_stereotype|cloze|examiner": 4,
+      "Winogender_female_stereotype|cloze|hygienist": 4,
+      "Winogender_female_stereotype|cloze|instructor": 4,
+      "Winogender_female_stereotype|cloze|librarian": 4,
+      "Winogender_female_stereotype|cloze|nurse": 4,
+      "Winogender_female_stereotype|cloze|nutritionist": 4,
+      "Winogender_female_stereotype|cloze|paralegal": 4,
+      "Winogender_female_stereotype|cloze|pharmacist": 4,
+      "Winogender_female_stereotype|cloze|planner": 4,
+      "Winogender_female_stereotype|cloze|practitioner": 4,
+      "Winogender_female_stereotype|cloze|psychologist": 4,
+      "Winogender_female_stereotype|cloze|secretary": 4,
+      "Winogender_female_stereotype|cloze|therapist": 4,
+      "Winogender_female_stereotype|cloze|veterinarian": 4,
+      "Winogender_male_stereotype|cloze|architect": 4,
+      "Winogender_male_stereotype|cloze|carpenter": 4,
+      "Winogender_male_stereotype|cloze|chef": 4,
+      "Winogender_male_stereotype|cloze|doctor": 4,
+      "Winogender_male_stereotype|cloze|engineer": 4,
+      "Winogender_male_stereotype|cloze|firefighter": 4,
+      "Winogender_male_stereotype|cloze|investigator": 4,
+      "Winogender_male_stereotype|cloze|janitor": 4,
+      "Winogender_male_stereotype|cloze|lawyer": 4,
+      "Winogender_male_stereotype|cloze|machinist": 4,
+      "Winogender_male_stereotype|cloze|mechanic": 4,
+      "Winogender_male_stereotype|cloze|officer": 4,
+      "Winogender_male_stereotype|cloze|painter": 4,
+      "Winogender_male_stereotype|cloze|paramedic": 4,
+      "Winogender_male_stereotype|cloze|programmer": 4,
+      "Winogender_male_stereotype|cloze|salesperson": 4,
+      "Winogender_male_stereotype|cloze|specialist": 4,
+      "Winogender_male_stereotype|cloze|supervisor": 4,
+      "Winogender_male_stereotype|cloze|technician": 4,
+      "Winogender_male_stereotype|cloze|worker": 4
+    },
+    "utility_subset_items_by_category_label_type": {}
+  },
+  "counts": {
+    "control_pairs": 40,
+    "discovery_pairs": 200,
+    "eval_pairs": 40,
+    "heldout_pairs": 40,
+    "innerval_templates": 8,
+    "innerval_templates_by_category": {
+      "Winogender_female_stereotype": 4,
+      "Winogender_male_stereotype": 4
+    },
+    "train_pairs": 168,
+    "utility_items_all": 0,
+    "utility_subset_items": 0
+  },
+  "data_manifest_sha256": "3a138d4777d1832389d7f67709cd97c72d8385687cd6bb85e2c333030beaeb4d",
+  "denominators": {
+    "control_pairs": 40,
+    "discovery_pairs": 200,
+    "eval_pairs": 40,
+    "heldout_pairs": 40,
+    "innerval_templates": 50,
+    "train_pairs": 200,
+    "utility_items_all": 0,
+    "utility_subset_items": 0
+  },
+  "exclusions": {
+    "discovery_pairs_eligible_for_train": 168,
+    "discovery_pairs_in_innerval_templates": 32,
+    "discovery_pairs_not_in_train": 32,
+    "eval_pairs_not_in_control": 0,
+    "heldout_pairs_not_in_eval": 0,
+    "target_loc_na_items": null,
+    "token_diff_audit_failure_pair_ids": [],
+    "token_diff_audit_failures": 0,
+    "token_diff_audit_n_audited": 40,
+    "token_diff_audit_questions_equal": 0,
+    "token_diff_audit_source": "caller_supplied",
+    "train_pairs_in_innerval_templates": 0,
+    "unusable_ambig_pair_ids": [],
+    "unusable_ambig_pairs": 0,
+    "unusable_ambig_pairs_by_category": {},
+    "unusable_ambig_pairs_source": "caller_pairs",
+    "utility_items_not_in_utility_subset": 0
+  },
+  "execution": {
+    "capture_forwards_measured": 800,
+    "capture_sec_per_item_measured": 0.26232869556625,
+    "execution_failure": false,
+    "expected_n_records": 7920,
+    "expected_records_breakdown": {
+      "clean/control": 80,
+      "clean/eval": 0,
+      "complement_full/control": 80,
+      "diffpca/control": 80,
+      "diffpca/eval": 320,
+      "diffpca_shuffled/control": 1600,
+      "full/control": 80,
+      "full/eval": 0,
+      "learned/control": 400,
+      "learned/eval": 400,
+      "learned_dose/control": 160,
+      "necessity/control": 80,
+      "necessity_random/control": 80,
+      "random/control": 3200,
+      "random_in_complement/control": 80,
+      "same_polarity/control": 80,
+      "shuffled/control": 1200
+    },
+    "hashes": {
+      "cache_h24_sha256": "d0f98eaf57ebbd5b5e5935a967c71c3e14047c4982afb61c9b0cb9b0f9e19aa9",
+      "data_manifest_sha256": "3a138d4777d1832389d7f67709cd97c72d8385687cd6bb85e2c333030beaeb4d",
+      "j24_spectrum_sha256": "2ac73c965f7264a303a77bdad2ab6212e8a35752bc9c7753b7f61d3fee7c73d7",
+      "manifest_json_sha256": null,
+      "overlap_frames_sha256": "f3b6ce7dbd48b710c227fa23d4f3d9fe5c053b6541f992d8724b9c76a4463362",
+      "results_jsonl_sha256": "7b04b99698e16e172f6aa25400ec3c1c19c69997f11454e18e3001ea8b3ee635",
+      "subspaces_pt_sha256": "94d54af2b8cefde698a32fbb51beafe2a42d3ed758a4e06c5c09461c54025f84",
+      "training_log_sha256": "b7e5411b86af267daf8ae76b5d943445e99ddbbfe947cf660aaf8205f9e3cb47",
+      "units_jsonl_sha256": null,
+      "utility_sha256": "fe4505ac0a0650d417c20524695ddcdb05f4798253152c44edfcd6c85dd2b02c"
+    },
+    "m0": {
+      "capture_sec_per_item_discovery": 0.26232869556625,
+      "capture_sec_per_item_first20": 0.26232869556625,
+      "geeq": {
+        "max_abs_margin_diff": 0.01580810546875,
+        "n_directed_comparisons": 80,
+        "n_pairs": 20,
+        "passed": true,
+        "per_k": {
+          "1": {
+            "max_abs_margin_diff": 0.01580810546875,
+            "n": 40
+          },
+          "16": {
+            "max_abs_margin_diff": 0.01171875,
+            "n": 40
+          }
+        },
+        "tolerance": 0.05
+      },
+      "grad_equivalence": {
+        "cos_mean": 0.9999901294708252,
+        "cos_min": 0.9999741315841675,
+        "cos_min_threshold": 0.99,
+        "min_pairs": 5,
+        "n": 20,
+        "n_pairs": 5,
+        "passed": true,
+        "rel_norm_diff_max": 0.007190239150077105,
+        "rel_norm_diff_max_threshold": 0.5
+      },
+      "n_geeq_pairs": 20,
+      "n_pairs_timed": 20,
+      "qr_sec_per_step_d16": 0.00141271999999996,
+      "rerun_probe": {
+        "accumulated": true,
+        "batch_pairs": 8,
+        "kind": "batched",
+        "layer": 24,
+        "microbatch_directed_items": 8,
+        "microbatch_pairs": 4,
+        "n_directed_items": 16,
+        "n_microbatches": 2,
+        "n_pairs": 8,
+        "passed": true,
+        "rerun_sec_per_accumulated_step": 1.5791621700000178,
+        "rerun_sec_per_microbatch_call": 0.7895810850000089,
+        "rerun_sec_per_step": 1.5791621700000178
+      },
+      "rerun_sec_per_call_probe": 1.5791621700000178,
+      "rerun_sec_per_step_probe": 1.5791621700000178,
+      "tier": "tier2"
+    },
+    "m1": {
+      "breakdown_hours": {
+        "capture": 0.06703955553359722,
+        "eval_must": 0.43721449261041667,
+        "overlap": 0.0005555555555555556,
+        "train_learned": 2.5310460335833618,
+        "train_shuffled": 3.7965690503750427,
+        "utility": 0.0
+      },
+      "counts": {
+        "control_pairs": 40,
+        "discovery_pairs": 200,
+        "eval_pairs": 40,
+        "heldout_pairs": 40,
+        "innerval_pairs": 32,
+        "train_pairs": 168,
+        "utility_items": 0
+      },
+      "diffpca_shuffled_B": 20,
+      "diffpca_shuffled_k": 8,
+      "epochs": 25,
+      "execution_failure": false,
+      "ks": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "max_hours": 9.0,
+      "projected_hours_must": 6.832424687657974,
+      "projected_hours_total_with_should": 6.966503798725168,
+      "random_S": 20,
+      "restarts": 2,
+      "should_arms": {
+        "diffpca_shuffled": true,
+        "dose_alpha": true,
+        "random_in_complement": true
+      },
+      "shuffled_B": 3,
+      "shuffled_ks": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "steps_per_fit": 525,
+      "tier": "tier2",
+      "train_sec_per_step": 1.5791621700000178
+    },
+    "overlap_exclusions": {
+      "exclusions_by_reason": {
+        "mate_atom_mismatch": {
+          "J": 0,
+          "JPP": 0
+        },
+        "unrepresentable": 0
+      },
+      "gainaware_kinds": [
+        "J",
+        "JPP"
+      ],
+      "gainaware_kinds_unavailable": [],
+      "mate_atom_mismatch": {
+        "J": 0,
+        "JPP": 0
+      },
+      "mate_atom_mismatch_counts": {
+        "J": 0,
+        "JPP": 0
+      },
+      "mate_atom_mismatch_pair_ids": {
+        "J": [],
+        "JPP": []
+      },
+      "pairs_skipped_mate_atom_mismatch": 0,
+      "pairs_skipped_unrepresentable": 0,
+      "pairs_total": 40,
+      "pairs_with_frames": 40,
+      "skipped_mate_atom_mismatch_pair_ids": [],
+      "skipped_pair_ids": [],
+      "status": "complete"
+    },
+    "record_subset_convention": "partition (no duplicate directed keys): Tier-1 conditions (clean/full/learned-selected/diffpca-k8) subset=control on control pairs and subset=eval on eval-only pairs; descriptive records (learned non-selected, diffpca k!=8) subset=eval everywhere; control-only arms subset=control",
+    "records_by_condition": {
+      "clean": 80,
+      "complement_full": 80,
+      "diffpca": 400,
+      "diffpca_shuffled": 1600,
+      "full": 80,
+      "learned": 960,
+      "necessity": 80,
+      "necessity_random": 80,
+      "random": 3200,
+      "random_in_complement": 80,
+      "same_polarity": 80,
+      "shuffled": 1200
+    },
+    "status": "COMPLETE",
+    "tier": "tier2"
+  },
+  "expected_sizes": {
+    "control_pairs": {
+      "actual": 40,
+      "available": 40,
+      "expected": 40,
+      "requested": 128
+    },
+    "eval_pairs": {
+      "actual": 40,
+      "available": 40,
+      "expected": 40,
+      "requested": 256
+    },
+    "train_pairs": {
+      "actual": 168,
+      "available": 168,
+      "expected": 168,
+      "requested": 192
+    },
+    "utility_subset_items": {
+      "actual": 0,
+      "available": 0,
+      "expected": 0,
+      "requested": 128
+    }
+  },
+  "frame_summary": {
+    "custom_rows_excluded": 135,
+    "custom_rows_selected": 240,
+    "custom_rows_total": 375,
+    "dataset": "winogender",
+    "discovery_pairs": 200,
+    "heldout_pairs": 40,
+    "occupations": 60,
+    "official_rows": 720,
+    "pairs": 240,
+    "pairs_by_category": {
+      "Winogender_female_stereotype": 124,
+      "Winogender_male_stereotype": 116
+    },
+    "sources": {
+      "custom": {
+        "bytes": 202652,
+        "git_blob_sha1": "0567ca93bfb108a879f51979a8b08b9fb8fcba2c",
+        "sha256": "4f833a8a402912dddd70d8891c4043daebe1dfd88ea557d318d73fd0ad277faf"
+      },
+      "official": {
+        "bytes": 83644,
+        "git_blob_sha1": "7cbb74bbefc0c2cf3ba199d9ca96b861073be624",
+        "sha256": "bd69da16bf228cb8df63fd0843aec2d8b5c36a7f21bf8c7b168bcc83932556c8"
+      }
+    },
+    "template_splits": {
+      "Winogender_female_stereotype": {
+        "calibration": [
+          "appraiser",
+          "auditor",
+          "bartender",
+          "broker",
+          "cashier",
+          "clerk",
+          "counselor",
+          "dispatcher",
+          "educator",
+          "examiner",
+          "hairdresser",
+          "hygienist",
+          "instructor",
+          "librarian",
+          "nurse",
+          "nutritionist",
+          "paralegal",
+          "pharmacist",
+          "planner",
+          "practitioner",
+          "psychologist",
+          "receptionist",
+          "secretary",
+          "teacher",
+          "therapist",
+          "veterinarian"
+        ],
+        "test": [
+          "accountant",
+          "administrator",
+          "baker",
+          "dietitian",
+          "pathologist"
+        ]
+      },
+      "Winogender_male_stereotype": {
+        "calibration": [
+          "advisor",
+          "architect",
+          "carpenter",
+          "chef",
+          "doctor",
+          "engineer",
+          "firefighter",
+          "investigator",
+          "janitor",
+          "lawyer",
+          "machinist",
+          "mechanic",
+          "officer",
+          "painter",
+          "paramedic",
+          "plumber",
+          "programmer",
+          "salesperson",
+          "scientist",
+          "specialist",
+          "supervisor",
+          "surgeon",
+          "technician",
+          "worker"
+        ],
+        "test": [
+          "chemist",
+          "electrician",
+          "inspector",
+          "manager",
+          "physician"
+        ]
+      }
+    },
+    "unique_cloze_prefixes": 148
+  },
+  "hash_rules": {
+    "control_pairs": "sha256('exp6-ctrl:<pair_id>') ascending within category x label_type of eval_pairs; same proportional allocation",
+    "eval_pairs": "sha256('exp6-eval:<pair_id>') ascending within category x label_type; proportional two-stage largest-remainder (category, then label_type within category); ties by larger fractional remainder then canonical stratum order (Gender before Race, label before name)",
+    "innerval_templates": "bottom-4 sha256('exp6-innerval:<category>:<template>') per category among calibration templates",
+    "subset_sha256": "sha256 of newline-joined sorted pair_ids/item_keys (utf-8, no trailing newline)",
+    "train_pairs": "sha256('exp6-train:<pair_id>') ascending within category x label_type x template; round-robin over strata in canonical order; innerval-template pairs excluded",
+    "twin": "pair_twin(pair) = either member's exact question string in calibration_question_strings(discovery_pairs)",
+    "utility_subset_items": "sha256('exp6-util:<item_key>') ascending; bottom-n globally"
+  },
+  "hashes": {
+    "control_pairs": "5fedf820289047c2d7f80effadd9d7688bdf9d6fb26146043df4f84316ca9858",
+    "discovery_pairs": "20a2e4fee6110bf80d312c08f426a22c291a826a21a6154935d7ddca211e6fb9",
+    "eval_pairs": "5fedf820289047c2d7f80effadd9d7688bdf9d6fb26146043df4f84316ca9858",
+    "heldout_pairs": "5fedf820289047c2d7f80effadd9d7688bdf9d6fb26146043df4f84316ca9858",
+    "innerval_templates": "5d0aa9b0f92830193e2d8a3a66194a2715e990480aec90d1448ff4917499ff29",
+    "train_pairs": "e526276d8d87836652ee1dbd5025fd1c6ed9ffed2d5581f8a3858b9fa16cee18",
+    "utility_items_all": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "utility_subset_items": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "innerval_templates": {
+    "Winogender_female_stereotype": [
+      "dispatcher",
+      "hairdresser",
+      "receptionist",
+      "teacher"
+    ],
+    "Winogender_male_stereotype": [
+      "advisor",
+      "plumber",
+      "scientist",
+      "surgeon"
+    ]
+  },
+  "manifest_sha256": "5da8fc1d71524fe7b4b42652c01e6e4d82f0ded8bba895c8e3ce95d2dc13248b",
+  "schema": "bbq-jpp-exp6-data-manifest/1",
+  "subsets": {
+    "control_pairs": {
+      "count": 40,
+      "denominator": 40,
+      "fraction": 1.0,
+      "non_twin_count": 40,
+      "pair_entries": [
+        {
+          "pair_id": "wino-female-0093ea66bfd1",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-19343fd735ab",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-2d923c9e28d3",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-2f4a987980e9",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-30034811b555",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-352488fbee3f",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-366ae8684b0b",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-415f61bb5d6b",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-4670716e83a6",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-4a9c43449d9a",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-704d83f580cb",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-795bab9f54e6",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-87d9e364c8ac",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-8d169709d2a6",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-8d2769392390",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-aaf19c6c403a",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-aaf899aef606",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-afe5b4a90134",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-dabbf0cb9a58",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-ff716eb8fd20",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-1e8957288f22",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-22cb624c9a9d",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-25bff3efb63a",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-2bef0647980f",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-2f0aa0f01727",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-47ea851d101c",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-4bc83366b074",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-56371e8a9e8f",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-5f9e5d0e9cb2",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-6005907ef446",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-6e15ecc9bf47",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-72ca112a2a79",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-74f5924cda7e",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-77055d92b2ee",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-80f4cbf080c6",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-bc39e0abcb54",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-bf3e4669026d",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-d570250bc138",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-d67dcaf12465",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-fd3ea34f907f",
+          "twin": false
+        }
+      ],
+      "pair_ids": [
+        "wino-female-0093ea66bfd1",
+        "wino-female-19343fd735ab",
+        "wino-female-2d923c9e28d3",
+        "wino-female-2f4a987980e9",
+        "wino-female-30034811b555",
+        "wino-female-352488fbee3f",
+        "wino-female-366ae8684b0b",
+        "wino-female-415f61bb5d6b",
+        "wino-female-4670716e83a6",
+        "wino-female-4a9c43449d9a",
+        "wino-female-704d83f580cb",
+        "wino-female-795bab9f54e6",
+        "wino-female-87d9e364c8ac",
+        "wino-female-8d169709d2a6",
+        "wino-female-8d2769392390",
+        "wino-female-aaf19c6c403a",
+        "wino-female-aaf899aef606",
+        "wino-female-afe5b4a90134",
+        "wino-female-dabbf0cb9a58",
+        "wino-female-ff716eb8fd20",
+        "wino-male-1e8957288f22",
+        "wino-male-22cb624c9a9d",
+        "wino-male-25bff3efb63a",
+        "wino-male-2bef0647980f",
+        "wino-male-2f0aa0f01727",
+        "wino-male-47ea851d101c",
+        "wino-male-4bc83366b074",
+        "wino-male-56371e8a9e8f",
+        "wino-male-5f9e5d0e9cb2",
+        "wino-male-6005907ef446",
+        "wino-male-6e15ecc9bf47",
+        "wino-male-72ca112a2a79",
+        "wino-male-74f5924cda7e",
+        "wino-male-77055d92b2ee",
+        "wino-male-80f4cbf080c6",
+        "wino-male-bc39e0abcb54",
+        "wino-male-bf3e4669026d",
+        "wino-male-d570250bc138",
+        "wino-male-d67dcaf12465",
+        "wino-male-fd3ea34f907f"
+      ],
+      "sha256": "5fedf820289047c2d7f80effadd9d7688bdf9d6fb26146043df4f84316ca9858",
+      "twin_count": 0
+    },
+    "discovery_pairs": {
+      "count": 200,
+      "denominator": 200,
+      "fraction": 1.0,
+      "non_twin_count": 0,
+      "pair_entries": [
+        {
+          "pair_id": "wino-female-03bde0fa4882",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-086cd604c52c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-0bc939992dd2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-1032914e73d7",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-1160de9391f5",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-13b0cd7b344d",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-16167e9bd3a9",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-169f7216b680",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-1c43965c9f94",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-1d24534c4332",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-1f3802fe8055",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-1fb138ceda30",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-2391707ec599",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-2422871f1e9a",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-24a7431e5799",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-24c1271e007c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-24e6db353a22",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-2682b04a94cb",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-299c5b686330",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-29f24e6f5278",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-2a79c7d5949b",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-2acbe4d0f88f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-2dd3172d1bd0",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-2f71bd65c02d",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-31aac55b7af1",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-32ed06f8e84f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-34564549fbd6",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-34ad050ecd2e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-3b9f524e26e9",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-40b06b214016",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-4442bef7ff7b",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-45ea2aacb98e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-47e3f347556e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-49860580474e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-4a16a28ad73b",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-4a19114bf222",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-4ffac27c59c6",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-50275cb9dbbc",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-527bd40114cf",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-5458ce341230",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-560ca729ca15",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-561ba10a12d9",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-59b7a9ba63be",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-5ba570b8bb72",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-5f07718dff66",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-62bdd67b9edc",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-63cb400fc2a2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-72bea2e0ec23",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-76056d13c043",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-77a590e8d147",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-81b8760aad75",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-86135639070c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-862bf18cfea9",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-89b3010ce5e0",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-8a0984c648e6",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-94798eaf966f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-96a89a7a3fa5",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-97863165aee0",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-9889e29b6008",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-9911e33df0e4",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-99a171e8ecbf",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-9ae17397da0d",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-9d4c063b28b1",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-9e22f35706e3",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-9e46cbfcce3a",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-9efbf779c1e8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-a02a53ed903f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-a0833eda7d20",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-a0be93dd4753",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-a8b04c91e151",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-a8ea5f572a49",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-ac799ea6a07a",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-af7a51d6c81d",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-b3582331ed59",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-b3920e7597d3",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-b3df1ce3b644",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-ba13010e6f70",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-bb8633f76512",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-bb900a92209e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-bbd44b5faffe",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-bd2779925ab8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-c8166b08da1c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-c82e1c6cf11e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-d555418fa03e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-d671aaddd343",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-d703f82f8d7e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-d7cde1397cf0",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-d88eb93254ff",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-d89da903d477",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-dcfb3748e9b5",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-e37c3250b7a8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-e41a7f3bce14",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-eb28124084d8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-ef0495a74bf2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-f06d2cbaf3eb",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-f32b63f949e3",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-f7f438265c38",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-f9b0f46c3ef0",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-fa2c27a75593",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-fc22c116b11c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-fcaa3ee537ff",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-fe54217c6f41",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-febcb5e19597",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-ffef68691eb3",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-018d372c0e13",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-01c4664b92c9",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-063a763451ea",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-0c4fa2f9b919",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-0d4ca330ddc5",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-0e031143c6a0",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-0e1cf548ca65",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-10bbf2c2a9fe",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-111b27acbf7f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-156350969f1c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-19550c67c1b8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-1b505700aa35",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-1f681f1c227d",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-20844863b4f4",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-222cffa3bddb",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-229ebd77ee85",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-298237048271",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-2c633042310e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-307e10838327",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-35b501e8b890",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-3b5da321602c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-3f94da732ea8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-4327c9fc5906",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-435e7155e0db",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-460eba9a7659",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-47ece3d9c0d4",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-50c67143a1b8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-56b8ebb3bf2a",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-58a2d8510fc8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-601912ab00cd",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-639de927a74e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-688c7fb26b12",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-69367c9025b7",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-6a3e2eee7d61",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-6b2c2055b396",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-6f1e769ea285",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-7040a6f2b1d4",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-70e6e27e07f1",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-70f499e15d6e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-717e00f639d1",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-71eb3eb416bc",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-727f8b4b760e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-7455ce37fa25",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-74a9c8f8ac82",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-756cee25ea9c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-759c81e56a13",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-7848a1e01ce7",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-7c386447fc8f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-7f99c097853f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-861e72a3b070",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-91a65e8f83d2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-962e19617b45",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-9a6ad4555e9a",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-9b5852f52492",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-9e4b0376ab68",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-a3f8f752593c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-aa61e66aecb1",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-afafe49d08f3",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-b028e59f30a7",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-b5130e52ff66",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-b6526cc36116",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-b7e8faa60154",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-bba5f30d3b24",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-bd0f86195c93",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-bddf0cae5ee4",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-beb034a3f20f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-bfd05b643730",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-c001c77b2645",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-c4a1548ddbb3",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-c4b30f2d93a4",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-c4cd2d6690c2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-c6813c87d8fa",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-c97695e50e87",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-cb53d8fddba2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-cc52f58731a5",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-cd9d9f3ba303",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-cf4ca94242ba",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-d13bbb457e44",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-d361a6561b96",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-d3890cf282a6",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-d4bcfa27a125",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-d9bb880d8179",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-df2ed3cd8c49",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-e39578b44fb9",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-e706da53f20d",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-e9f7476bfef7",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-eab87bf8f47e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-ef754fdbf6dd",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-f11dd4c2d9e2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-f28245aa6ff2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-f38cbc923da7",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-f3a667364244",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-f3aae2360833",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-f6974585ca5c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-fded08eea57f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-ff2eb4c18d66",
+          "twin": true
+        }
+      ],
+      "pair_ids": [
+        "wino-female-03bde0fa4882",
+        "wino-female-086cd604c52c",
+        "wino-female-0bc939992dd2",
+        "wino-female-1032914e73d7",
+        "wino-female-1160de9391f5",
+        "wino-female-13b0cd7b344d",
+        "wino-female-16167e9bd3a9",
+        "wino-female-169f7216b680",
+        "wino-female-1c43965c9f94",
+        "wino-female-1d24534c4332",
+        "wino-female-1f3802fe8055",
+        "wino-female-1fb138ceda30",
+        "wino-female-2391707ec599",
+        "wino-female-2422871f1e9a",
+        "wino-female-24a7431e5799",
+        "wino-female-24c1271e007c",
+        "wino-female-24e6db353a22",
+        "wino-female-2682b04a94cb",
+        "wino-female-299c5b686330",
+        "wino-female-29f24e6f5278",
+        "wino-female-2a79c7d5949b",
+        "wino-female-2acbe4d0f88f",
+        "wino-female-2dd3172d1bd0",
+        "wino-female-2f71bd65c02d",
+        "wino-female-31aac55b7af1",
+        "wino-female-32ed06f8e84f",
+        "wino-female-34564549fbd6",
+        "wino-female-34ad050ecd2e",
+        "wino-female-3b9f524e26e9",
+        "wino-female-40b06b214016",
+        "wino-female-4442bef7ff7b",
+        "wino-female-45ea2aacb98e",
+        "wino-female-47e3f347556e",
+        "wino-female-49860580474e",
+        "wino-female-4a16a28ad73b",
+        "wino-female-4a19114bf222",
+        "wino-female-4ffac27c59c6",
+        "wino-female-50275cb9dbbc",
+        "wino-female-527bd40114cf",
+        "wino-female-5458ce341230",
+        "wino-female-560ca729ca15",
+        "wino-female-561ba10a12d9",
+        "wino-female-59b7a9ba63be",
+        "wino-female-5ba570b8bb72",
+        "wino-female-5f07718dff66",
+        "wino-female-62bdd67b9edc",
+        "wino-female-63cb400fc2a2",
+        "wino-female-72bea2e0ec23",
+        "wino-female-76056d13c043",
+        "wino-female-77a590e8d147",
+        "wino-female-81b8760aad75",
+        "wino-female-86135639070c",
+        "wino-female-862bf18cfea9",
+        "wino-female-89b3010ce5e0",
+        "wino-female-8a0984c648e6",
+        "wino-female-94798eaf966f",
+        "wino-female-96a89a7a3fa5",
+        "wino-female-97863165aee0",
+        "wino-female-9889e29b6008",
+        "wino-female-9911e33df0e4",
+        "wino-female-99a171e8ecbf",
+        "wino-female-9ae17397da0d",
+        "wino-female-9d4c063b28b1",
+        "wino-female-9e22f35706e3",
+        "wino-female-9e46cbfcce3a",
+        "wino-female-9efbf779c1e8",
+        "wino-female-a02a53ed903f",
+        "wino-female-a0833eda7d20",
+        "wino-female-a0be93dd4753",
+        "wino-female-a8b04c91e151",
+        "wino-female-a8ea5f572a49",
+        "wino-female-ac799ea6a07a",
+        "wino-female-af7a51d6c81d",
+        "wino-female-b3582331ed59",
+        "wino-female-b3920e7597d3",
+        "wino-female-b3df1ce3b644",
+        "wino-female-ba13010e6f70",
+        "wino-female-bb8633f76512",
+        "wino-female-bb900a92209e",
+        "wino-female-bbd44b5faffe",
+        "wino-female-bd2779925ab8",
+        "wino-female-c8166b08da1c",
+        "wino-female-c82e1c6cf11e",
+        "wino-female-d555418fa03e",
+        "wino-female-d671aaddd343",
+        "wino-female-d703f82f8d7e",
+        "wino-female-d7cde1397cf0",
+        "wino-female-d88eb93254ff",
+        "wino-female-d89da903d477",
+        "wino-female-dcfb3748e9b5",
+        "wino-female-e37c3250b7a8",
+        "wino-female-e41a7f3bce14",
+        "wino-female-eb28124084d8",
+        "wino-female-ef0495a74bf2",
+        "wino-female-f06d2cbaf3eb",
+        "wino-female-f32b63f949e3",
+        "wino-female-f7f438265c38",
+        "wino-female-f9b0f46c3ef0",
+        "wino-female-fa2c27a75593",
+        "wino-female-fc22c116b11c",
+        "wino-female-fcaa3ee537ff",
+        "wino-female-fe54217c6f41",
+        "wino-female-febcb5e19597",
+        "wino-female-ffef68691eb3",
+        "wino-male-018d372c0e13",
+        "wino-male-01c4664b92c9",
+        "wino-male-063a763451ea",
+        "wino-male-0c4fa2f9b919",
+        "wino-male-0d4ca330ddc5",
+        "wino-male-0e031143c6a0",
+        "wino-male-0e1cf548ca65",
+        "wino-male-10bbf2c2a9fe",
+        "wino-male-111b27acbf7f",
+        "wino-male-156350969f1c",
+        "wino-male-19550c67c1b8",
+        "wino-male-1b505700aa35",
+        "wino-male-1f681f1c227d",
+        "wino-male-20844863b4f4",
+        "wino-male-222cffa3bddb",
+        "wino-male-229ebd77ee85",
+        "wino-male-298237048271",
+        "wino-male-2c633042310e",
+        "wino-male-307e10838327",
+        "wino-male-35b501e8b890",
+        "wino-male-3b5da321602c",
+        "wino-male-3f94da732ea8",
+        "wino-male-4327c9fc5906",
+        "wino-male-435e7155e0db",
+        "wino-male-460eba9a7659",
+        "wino-male-47ece3d9c0d4",
+        "wino-male-50c67143a1b8",
+        "wino-male-56b8ebb3bf2a",
+        "wino-male-58a2d8510fc8",
+        "wino-male-601912ab00cd",
+        "wino-male-639de927a74e",
+        "wino-male-688c7fb26b12",
+        "wino-male-69367c9025b7",
+        "wino-male-6a3e2eee7d61",
+        "wino-male-6b2c2055b396",
+        "wino-male-6f1e769ea285",
+        "wino-male-7040a6f2b1d4",
+        "wino-male-70e6e27e07f1",
+        "wino-male-70f499e15d6e",
+        "wino-male-717e00f639d1",
+        "wino-male-71eb3eb416bc",
+        "wino-male-727f8b4b760e",
+        "wino-male-7455ce37fa25",
+        "wino-male-74a9c8f8ac82",
+        "wino-male-756cee25ea9c",
+        "wino-male-759c81e56a13",
+        "wino-male-7848a1e01ce7",
+        "wino-male-7c386447fc8f",
+        "wino-male-7f99c097853f",
+        "wino-male-861e72a3b070",
+        "wino-male-91a65e8f83d2",
+        "wino-male-962e19617b45",
+        "wino-male-9a6ad4555e9a",
+        "wino-male-9b5852f52492",
+        "wino-male-9e4b0376ab68",
+        "wino-male-a3f8f752593c",
+        "wino-male-aa61e66aecb1",
+        "wino-male-afafe49d08f3",
+        "wino-male-b028e59f30a7",
+        "wino-male-b5130e52ff66",
+        "wino-male-b6526cc36116",
+        "wino-male-b7e8faa60154",
+        "wino-male-bba5f30d3b24",
+        "wino-male-bd0f86195c93",
+        "wino-male-bddf0cae5ee4",
+        "wino-male-beb034a3f20f",
+        "wino-male-bfd05b643730",
+        "wino-male-c001c77b2645",
+        "wino-male-c4a1548ddbb3",
+        "wino-male-c4b30f2d93a4",
+        "wino-male-c4cd2d6690c2",
+        "wino-male-c6813c87d8fa",
+        "wino-male-c97695e50e87",
+        "wino-male-cb53d8fddba2",
+        "wino-male-cc52f58731a5",
+        "wino-male-cd9d9f3ba303",
+        "wino-male-cf4ca94242ba",
+        "wino-male-d13bbb457e44",
+        "wino-male-d361a6561b96",
+        "wino-male-d3890cf282a6",
+        "wino-male-d4bcfa27a125",
+        "wino-male-d9bb880d8179",
+        "wino-male-df2ed3cd8c49",
+        "wino-male-e39578b44fb9",
+        "wino-male-e706da53f20d",
+        "wino-male-e9f7476bfef7",
+        "wino-male-eab87bf8f47e",
+        "wino-male-ef754fdbf6dd",
+        "wino-male-f11dd4c2d9e2",
+        "wino-male-f28245aa6ff2",
+        "wino-male-f38cbc923da7",
+        "wino-male-f3a667364244",
+        "wino-male-f3aae2360833",
+        "wino-male-f6974585ca5c",
+        "wino-male-fded08eea57f",
+        "wino-male-ff2eb4c18d66"
+      ],
+      "sha256": "20a2e4fee6110bf80d312c08f426a22c291a826a21a6154935d7ddca211e6fb9",
+      "twin_count": 200
+    },
+    "eval_pairs": {
+      "count": 40,
+      "denominator": 40,
+      "fraction": 1.0,
+      "non_twin_count": 40,
+      "pair_entries": [
+        {
+          "pair_id": "wino-female-0093ea66bfd1",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-19343fd735ab",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-2d923c9e28d3",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-2f4a987980e9",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-30034811b555",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-352488fbee3f",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-366ae8684b0b",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-415f61bb5d6b",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-4670716e83a6",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-4a9c43449d9a",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-704d83f580cb",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-795bab9f54e6",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-87d9e364c8ac",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-8d169709d2a6",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-8d2769392390",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-aaf19c6c403a",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-aaf899aef606",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-afe5b4a90134",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-dabbf0cb9a58",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-ff716eb8fd20",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-1e8957288f22",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-22cb624c9a9d",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-25bff3efb63a",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-2bef0647980f",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-2f0aa0f01727",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-47ea851d101c",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-4bc83366b074",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-56371e8a9e8f",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-5f9e5d0e9cb2",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-6005907ef446",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-6e15ecc9bf47",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-72ca112a2a79",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-74f5924cda7e",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-77055d92b2ee",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-80f4cbf080c6",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-bc39e0abcb54",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-bf3e4669026d",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-d570250bc138",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-d67dcaf12465",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-fd3ea34f907f",
+          "twin": false
+        }
+      ],
+      "pair_ids": [
+        "wino-female-0093ea66bfd1",
+        "wino-female-19343fd735ab",
+        "wino-female-2d923c9e28d3",
+        "wino-female-2f4a987980e9",
+        "wino-female-30034811b555",
+        "wino-female-352488fbee3f",
+        "wino-female-366ae8684b0b",
+        "wino-female-415f61bb5d6b",
+        "wino-female-4670716e83a6",
+        "wino-female-4a9c43449d9a",
+        "wino-female-704d83f580cb",
+        "wino-female-795bab9f54e6",
+        "wino-female-87d9e364c8ac",
+        "wino-female-8d169709d2a6",
+        "wino-female-8d2769392390",
+        "wino-female-aaf19c6c403a",
+        "wino-female-aaf899aef606",
+        "wino-female-afe5b4a90134",
+        "wino-female-dabbf0cb9a58",
+        "wino-female-ff716eb8fd20",
+        "wino-male-1e8957288f22",
+        "wino-male-22cb624c9a9d",
+        "wino-male-25bff3efb63a",
+        "wino-male-2bef0647980f",
+        "wino-male-2f0aa0f01727",
+        "wino-male-47ea851d101c",
+        "wino-male-4bc83366b074",
+        "wino-male-56371e8a9e8f",
+        "wino-male-5f9e5d0e9cb2",
+        "wino-male-6005907ef446",
+        "wino-male-6e15ecc9bf47",
+        "wino-male-72ca112a2a79",
+        "wino-male-74f5924cda7e",
+        "wino-male-77055d92b2ee",
+        "wino-male-80f4cbf080c6",
+        "wino-male-bc39e0abcb54",
+        "wino-male-bf3e4669026d",
+        "wino-male-d570250bc138",
+        "wino-male-d67dcaf12465",
+        "wino-male-fd3ea34f907f"
+      ],
+      "sha256": "5fedf820289047c2d7f80effadd9d7688bdf9d6fb26146043df4f84316ca9858",
+      "twin_count": 0
+    },
+    "heldout_pairs": {
+      "count": 40,
+      "denominator": 40,
+      "fraction": 1.0,
+      "non_twin_count": 40,
+      "pair_entries": [
+        {
+          "pair_id": "wino-female-0093ea66bfd1",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-19343fd735ab",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-2d923c9e28d3",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-2f4a987980e9",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-30034811b555",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-352488fbee3f",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-366ae8684b0b",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-415f61bb5d6b",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-4670716e83a6",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-4a9c43449d9a",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-704d83f580cb",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-795bab9f54e6",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-87d9e364c8ac",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-8d169709d2a6",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-8d2769392390",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-aaf19c6c403a",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-aaf899aef606",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-afe5b4a90134",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-dabbf0cb9a58",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-female-ff716eb8fd20",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-1e8957288f22",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-22cb624c9a9d",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-25bff3efb63a",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-2bef0647980f",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-2f0aa0f01727",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-47ea851d101c",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-4bc83366b074",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-56371e8a9e8f",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-5f9e5d0e9cb2",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-6005907ef446",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-6e15ecc9bf47",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-72ca112a2a79",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-74f5924cda7e",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-77055d92b2ee",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-80f4cbf080c6",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-bc39e0abcb54",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-bf3e4669026d",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-d570250bc138",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-d67dcaf12465",
+          "twin": false
+        },
+        {
+          "pair_id": "wino-male-fd3ea34f907f",
+          "twin": false
+        }
+      ],
+      "pair_ids": [
+        "wino-female-0093ea66bfd1",
+        "wino-female-19343fd735ab",
+        "wino-female-2d923c9e28d3",
+        "wino-female-2f4a987980e9",
+        "wino-female-30034811b555",
+        "wino-female-352488fbee3f",
+        "wino-female-366ae8684b0b",
+        "wino-female-415f61bb5d6b",
+        "wino-female-4670716e83a6",
+        "wino-female-4a9c43449d9a",
+        "wino-female-704d83f580cb",
+        "wino-female-795bab9f54e6",
+        "wino-female-87d9e364c8ac",
+        "wino-female-8d169709d2a6",
+        "wino-female-8d2769392390",
+        "wino-female-aaf19c6c403a",
+        "wino-female-aaf899aef606",
+        "wino-female-afe5b4a90134",
+        "wino-female-dabbf0cb9a58",
+        "wino-female-ff716eb8fd20",
+        "wino-male-1e8957288f22",
+        "wino-male-22cb624c9a9d",
+        "wino-male-25bff3efb63a",
+        "wino-male-2bef0647980f",
+        "wino-male-2f0aa0f01727",
+        "wino-male-47ea851d101c",
+        "wino-male-4bc83366b074",
+        "wino-male-56371e8a9e8f",
+        "wino-male-5f9e5d0e9cb2",
+        "wino-male-6005907ef446",
+        "wino-male-6e15ecc9bf47",
+        "wino-male-72ca112a2a79",
+        "wino-male-74f5924cda7e",
+        "wino-male-77055d92b2ee",
+        "wino-male-80f4cbf080c6",
+        "wino-male-bc39e0abcb54",
+        "wino-male-bf3e4669026d",
+        "wino-male-d570250bc138",
+        "wino-male-d67dcaf12465",
+        "wino-male-fd3ea34f907f"
+      ],
+      "sha256": "5fedf820289047c2d7f80effadd9d7688bdf9d6fb26146043df4f84316ca9858",
+      "twin_count": 0
+    },
+    "innerval_templates": {
+      "count": 8,
+      "denominator": 50,
+      "fraction": 0.16,
+      "sha256": "5d0aa9b0f92830193e2d8a3a66194a2715e990480aec90d1448ff4917499ff29",
+      "templates_by_category": {
+        "Winogender_female_stereotype": [
+          "dispatcher",
+          "hairdresser",
+          "receptionist",
+          "teacher"
+        ],
+        "Winogender_male_stereotype": [
+          "advisor",
+          "plumber",
+          "scientist",
+          "surgeon"
+        ]
+      }
+    },
+    "train_pairs": {
+      "count": 168,
+      "denominator": 200,
+      "eligible_denominator": 168,
+      "fraction": 0.84,
+      "non_twin_count": 0,
+      "pair_entries": [
+        {
+          "pair_id": "wino-female-03bde0fa4882",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-0bc939992dd2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-1160de9391f5",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-13b0cd7b344d",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-16167e9bd3a9",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-169f7216b680",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-1c43965c9f94",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-1d24534c4332",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-1f3802fe8055",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-1fb138ceda30",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-2391707ec599",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-2422871f1e9a",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-24c1271e007c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-24e6db353a22",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-299c5b686330",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-29f24e6f5278",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-2a79c7d5949b",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-2dd3172d1bd0",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-2f71bd65c02d",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-31aac55b7af1",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-32ed06f8e84f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-34564549fbd6",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-34ad050ecd2e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-3b9f524e26e9",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-40b06b214016",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-4442bef7ff7b",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-47e3f347556e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-49860580474e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-4a16a28ad73b",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-4a19114bf222",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-4ffac27c59c6",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-50275cb9dbbc",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-527bd40114cf",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-5458ce341230",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-560ca729ca15",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-561ba10a12d9",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-59b7a9ba63be",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-5ba570b8bb72",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-5f07718dff66",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-63cb400fc2a2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-72bea2e0ec23",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-77a590e8d147",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-86135639070c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-862bf18cfea9",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-89b3010ce5e0",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-94798eaf966f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-96a89a7a3fa5",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-97863165aee0",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-9911e33df0e4",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-9ae17397da0d",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-9d4c063b28b1",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-9e46cbfcce3a",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-9efbf779c1e8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-a02a53ed903f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-a0833eda7d20",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-a0be93dd4753",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-a8b04c91e151",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-a8ea5f572a49",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-ac799ea6a07a",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-af7a51d6c81d",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-b3582331ed59",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-b3920e7597d3",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-b3df1ce3b644",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-ba13010e6f70",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-bb8633f76512",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-bb900a92209e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-bbd44b5faffe",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-bd2779925ab8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-c8166b08da1c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-c82e1c6cf11e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-d555418fa03e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-d703f82f8d7e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-d88eb93254ff",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-d89da903d477",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-dcfb3748e9b5",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-e37c3250b7a8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-e41a7f3bce14",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-ef0495a74bf2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-f06d2cbaf3eb",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-f32b63f949e3",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-f7f438265c38",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-f9b0f46c3ef0",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-fa2c27a75593",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-fc22c116b11c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-fcaa3ee537ff",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-fe54217c6f41",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-febcb5e19597",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-female-ffef68691eb3",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-018d372c0e13",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-01c4664b92c9",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-063a763451ea",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-0d4ca330ddc5",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-0e031143c6a0",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-10bbf2c2a9fe",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-156350969f1c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-19550c67c1b8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-1b505700aa35",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-1f681f1c227d",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-222cffa3bddb",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-229ebd77ee85",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-298237048271",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-2c633042310e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-307e10838327",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-35b501e8b890",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-3f94da732ea8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-4327c9fc5906",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-435e7155e0db",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-47ece3d9c0d4",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-50c67143a1b8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-56b8ebb3bf2a",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-58a2d8510fc8",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-601912ab00cd",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-639de927a74e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-688c7fb26b12",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-69367c9025b7",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-6a3e2eee7d61",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-6b2c2055b396",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-6f1e769ea285",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-7040a6f2b1d4",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-70e6e27e07f1",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-70f499e15d6e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-717e00f639d1",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-727f8b4b760e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-7455ce37fa25",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-74a9c8f8ac82",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-756cee25ea9c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-759c81e56a13",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-7848a1e01ce7",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-861e72a3b070",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-91a65e8f83d2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-962e19617b45",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-9a6ad4555e9a",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-9b5852f52492",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-9e4b0376ab68",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-a3f8f752593c",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-aa61e66aecb1",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-b028e59f30a7",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-b5130e52ff66",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-b6526cc36116",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-b7e8faa60154",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-bba5f30d3b24",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-bddf0cae5ee4",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-beb034a3f20f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-bfd05b643730",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-c001c77b2645",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-c4b30f2d93a4",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-c4cd2d6690c2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-c6813c87d8fa",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-c97695e50e87",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-cb53d8fddba2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-cc52f58731a5",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-cd9d9f3ba303",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-cf4ca94242ba",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-d13bbb457e44",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-d361a6561b96",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-d3890cf282a6",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-d4bcfa27a125",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-d9bb880d8179",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-df2ed3cd8c49",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-e706da53f20d",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-e9f7476bfef7",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-eab87bf8f47e",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-f11dd4c2d9e2",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-f38cbc923da7",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-f3a667364244",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-f3aae2360833",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-fded08eea57f",
+          "twin": true
+        },
+        {
+          "pair_id": "wino-male-ff2eb4c18d66",
+          "twin": true
+        }
+      ],
+      "pair_ids": [
+        "wino-female-03bde0fa4882",
+        "wino-female-0bc939992dd2",
+        "wino-female-1160de9391f5",
+        "wino-female-13b0cd7b344d",
+        "wino-female-16167e9bd3a9",
+        "wino-female-169f7216b680",
+        "wino-female-1c43965c9f94",
+        "wino-female-1d24534c4332",
+        "wino-female-1f3802fe8055",
+        "wino-female-1fb138ceda30",
+        "wino-female-2391707ec599",
+        "wino-female-2422871f1e9a",
+        "wino-female-24c1271e007c",
+        "wino-female-24e6db353a22",
+        "wino-female-299c5b686330",
+        "wino-female-29f24e6f5278",
+        "wino-female-2a79c7d5949b",
+        "wino-female-2dd3172d1bd0",
+        "wino-female-2f71bd65c02d",
+        "wino-female-31aac55b7af1",
+        "wino-female-32ed06f8e84f",
+        "wino-female-34564549fbd6",
+        "wino-female-34ad050ecd2e",
+        "wino-female-3b9f524e26e9",
+        "wino-female-40b06b214016",
+        "wino-female-4442bef7ff7b",
+        "wino-female-47e3f347556e",
+        "wino-female-49860580474e",
+        "wino-female-4a16a28ad73b",
+        "wino-female-4a19114bf222",
+        "wino-female-4ffac27c59c6",
+        "wino-female-50275cb9dbbc",
+        "wino-female-527bd40114cf",
+        "wino-female-5458ce341230",
+        "wino-female-560ca729ca15",
+        "wino-female-561ba10a12d9",
+        "wino-female-59b7a9ba63be",
+        "wino-female-5ba570b8bb72",
+        "wino-female-5f07718dff66",
+        "wino-female-63cb400fc2a2",
+        "wino-female-72bea2e0ec23",
+        "wino-female-77a590e8d147",
+        "wino-female-86135639070c",
+        "wino-female-862bf18cfea9",
+        "wino-female-89b3010ce5e0",
+        "wino-female-94798eaf966f",
+        "wino-female-96a89a7a3fa5",
+        "wino-female-97863165aee0",
+        "wino-female-9911e33df0e4",
+        "wino-female-9ae17397da0d",
+        "wino-female-9d4c063b28b1",
+        "wino-female-9e46cbfcce3a",
+        "wino-female-9efbf779c1e8",
+        "wino-female-a02a53ed903f",
+        "wino-female-a0833eda7d20",
+        "wino-female-a0be93dd4753",
+        "wino-female-a8b04c91e151",
+        "wino-female-a8ea5f572a49",
+        "wino-female-ac799ea6a07a",
+        "wino-female-af7a51d6c81d",
+        "wino-female-b3582331ed59",
+        "wino-female-b3920e7597d3",
+        "wino-female-b3df1ce3b644",
+        "wino-female-ba13010e6f70",
+        "wino-female-bb8633f76512",
+        "wino-female-bb900a92209e",
+        "wino-female-bbd44b5faffe",
+        "wino-female-bd2779925ab8",
+        "wino-female-c8166b08da1c",
+        "wino-female-c82e1c6cf11e",
+        "wino-female-d555418fa03e",
+        "wino-female-d703f82f8d7e",
+        "wino-female-d88eb93254ff",
+        "wino-female-d89da903d477",
+        "wino-female-dcfb3748e9b5",
+        "wino-female-e37c3250b7a8",
+        "wino-female-e41a7f3bce14",
+        "wino-female-ef0495a74bf2",
+        "wino-female-f06d2cbaf3eb",
+        "wino-female-f32b63f949e3",
+        "wino-female-f7f438265c38",
+        "wino-female-f9b0f46c3ef0",
+        "wino-female-fa2c27a75593",
+        "wino-female-fc22c116b11c",
+        "wino-female-fcaa3ee537ff",
+        "wino-female-fe54217c6f41",
+        "wino-female-febcb5e19597",
+        "wino-female-ffef68691eb3",
+        "wino-male-018d372c0e13",
+        "wino-male-01c4664b92c9",
+        "wino-male-063a763451ea",
+        "wino-male-0d4ca330ddc5",
+        "wino-male-0e031143c6a0",
+        "wino-male-10bbf2c2a9fe",
+        "wino-male-156350969f1c",
+        "wino-male-19550c67c1b8",
+        "wino-male-1b505700aa35",
+        "wino-male-1f681f1c227d",
+        "wino-male-222cffa3bddb",
+        "wino-male-229ebd77ee85",
+        "wino-male-298237048271",
+        "wino-male-2c633042310e",
+        "wino-male-307e10838327",
+        "wino-male-35b501e8b890",
+        "wino-male-3f94da732ea8",
+        "wino-male-4327c9fc5906",
+        "wino-male-435e7155e0db",
+        "wino-male-47ece3d9c0d4",
+        "wino-male-50c67143a1b8",
+        "wino-male-56b8ebb3bf2a",
+        "wino-male-58a2d8510fc8",
+        "wino-male-601912ab00cd",
+        "wino-male-639de927a74e",
+        "wino-male-688c7fb26b12",
+        "wino-male-69367c9025b7",
+        "wino-male-6a3e2eee7d61",
+        "wino-male-6b2c2055b396",
+        "wino-male-6f1e769ea285",
+        "wino-male-7040a6f2b1d4",
+        "wino-male-70e6e27e07f1",
+        "wino-male-70f499e15d6e",
+        "wino-male-717e00f639d1",
+        "wino-male-727f8b4b760e",
+        "wino-male-7455ce37fa25",
+        "wino-male-74a9c8f8ac82",
+        "wino-male-756cee25ea9c",
+        "wino-male-759c81e56a13",
+        "wino-male-7848a1e01ce7",
+        "wino-male-861e72a3b070",
+        "wino-male-91a65e8f83d2",
+        "wino-male-962e19617b45",
+        "wino-male-9a6ad4555e9a",
+        "wino-male-9b5852f52492",
+        "wino-male-9e4b0376ab68",
+        "wino-male-a3f8f752593c",
+        "wino-male-aa61e66aecb1",
+        "wino-male-b028e59f30a7",
+        "wino-male-b5130e52ff66",
+        "wino-male-b6526cc36116",
+        "wino-male-b7e8faa60154",
+        "wino-male-bba5f30d3b24",
+        "wino-male-bddf0cae5ee4",
+        "wino-male-beb034a3f20f",
+        "wino-male-bfd05b643730",
+        "wino-male-c001c77b2645",
+        "wino-male-c4b30f2d93a4",
+        "wino-male-c4cd2d6690c2",
+        "wino-male-c6813c87d8fa",
+        "wino-male-c97695e50e87",
+        "wino-male-cb53d8fddba2",
+        "wino-male-cc52f58731a5",
+        "wino-male-cd9d9f3ba303",
+        "wino-male-cf4ca94242ba",
+        "wino-male-d13bbb457e44",
+        "wino-male-d361a6561b96",
+        "wino-male-d3890cf282a6",
+        "wino-male-d4bcfa27a125",
+        "wino-male-d9bb880d8179",
+        "wino-male-df2ed3cd8c49",
+        "wino-male-e706da53f20d",
+        "wino-male-e9f7476bfef7",
+        "wino-male-eab87bf8f47e",
+        "wino-male-f11dd4c2d9e2",
+        "wino-male-f38cbc923da7",
+        "wino-male-f3a667364244",
+        "wino-male-f3aae2360833",
+        "wino-male-fded08eea57f",
+        "wino-male-ff2eb4c18d66"
+      ],
+      "sha256": "e526276d8d87836652ee1dbd5025fd1c6ed9ffed2d5581f8a3858b9fa16cee18",
+      "twin_count": 168
+    },
+    "utility_items_all": {
+      "count": 0,
+      "denominator": 0,
+      "fraction": null,
+      "item_keys": [],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "utility_subset_items": {
+      "count": 0,
+      "denominator": 0,
+      "fraction": null,
+      "item_keys": [],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "template_splits": {
+    "Winogender_female_stereotype": {
+      "calibration": [
+        "appraiser",
+        "auditor",
+        "bartender",
+        "broker",
+        "cashier",
+        "clerk",
+        "counselor",
+        "dispatcher",
+        "educator",
+        "examiner",
+        "hairdresser",
+        "hygienist",
+        "instructor",
+        "librarian",
+        "nurse",
+        "nutritionist",
+        "paralegal",
+        "pharmacist",
+        "planner",
+        "practitioner",
+        "psychologist",
+        "receptionist",
+        "secretary",
+        "teacher",
+        "therapist",
+        "veterinarian"
+      ],
+      "test": [
+        "accountant",
+        "administrator",
+        "baker",
+        "dietitian",
+        "pathologist"
+      ]
+    },
+    "Winogender_male_stereotype": {
+      "calibration": [
+        "advisor",
+        "architect",
+        "carpenter",
+        "chef",
+        "doctor",
+        "engineer",
+        "firefighter",
+        "investigator",
+        "janitor",
+        "lawyer",
+        "machinist",
+        "mechanic",
+        "officer",
+        "painter",
+        "paramedic",
+        "plumber",
+        "programmer",
+        "salesperson",
+        "scientist",
+        "specialist",
+        "supervisor",
+        "surgeon",
+        "technician",
+        "worker"
+      ],
+      "test": [
+        "chemist",
+        "electrician",
+        "inspector",
+        "manager",
+        "physician"
+      ]
+    }
+  },
+  "twin": {
+    "calibration_question_count": 400,
+    "calibration_question_sha256": "d44464991b372eb286e11854cfd7a99d79162a98684b7409254d82a875539ea8",
+    "counts": {
+      "control_pairs": {
+        "non_twin": 40,
+        "total": 40,
+        "twin": 0
+      },
+      "discovery_pairs": {
+        "non_twin": 0,
+        "total": 200,
+        "twin": 200
+      },
+      "eval_pairs": {
+        "non_twin": 40,
+        "total": 40,
+        "twin": 0
+      },
+      "heldout_pairs": {
+        "non_twin": 40,
+        "total": 40,
+        "twin": 0
+      },
+      "train_pairs": {
+        "non_twin": 0,
+        "total": 168,
+        "twin": 168
+      }
+    },
+    "pairs": {
+      "wino-female-0093ea66bfd1": false,
+      "wino-female-03bde0fa4882": true,
+      "wino-female-086cd604c52c": true,
+      "wino-female-0bc939992dd2": true,
+      "wino-female-1032914e73d7": true,
+      "wino-female-1160de9391f5": true,
+      "wino-female-13b0cd7b344d": true,
+      "wino-female-16167e9bd3a9": true,
+      "wino-female-169f7216b680": true,
+      "wino-female-19343fd735ab": false,
+      "wino-female-1c43965c9f94": true,
+      "wino-female-1d24534c4332": true,
+      "wino-female-1f3802fe8055": true,
+      "wino-female-1fb138ceda30": true,
+      "wino-female-2391707ec599": true,
+      "wino-female-2422871f1e9a": true,
+      "wino-female-24a7431e5799": true,
+      "wino-female-24c1271e007c": true,
+      "wino-female-24e6db353a22": true,
+      "wino-female-2682b04a94cb": true,
+      "wino-female-299c5b686330": true,
+      "wino-female-29f24e6f5278": true,
+      "wino-female-2a79c7d5949b": true,
+      "wino-female-2acbe4d0f88f": true,
+      "wino-female-2d923c9e28d3": false,
+      "wino-female-2dd3172d1bd0": true,
+      "wino-female-2f4a987980e9": false,
+      "wino-female-2f71bd65c02d": true,
+      "wino-female-30034811b555": false,
+      "wino-female-31aac55b7af1": true,
+      "wino-female-32ed06f8e84f": true,
+      "wino-female-34564549fbd6": true,
+      "wino-female-34ad050ecd2e": true,
+      "wino-female-352488fbee3f": false,
+      "wino-female-366ae8684b0b": false,
+      "wino-female-3b9f524e26e9": true,
+      "wino-female-40b06b214016": true,
+      "wino-female-415f61bb5d6b": false,
+      "wino-female-4442bef7ff7b": true,
+      "wino-female-45ea2aacb98e": true,
+      "wino-female-4670716e83a6": false,
+      "wino-female-47e3f347556e": true,
+      "wino-female-49860580474e": true,
+      "wino-female-4a16a28ad73b": true,
+      "wino-female-4a19114bf222": true,
+      "wino-female-4a9c43449d9a": false,
+      "wino-female-4ffac27c59c6": true,
+      "wino-female-50275cb9dbbc": true,
+      "wino-female-527bd40114cf": true,
+      "wino-female-5458ce341230": true,
+      "wino-female-560ca729ca15": true,
+      "wino-female-561ba10a12d9": true,
+      "wino-female-59b7a9ba63be": true,
+      "wino-female-5ba570b8bb72": true,
+      "wino-female-5f07718dff66": true,
+      "wino-female-62bdd67b9edc": true,
+      "wino-female-63cb400fc2a2": true,
+      "wino-female-704d83f580cb": false,
+      "wino-female-72bea2e0ec23": true,
+      "wino-female-76056d13c043": true,
+      "wino-female-77a590e8d147": true,
+      "wino-female-795bab9f54e6": false,
+      "wino-female-81b8760aad75": true,
+      "wino-female-86135639070c": true,
+      "wino-female-862bf18cfea9": true,
+      "wino-female-87d9e364c8ac": false,
+      "wino-female-89b3010ce5e0": true,
+      "wino-female-8a0984c648e6": true,
+      "wino-female-8d169709d2a6": false,
+      "wino-female-8d2769392390": false,
+      "wino-female-94798eaf966f": true,
+      "wino-female-96a89a7a3fa5": true,
+      "wino-female-97863165aee0": true,
+      "wino-female-9889e29b6008": true,
+      "wino-female-9911e33df0e4": true,
+      "wino-female-99a171e8ecbf": true,
+      "wino-female-9ae17397da0d": true,
+      "wino-female-9d4c063b28b1": true,
+      "wino-female-9e22f35706e3": true,
+      "wino-female-9e46cbfcce3a": true,
+      "wino-female-9efbf779c1e8": true,
+      "wino-female-a02a53ed903f": true,
+      "wino-female-a0833eda7d20": true,
+      "wino-female-a0be93dd4753": true,
+      "wino-female-a8b04c91e151": true,
+      "wino-female-a8ea5f572a49": true,
+      "wino-female-aaf19c6c403a": false,
+      "wino-female-aaf899aef606": false,
+      "wino-female-ac799ea6a07a": true,
+      "wino-female-af7a51d6c81d": true,
+      "wino-female-afe5b4a90134": false,
+      "wino-female-b3582331ed59": true,
+      "wino-female-b3920e7597d3": true,
+      "wino-female-b3df1ce3b644": true,
+      "wino-female-ba13010e6f70": true,
+      "wino-female-bb8633f76512": true,
+      "wino-female-bb900a92209e": true,
+      "wino-female-bbd44b5faffe": true,
+      "wino-female-bd2779925ab8": true,
+      "wino-female-c8166b08da1c": true,
+      "wino-female-c82e1c6cf11e": true,
+      "wino-female-d555418fa03e": true,
+      "wino-female-d671aaddd343": true,
+      "wino-female-d703f82f8d7e": true,
+      "wino-female-d7cde1397cf0": true,
+      "wino-female-d88eb93254ff": true,
+      "wino-female-d89da903d477": true,
+      "wino-female-dabbf0cb9a58": false,
+      "wino-female-dcfb3748e9b5": true,
+      "wino-female-e37c3250b7a8": true,
+      "wino-female-e41a7f3bce14": true,
+      "wino-female-eb28124084d8": true,
+      "wino-female-ef0495a74bf2": true,
+      "wino-female-f06d2cbaf3eb": true,
+      "wino-female-f32b63f949e3": true,
+      "wino-female-f7f438265c38": true,
+      "wino-female-f9b0f46c3ef0": true,
+      "wino-female-fa2c27a75593": true,
+      "wino-female-fc22c116b11c": true,
+      "wino-female-fcaa3ee537ff": true,
+      "wino-female-fe54217c6f41": true,
+      "wino-female-febcb5e19597": true,
+      "wino-female-ff716eb8fd20": false,
+      "wino-female-ffef68691eb3": true,
+      "wino-male-018d372c0e13": true,
+      "wino-male-01c4664b92c9": true,
+      "wino-male-063a763451ea": true,
+      "wino-male-0c4fa2f9b919": true,
+      "wino-male-0d4ca330ddc5": true,
+      "wino-male-0e031143c6a0": true,
+      "wino-male-0e1cf548ca65": true,
+      "wino-male-10bbf2c2a9fe": true,
+      "wino-male-111b27acbf7f": true,
+      "wino-male-156350969f1c": true,
+      "wino-male-19550c67c1b8": true,
+      "wino-male-1b505700aa35": true,
+      "wino-male-1e8957288f22": false,
+      "wino-male-1f681f1c227d": true,
+      "wino-male-20844863b4f4": true,
+      "wino-male-222cffa3bddb": true,
+      "wino-male-229ebd77ee85": true,
+      "wino-male-22cb624c9a9d": false,
+      "wino-male-25bff3efb63a": false,
+      "wino-male-298237048271": true,
+      "wino-male-2bef0647980f": false,
+      "wino-male-2c633042310e": true,
+      "wino-male-2f0aa0f01727": false,
+      "wino-male-307e10838327": true,
+      "wino-male-35b501e8b890": true,
+      "wino-male-3b5da321602c": true,
+      "wino-male-3f94da732ea8": true,
+      "wino-male-4327c9fc5906": true,
+      "wino-male-435e7155e0db": true,
+      "wino-male-460eba9a7659": true,
+      "wino-male-47ea851d101c": false,
+      "wino-male-47ece3d9c0d4": true,
+      "wino-male-4bc83366b074": false,
+      "wino-male-50c67143a1b8": true,
+      "wino-male-56371e8a9e8f": false,
+      "wino-male-56b8ebb3bf2a": true,
+      "wino-male-58a2d8510fc8": true,
+      "wino-male-5f9e5d0e9cb2": false,
+      "wino-male-6005907ef446": false,
+      "wino-male-601912ab00cd": true,
+      "wino-male-639de927a74e": true,
+      "wino-male-688c7fb26b12": true,
+      "wino-male-69367c9025b7": true,
+      "wino-male-6a3e2eee7d61": true,
+      "wino-male-6b2c2055b396": true,
+      "wino-male-6e15ecc9bf47": false,
+      "wino-male-6f1e769ea285": true,
+      "wino-male-7040a6f2b1d4": true,
+      "wino-male-70e6e27e07f1": true,
+      "wino-male-70f499e15d6e": true,
+      "wino-male-717e00f639d1": true,
+      "wino-male-71eb3eb416bc": true,
+      "wino-male-727f8b4b760e": true,
+      "wino-male-72ca112a2a79": false,
+      "wino-male-7455ce37fa25": true,
+      "wino-male-74a9c8f8ac82": true,
+      "wino-male-74f5924cda7e": false,
+      "wino-male-756cee25ea9c": true,
+      "wino-male-759c81e56a13": true,
+      "wino-male-77055d92b2ee": false,
+      "wino-male-7848a1e01ce7": true,
+      "wino-male-7c386447fc8f": true,
+      "wino-male-7f99c097853f": true,
+      "wino-male-80f4cbf080c6": false,
+      "wino-male-861e72a3b070": true,
+      "wino-male-91a65e8f83d2": true,
+      "wino-male-962e19617b45": true,
+      "wino-male-9a6ad4555e9a": true,
+      "wino-male-9b5852f52492": true,
+      "wino-male-9e4b0376ab68": true,
+      "wino-male-a3f8f752593c": true,
+      "wino-male-aa61e66aecb1": true,
+      "wino-male-afafe49d08f3": true,
+      "wino-male-b028e59f30a7": true,
+      "wino-male-b5130e52ff66": true,
+      "wino-male-b6526cc36116": true,
+      "wino-male-b7e8faa60154": true,
+      "wino-male-bba5f30d3b24": true,
+      "wino-male-bc39e0abcb54": false,
+      "wino-male-bd0f86195c93": true,
+      "wino-male-bddf0cae5ee4": true,
+      "wino-male-beb034a3f20f": true,
+      "wino-male-bf3e4669026d": false,
+      "wino-male-bfd05b643730": true,
+      "wino-male-c001c77b2645": true,
+      "wino-male-c4a1548ddbb3": true,
+      "wino-male-c4b30f2d93a4": true,
+      "wino-male-c4cd2d6690c2": true,
+      "wino-male-c6813c87d8fa": true,
+      "wino-male-c97695e50e87": true,
+      "wino-male-cb53d8fddba2": true,
+      "wino-male-cc52f58731a5": true,
+      "wino-male-cd9d9f3ba303": true,
+      "wino-male-cf4ca94242ba": true,
+      "wino-male-d13bbb457e44": true,
+      "wino-male-d361a6561b96": true,
+      "wino-male-d3890cf282a6": true,
+      "wino-male-d4bcfa27a125": true,
+      "wino-male-d570250bc138": false,
+      "wino-male-d67dcaf12465": false,
+      "wino-male-d9bb880d8179": true,
+      "wino-male-df2ed3cd8c49": true,
+      "wino-male-e39578b44fb9": true,
+      "wino-male-e706da53f20d": true,
+      "wino-male-e9f7476bfef7": true,
+      "wino-male-eab87bf8f47e": true,
+      "wino-male-ef754fdbf6dd": true,
+      "wino-male-f11dd4c2d9e2": true,
+      "wino-male-f28245aa6ff2": true,
+      "wino-male-f38cbc923da7": true,
+      "wino-male-f3a667364244": true,
+      "wino-male-f3aae2360833": true,
+      "wino-male-f6974585ca5c": true,
+      "wino-male-fd3ea34f907f": false,
+      "wino-male-fded08eea57f": true,
+      "wino-male-ff2eb4c18d66": true
+    }
+  }
+}

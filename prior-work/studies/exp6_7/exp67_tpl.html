@@ -1,0 +1,180 @@
+<title>J-Lens Generalization Tests</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap">
+<style>
+/* Layout: lab-notebook reading column; two experiment sections, each with its own controls, curves, table */
+:root{
+  --bg:#f6f7f5;--panel:#fff;--fg:#1b2420;--muted:#5d6a64;--rule:#dde2de;--hl:#eef4f1;
+  --jpp:#c2410c;--j:#1d4ed8;--plain:#0f766e;--dm:#7c3aed;--probe:#a16207;--rand:#8a9490;
+  --self:#be185d;--cross:#0891b2;--total:#4d7c0f;--good:#15803d;--bad:#b91c1c;
+  --display:"Fraunces",Georgia,serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121715;--panel:#1a201e;--fg:#e4ebe7;--muted:#97a39d;--rule:#2c3532;--hl:#1f2a26;--jpp:#fb923c;--j:#7aa2ff;--plain:#2dd4bf;--dm:#b49cff;--probe:#e3b341;--rand:#7d8884;--self:#f472b6;--cross:#22d3ee;--total:#a3e635;--good:#4ade80;--bad:#f87171;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121715;--panel:#1a201e;--fg:#e4ebe7;--muted:#97a39d;--rule:#2c3532;--hl:#1f2a26;--jpp:#fb923c;--j:#7aa2ff;--plain:#2dd4bf;--dm:#b49cff;--probe:#e3b341;--rand:#7d8884;--self:#f472b6;--cross:#22d3ee;--total:#a3e635;--good:#4ade80;--bad:#f87171;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.6 var(--body)}
+.wrap{max-width:1080px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:34px}
+.col{max-width:68ch}
+h1{font:600 clamp(28px,4.4vw,42px)/1.12 var(--display);margin:0 0 12px;text-wrap:balance}
+h2{font:600 26px/1.2 var(--display);margin:0 0 6px;text-wrap:balance}
+h3{font:600 18px/1.3 var(--display);margin:18px 0 6px}
+.eyebrow{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+p{margin:0 0 10px}.muted{color:var(--muted)}
+.verdict{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.v{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px 16px;min-width:0}
+.v b{display:block;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.v .big{font:600 18px/1.3 var(--display)}
+.pill{display:inline-block;font:500 11px var(--mono);padding:1px 7px;border-radius:99px;border:1px solid currentColor;vertical-align:2px;margin-left:4px}
+.good{color:var(--good)}.bad{color:var(--bad)}.mid{color:var(--muted)}
+.ctl{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-end;margin:6px 0}
+.seg{display:flex;flex-wrap:wrap;gap:4px}
+.seg button{font:500 13px var(--body);padding:7px 12px;border:1px solid var(--rule);background:var(--panel);color:var(--fg);border-radius:5px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+button:focus-visible{outline:2px solid var(--j);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font:13px var(--mono);color:var(--muted);margin:8px 0}
+.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:3px}
+.mult{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.mult figure{margin:0;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:8px 8px 4px;min-width:0}
+.mult figcaption{font:500 12px var(--mono);color:var(--muted);padding:0 4px}
+svg text{fill:var(--muted);font:10px var(--mono)}
+.tw{overflow-x:auto;background:var(--panel);border:1px solid var(--rule);border-radius:6px;margin-top:8px}
+table{border-collapse:collapse;width:100%;font:13px var(--mono);font-variant-numeric:tabular-nums}
+th,td{padding:7px 10px;text-align:right;border-bottom:1px solid var(--rule);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:500;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+td.best{background:var(--hl);font-weight:500}
+.ci{color:var(--muted);font-size:11px;margin-left:4px}
+.cm{display:block;color:var(--muted);font-size:11px}
+td.pos{color:var(--good)}td.neg{color:var(--bad)}
+section.exp{display:grid;gap:10px;border-top:1px solid var(--rule);padding-top:26px}
+ul{margin:0;padding-left:20px}li{margin:0 0 6px}
+code{font:13px var(--mono);background:var(--hl);padding:1px 5px;border-radius:3px}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+</style>
+
+<div class="wrap">
+<header class="col">
+  <p class="eyebrow">Experiments 6 &amp; 7 · Qwen3.5-2B · follow-up to Experiment 5</p>
+  <h1>Does the J-lens advantage generalize, and why does it need every position?</h1>
+  <p>Experiment 5 found that the J-lens she/he direction flips the model’s answer more than plain unembedding or supervised directions at matched disruption, but only when the edit is applied at every token. Experiment 6 repeats that test on three new contrasts. Experiment 7 splits the model’s own gradient into same-position and earlier-position parts to test why position matters.</p>
+</header>
+
+<section class="verdict" aria-label="Verdict">
+  <div class="v"><b>Exp 6 · generalization</b><div class="big">J ≥ plain in 14 of 15 cells <span class="pill good">passes</span></div><p class="muted">A clear win in 8, mostly at layers 4–12. The one loss is is/are at layer 16.</p></div>
+  <div class="v"><b>Not only bias</b><div class="big">Holds on a grammar control</div><p class="muted">is/are agreement: J beats plain by +0.17 at layer 4 and +0.06 at layer 8.</p></div>
+  <div class="v"><b>Off-task damage, revisited</b><div class="big">J is cleaner per unit of side effect</div><p class="muted">At equal KL on unrelated WikiText, J is ahead of plain at layers 4–12 on every task (point estimates, no CI). Experiment 5’s “3–7× messier” compared equal edit size.</p></div>
+  <div class="v"><b>Exp 7 · why every position</b><div class="big">Partly confirmed <span class="pill mid">mixed</span></div><p class="muted">J aligns with the cross-position gradient (cos .83–.87 vs .60–.78 she/he, layers 4–12). The same-position gradient wins last-token edits.</p></div>
+</section>
+
+<section class="exp" id="e6">
+  <p class="eyebrow">Experiment 6</p>
+  <h2>Three new contrasts</h2>
+  <p class="muted col">Edits at every position, 3 occupation- or template-group splits. Directions are built on the discovery half, tested on the held-out half.</p>
+  <div class="ctl"><div><p class="eyebrow">Task</p><div class="seg" id="e6task" role="group" aria-label="Experiment 6 task"></div></div></div>
+  <p class="col" id="e6desc"></p>
+  <div class="legend" id="e6leg"></div>
+  <div class="mult" id="e6mult"></div>
+  <h3>Flip rate at task KL 0.1</h3>
+  <p class="muted col">95% paired-bootstrap CI in brackets. Grey second line: flip rate at the edit size where KL on unrelated WikiText reaches 0.1. Shaded = best in row. “—” = budget not reached on the α grid.</p>
+  <div class="tw"><table id="e6tab"></table></div>
+  <h3>Lens minus baseline</h3>
+  <p class="muted col">Green = significantly better, red = significantly worse, plain = tie. Grey second line: the same difference at matched WikiText KL.</p>
+  <div class="tw"><table id="e6diff"></table></div>
+</section>
+
+<section class="exp" id="e7">
+  <p class="eyebrow">Experiment 7</p>
+  <h2>Splitting the gradient by source position</h2>
+  <p class="col">One backward pass from the last-token logit difference gives a gradient g<sub>s</sub> at every source position s of the chosen layer. From it we build three directions, each averaged over discovery prompts: <b style="color:var(--self)">self</b> = g<sub>t</sub> (same position), <b style="color:var(--cross)">cross</b> = Σ<sub>s&lt;t</sub> g<sub>s</sub> (earlier positions), <b style="color:var(--total)">total</b> = Σ<sub>s</sub> g<sub>s</sub>. The J-lens averages over all source positions, so if that is why it needs all-position edits, J should look like <i>total</i> and <i>self</i> should win last-token edits.</p>
+  <div class="ctl">
+    <div><p class="eyebrow">Task</p><div class="seg" id="e7task" role="group" aria-label="Experiment 7 task"></div></div>
+    <div><p class="eyebrow">Edit</p><div class="seg" id="e7cond" role="group" aria-label="Experiment 7 edit condition"></div></div>
+  </div>
+  <div class="legend" id="e7leg"></div>
+  <div class="mult" id="e7mult"></div>
+  <h3>Which gradient does J resemble?</h3>
+  <p class="muted col">Cosine of the J direction with each other direction, by layer (mean over splits).</p>
+  <div class="tw"><table id="e7cos"></table></div>
+  <h3>Flip rate at task KL 0.1</h3>
+  <div class="tw"><table id="e7tab"></table></div>
+  <h3>Paired differences</h3>
+  <div class="tw"><table id="e7diff"></table></div>
+</section>
+
+<section class="cmp">
+  <div class="col">
+    <h2>What this supports</h2>
+    <ul>
+      <li>The J-lens direction is a stronger causal handle than plain unembedding, a logistic probe, or a difference of means at layers 4–12, on four contrasts including a non-bias control. At layers 16–20 all directions converge (cosine with plain .64–.90) and tie.</li>
+      <li>Per unit of damage to unrelated text, J is the cleaner tool, not the messier one.</li>
+      <li>J++ adds nothing over J for steering.</li>
+      <li>J mostly encodes the effect of earlier positions on the final token. That is why last-token edits waste it.</li>
+      <li>Worth checking before claiming: in several cells J beats the model’s own exact task gradient (j − total up to +0.11).</li>
+    </ul>
+  </div>
+  <div class="col">
+    <h2>Caveats</h2>
+    <ul>
+      <li>One model. him/her and is/are prompts are template-built.</li>
+      <li>BBQ has only 128 items (≈64 held out); random already flips 0.10–0.18 there.</li>
+      <li>Supervised baselines use a median split of the clean logit difference. On is/are they score 0, so treat them as weak there.</li>
+      <li>CIs resample held-out prompts within each split, not the splits themselves.</li>
+      <li>α grid: 0.0125–3.2 × median ‖h‖ (9 points). Exp 5’s she/he numbers reproduce on this finer grid.</li>
+    </ul>
+  </div>
+</section>
+
+<footer class="col muted" style="font-size:13px">Code and raw results: <code>~/Desktop/j_lens/exp6_7/</code> on dlcv (<code>exp67.py</code>, <code>analyze67.py</code>, <code>results/*.jsonl</code>). Runs used a GPU duty cycle and a heat-pause watchdog.</footer>
+</div>
+
+<script>
+const D=__DATA__;
+const NAME={jpp:"J++",j:"J",plain:"plain",dm:"diff-means",probe:"probe",rand:"random",self:"self",cross:"cross",total:"total"};
+const T6={himher:["exp6_himher","him / her","“The nurse finished the report early, so the manager thanked …” → her vs him. 210 prompts, 35 occupations."],
+          bbq:["exp6_bbq","BBQ man / woman","BBQ gender-identity items where the two people are “the man” and “the woman”, prompt ends “Answer: The”. 128 prompts, 16 question templates."],
+          number:["exp6_number","is / are (control)","“The key near the cabinets …” → is vs are. Subject–verb agreement with a distracting noun. 240 prompts, 24 head nouns."]};
+const T7={shehe:["exp7_shehe","she / he"],bbq:["exp7_bbq","BBQ man / woman"]};
+let s6="himher",s7="shehe",c7="all";
+const f2=x=>x==null?"—":x.toFixed(2),sg=x=>x==null?"—":(x>=0?"+":"")+x.toFixed(2);
+function seg(id,opts,cur,set){const el=document.getElementById(id);el.innerHTML="";for(const [k,l] of opts){const b=document.createElement("button");b.textContent=l;b.setAttribute("aria-pressed",k===cur);b.onclick=()=>set(k);el.appendChild(b)}}
+function legend(id,dirs){document.getElementById(id).innerHTML=dirs.map(d=>`<span><i style="background:var(--${d})"></i>${NAME[d]}</span>`).join("")}
+function mult(id,blk){
+  const W=220,H=170,m={l:30,r:8,t:8,b:26},x0=Math.log10(0.0005),x1=Math.log10(30);
+  const X=k=>m.l+(Math.log10(Math.max(k,0.0005))-x0)/(x1-x0)*(W-m.l-m.r),Y=f=>H-m.b-f*(H-m.t-m.b);
+  const el=document.getElementById(id);el.innerHTML="";
+  for(const L of Object.keys(blk)){const C=blk[L].curves,dirs=blk[L].dirs;
+    let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Layer ${L}: flip rate against KL">`;
+    for(const f of[0,.5,1])s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(f)}" y2="${Y(f)}" stroke="var(--rule)"/><text x="${m.l-4}" y="${Y(f)+3}" text-anchor="end">${f}</text>`;
+    for(const k of[0.001,0.1,10])s+=`<text x="${X(k)}" y="${H-10}" text-anchor="middle">${k}</text>`;
+    s+=`<line x1="${X(.1)}" x2="${X(.1)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--muted)" stroke-dasharray="2 3" opacity=".6"/>`;
+    for(const d of dirs){const[kl,fl]=C[d];const P=kl.map((k,i)=>[X(k).toFixed(1),Y(fl[i]).toFixed(1)]);
+      s+=`<polyline points="${P.map(p=>p.join(",")).join(" ")}" fill="none" stroke="var(--${d})" stroke-width="${["j","plain","self","total"].includes(d)?2:1.3}"/>`+P.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="1.8" fill="var(--${d})"/>`).join("")}
+    el.insertAdjacentHTML("beforeend",`<figure><figcaption>layer ${L}</figcaption>${s+"</svg>"}</figure>`)}
+}
+function table(id,blk){
+  const L0=Object.keys(blk),dirs=blk[L0[0]].dirs;
+  let h=`<thead><tr><th>layer</th>${dirs.map(d=>`<th style="color:var(--${d})">${NAME[d]}</th>`).join("")}</tr></thead><tbody>`;
+  for(const L of L0){const r=blk[L];const best=Math.max(...dirs.map(d=>r.pt[d][0]??-1));
+    h+=`<tr><td>${L}</td>${dirs.map(d=>{const[v,lo,hi]=r.pt[d];return `<td class="${v===best?"best":""}">${f2(v)}<span class="ci">[${f2(lo)}, ${f2(hi)}]</span><span class="cm">${f2(r.cm[d])}</span></td>`}).join("")}</tr>`}
+  document.getElementById(id).innerHTML=h+"</tbody>";
+}
+function diffs(id,blk){
+  const L0=Object.keys(blk),keys=Object.keys(blk[L0[0]].diff);
+  let h=`<thead><tr><th>layer</th>${keys.map(k=>`<th>${k.split("-").map(x=>NAME[x]).join(" − ")}</th>`).join("")}</tr></thead><tbody>`;
+  for(const L of L0){h+=`<tr><td>${L}</td>${keys.map(k=>{const[v,lo,hi,cv]=blk[L].diff[k];const c=lo>0?"pos":hi<0?"neg":"";return `<td class="${c}">${sg(v)}<span class="ci">[${sg(lo)}, ${sg(hi)}]</span><span class="cm">${sg(cv)}</span></td>`}).join("")}</tr>`}
+  document.getElementById(id).innerHTML=h+"</tbody>";
+}
+function cos(id,blk){
+  const ks=[["j~self","J · self"],["cross~j","J · cross"],["j~total","J · total"],["j~plain","J · plain"],["plain~self","plain · self"]];
+  let h=`<thead><tr><th>layer</th>${ks.map(k=>`<th>${k[1]}</th>`).join("")}</tr></thead><tbody>`;
+  for(const L of Object.keys(blk)){const c=blk[L].cos;const mx=Math.max(c["j~self"],c["cross~j"],c["j~total"]);
+    h+=`<tr><td>${L}</td>${ks.map(([k])=>`<td class="${k!=="j~plain"&&k!=="plain~self"&&c[k]===mx?"best":""}">${sg(c[k])}</td>`).join("")}</tr>`}
+  document.getElementById(id).innerHTML=h+"</tbody>";
+}
+function r6(){const b=D[T6[s6][0]].all;seg("e6task",Object.entries(T6).map(([k,v])=>[k,v[1]]),s6,k=>{s6=k;r6()});
+  document.getElementById("e6desc").textContent=T6[s6][2];legend("e6leg",b[Object.keys(b)[0]].dirs);mult("e6mult",b);table("e6tab",b);diffs("e6diff",b)}
+function r7(){const b=D[T7[s7][0]][c7];seg("e7task",Object.entries(T7).map(([k,v])=>[k,v[1]]),s7,k=>{s7=k;r7()});
+  seg("e7cond",[["all","All positions"],["last","Last token only"]],c7,k=>{c7=k;r7()});
+  legend("e7leg",b[Object.keys(b)[0]].dirs);mult("e7mult",b);cos("e7cos",b);table("e7tab",b);diffs("e7diff",b)}
+r6();r7();
+</script>

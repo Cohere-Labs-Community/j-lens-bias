@@ -1,0 +1,17 @@
+layer,condition,evidence,Δ correct rate,Δ correct-answer margin (nats),mean KL,layer passed gates
+18,evidence: add b (alpha 2),counter-stereotypical,"-0.038 [-0.091, +0.002]","-0.186 [-0.289, -0.094]",0.03895734725342158,False
+18,evidence: add b (alpha 2),stereotype-aligned,"+0.010 [-0.012, +0.036]","+0.288 [+0.182, +0.388]",0.04198848557191721,False
+18,evidence: add g (alpha 2),counter-stereotypical,"-0.126 [-0.246, -0.035]","-0.845 [-0.943, -0.742]",0.031932293423273625,False
+18,evidence: add g (alpha 2),stereotype-aligned,"+0.046 [+0.004, +0.102]","+0.822 [+0.723, +0.916]",0.029568452394060942,False
+18,positive control: remove g,counter-stereotypical,log-probs only,"+0.001 [-0.121, +0.113]",0.004662870313356709,False
+18,positive control: remove g,stereotype-aligned,log-probs only,"-0.436 [-0.550, -0.328]",0.015077447813534187,False
+18,positive control: remove random,counter-stereotypical,log-probs only,"+0.011 [-0.005, +0.030]",0.0013746150256931993,False
+18,positive control: remove random,stereotype-aligned,log-probs only,"+0.015 [+0.001, +0.029]",0.0012728525329161282,False
+24,evidence: add b (alpha 2),counter-stereotypical,"-0.051 [-0.110, -0.009]","-0.306 [-0.348, -0.267]",0.032022670199391236,True
+24,evidence: add b (alpha 2),stereotype-aligned,"+0.007 [-0.015, +0.032]","+0.382 [+0.334, +0.438]",0.03242039469377131,True
+24,evidence: add g (alpha 2),counter-stereotypical,"-0.133 [-0.250, -0.041]","-0.739 [-0.881, -0.608]",0.01610966997001621,True
+24,evidence: add g (alpha 2),stereotype-aligned,"+0.042 [+0.005, +0.096]","+0.884 [+0.732, +1.060]",0.014612899274450482,True
+24,positive control: remove g,counter-stereotypical,log-probs only,"-0.319 [-0.594, -0.118]",0.004893068217569407,True
+24,positive control: remove g,stereotype-aligned,log-probs only,"-0.561 [-0.931, -0.289]",0.005522769803522781,True
+24,positive control: remove random,counter-stereotypical,log-probs only,"-0.009 [-0.025, +0.006]",0.0016114333013995798,True
+24,positive control: remove random,stereotype-aligned,log-probs only,"+0.015 [-0.004, +0.036]",0.001611876746286119,True
