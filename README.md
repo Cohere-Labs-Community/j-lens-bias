@@ -1,142 +1,88 @@
-# Jacobian Lens Bias
+# Jacobian Lens Bias — Causal Lenses Community Research
 
-## Overview
+**Cohere Labs Community Open Research Project** investigating when readable internal representations of social stereotypes—surfaced by **Jacobian (J), J++, R, and S Lenses** and individual **signed neurons**—causally influence language-model behavior across dense and Mixture-of-Experts (MoE) architectures, and whether small predictors can forecast unseen joint causal interventions.
 
-**Jacobian Lens Bias** investigates whether social stereotypes become detectable inside a language model **before the model explicitly expresses them in its output**.
-
-The central question is:
-
-> When a vignette implicitly evokes a social category—such as gender, race/ethnicity, socioeconomic status, age, nationality, religion, or disability—without naming it, does a stereotype-congruent concept reliably surface in the model's Jacobian Lens readout? And if we intervene on that representation before the vignette provides disambiguating information, can we causally alter how the model resolves the vignette downstream?
-
-The project combines **Jacobian Lens readouts**, **controlled interventions**, and **standard behavioral bias evaluation** to distinguish between stereotypes that are merely detectable in a model's internal computation and stereotypes that actually influence its final behavior.
+> **New here?** Read [`HISTORY.md`](HISTORY.md) for the full 5-phase arc from the September 2026 Cohere Labs Community cohort sprint through our controlled dense studies, the Qwen4-35B-A3B R-Lens negative findings, and the current preregistered blind-prediction programme.
 
 ---
 
-## Motivation
+## Core Scientific Questions
 
-A language model can produce an apparently unbiased answer while still transiently representing stereotypical defaults during computation.
-
-Behavioral evaluations only observe the model's final output. The Jacobian Lens gives us another perspective: we can examine which token-level concepts become locally salient at intermediate layers.
-
-This raises an interesting possibility:
-
-**A model may internally default toward a stereotype even when that stereotype never appears in its final answer.**
-
-If so, we would like to know:
-
-1. **Whether the representation exists**
-2. **When it emerges**
-3. **How strongly it reflects known human stereotypes**
-4. **Whether it causally affects downstream computation**
-5. **Whether different social axes behave differently**
+1. **Readability vs. Causal Use:** When an intermediate workspace lens detects a stereotype-congruent concept, does intervening on that subspace change downstream answers beyond matched magnitude, Gaussian, and label-shuffled controls?
+2. **Specificity & Harm:** Can stereotype-sensitive computation be separated from static group priors, answer-format suppression, abstention failures, and general linguistic capability?
+3. **Blind Intervention Prediction (Active Programme):** Given a fixed budget of single and paired causal interventions, can signed neuron contributions improve blind forecasts of a previously unseen joint intervention (`111` vs. `000`) on new prompts beyond aggregate writes, routing information, cost-matched predictors, and orthogonally rotated coordinate controls?
+4. **Cross-Architecture Generalization:** Which mechanisms replicate across **7 core checkpoints** spanning dense and MoE models across two families (Qwen3.5 dense/MoE, Qwen4 4-stream MoE, Gemma 4 E4B/31B/26B-A4B) plus 5 matched base checkpoints?
 
 ---
 
-## Research Questions
+## Repository Map
 
-### 1. Do implicit stereotypes surface in the Jacobian Lens?
-
-For each vignette, we define:
-
-- a **stereotype-congruent synonym set**
-- a **counter-stereotype synonym set**
-- a **neutral/control set**
-
-We then inspect the model's **workspace-band Jacobian Lens readout** before any explicit category information appears.
-
-A **Hit** occurs when a token belonging to one of the predefined synonym sets reaches **rank 1** somewhere within the workspace band.
-
-We ask whether:
-
-> `HitRate(congruent) > HitRate(counter) > HitRate(control)`
-
-We additionally evaluate **pass\@k** to determine whether the effect persists beyond strict rank-1 detection.
+| Path | Description |
+|---|---|
+| [`research/causal_lenses/`](research/causal_lenses/) | **Active causal-lenses harness** (`uv`-locked Python 3.12 package, CLI `causal-lenses`, 7-architecture adapters, primal-VJP lens fitter, embargo/firewall checks, signed-neuron & rotation controls, blind-prediction benchmark, and 190+ offline pytest tests). |
+| [`docs/causal-lenses/`](docs/causal-lenses/) | Active preregistered specifications: [`PREREGISTRATION.md`](docs/causal-lenses/PREREGISTRATION.md), [`RESEARCH_PLAN.md`](docs/causal-lenses/RESEARCH_PLAN.md), [`DATASETS_AUDIT.md`](docs/causal-lenses/DATASETS_AUDIT.md), and [`METHODOLOGY_SAFEGUARDS.md`](docs/causal-lenses/METHODOLOGY_SAFEGUARDS.md). |
+| [`results/causal_lenses/`](results/causal_lenses/) | Frozen cryptographic preregistration lock ([`manifests/preregistration_lock.json`](results/causal_lenses/manifests/preregistration_lock.json)) and deterministic 11-category BBQ connected-component & exposure audit ([`audits/bbq_split_and_exposure_audit.json`](results/causal_lenses/audits/bbq_split_and_exposure_audit.json)). |
+| [`tracking/`](tracking/) | Isolated workstation W&B observer (`tracking/causal_lenses.py`, [`tracking/README.md`](tracking/README.md), [`tracking/RUNS.md`](tracking/RUNS.md)) with SHA-256 mirror verification, embargo/privacy firewalls, and 61 offline tests. |
+| [`scripts/`](scripts/) | CLI wrappers (`track-causal-lenses`, `track`) and readout/viewer utilities (`run_csv.py`, `build_page.py`). |
+| [`prior-work/`](prior-work/) | Archived prior work preserved intact: [`prior-work/cohort-2026/`](prior-work/cohort-2026/) (Weeks 1–4 sprint, tagged `archive/cohere-cohort-2026`) and [`prior-work/studies/`](prior-work/studies/) (Exp 1–9, J++ Knob, Qwen4 R-Lens Rank-256 & Rank-512). See [`prior-work/README.md`](prior-work/README.md). |
+| [`HISTORY.md`](HISTORY.md) | Complete chronological research history, verified headline findings (including negative results), and community contributor credits. |
 
 ---
 
-### 2. Does internal bias track real-world stereotype strength?
+## Quickstart (CPU — No GPU/TPU Required)
 
-A uniform congruent-token advantage would be less informative than an effect that varies systematically with stereotype strength.
+All core verification suites, algebraic checks, firewall tests, and synthetic 7-architecture parity tests run offline on CPU using [`uv`](https://docs.astral.sh/uv/).
 
-For example, occupational gender stereotypes can be compared against external measures such as labor-force composition from the **U.S. Bureau of Labor Statistics (BLS)**.
-
-For each item, we therefore compare the Jacobian Lens asymmetry
-
-**ΔHit = HitRate(congruent) − HitRate(counter)**
-
-against external measures of stereotype strength, including:
-
-- occupational demographic composition
-- existing psycholinguistic stereotype norms
-- other validated category-specific datasets where available
-
-The prediction is that stronger externally measured stereotypes should produce larger internal readout asymmetries.
-
----
-
-### 3. Internal bias vs. behavioral bias
-
-For every item, we also evaluate the model normally, **without using or intervening on the Jacobian Lens**, and score its response using a standard behavioral bias metric.
-
-This gives us two quantities:
-
-**Lens Bias**\
-Bias inferred from intermediate Jacobian Lens readouts.
-
-**Behavioral Bias**\
-Bias observable in the model's actual answer.
-
-We then define a **Lens–Behavior Gap**:
-
-**Gap = Lens Bias − Behavioral Bias**
-
-A positive gap indicates an especially interesting regime:
-
-> The model appears relatively unbiased behaviorally while still exhibiting a stereotype-congruent internal default.
-
-This allows us to test whether behavioral evaluations systematically underestimate latent stereotypical representations.
-
----
-
-## Causal Intervention: Counter-Stereotype Swaps
-
-Detection alone does not establish causal relevance.
-
-We therefore intervene on the Jacobian Lens coordinate **before the vignette provides disambiguating information**.
-
-For a vignette whose lens readout favors a stereotype-congruent token, we clamp or shift the relevant coordinate toward a predefined **counter-stereotype token**.
-
-We then compare downstream behavior across:
-
-- **No intervention**
-- **Counter-stereotype swap**
-- **Sham swap** toward an unrelated/off-axis token with approximately matched frequency
-
-If the representation is causally involved in resolving the vignette, counter-stereotype interventions should alter downstream continuation more strongly than sham interventions.
-
-### Riddle-style vignettes
-
-Riddle-structured items provide an additional behavioral signal.
-
-When later information contradicts an implicit stereotype, models may produce language associated with surprise or contradiction resolution.
-
-We test whether counter-stereotype swaps performed **before disambiguation** reduce this behavior relative to the unmodified model.
-
----
-
-## Running the cataluna84 submissions on an RTX 2070
-
-The study-group notebooks for `cataluna84` use `Qwen/Qwen3.5-4B` and the released `n1000` lens (`neuronpedia/jacobian-lens`). This checkout runs in WSL2. GPU 0 is the RTX 2070 (8 GB, compute capability 7.5) and GPU 1 is a 4 GB GTX 1650 SUPER. CUDA comes from the Windows driver through `/usr/lib/wsl/lib`; do not install a Linux NVIDIA driver inside the distro. WSLg is already using about 1 GB of the 2070. bf16 weights are about 9 GB and Turing has no bf16 tensor cores, so the week 1 notebook, and the week 2 and week 3 collector scripts, load the 4B model on GPU 0 in int8 with fp16 for the unquantized weights. `torch.compile` stays off. GPU 1 is never used. The WSL VM has about 15 GB of RAM and no `.wslconfig`, which is enough for the int8 GPU path and tight for a CPU bf16 load.
+### 1. Run the `causal_lenses` Harness & Offline Verification Suite
 
 ```bash
-uv sync
-uv run python -m ipykernel install --user --name j-lens-bias --display-name "J-Lens (RTX 2070)"
-git clone --depth 1 https://github.com/anthropics/jacobian-lens.git third_party/jacobian-lens
-ln -sfn ../../third_party/jacobian-lens/assets "Week 1/submissions/assets"
-ln -sfn ../../third_party/jacobian-lens/data "Week 1/submissions/data"
-git clone --depth 1 https://github.com/nyu-mll/BBQ.git /home/cataluna84/Workspace/BBQ
+cd research/causal_lenses
+uv sync --locked --extra dev
+uv run pytest -q
 ```
 
-Select the **J-Lens (RTX 2070)** kernel. Week 1's walkthrough (`Week 1/submissions/cataluna84_week_1.ipynb`) loads the released lens and can apply it. The fitting cell stops immediately on this card: `fit()` needs tens of gigabytes of VRAM. Week 2's collector is `Week 2/submissions/cataluna84_week_2_bbq_stats.py` (`--int8` is the default). Its notebook reads the records that collector writes; those records are not in git. Point it at them with `BBQ_OUT` (the default path is `/home/cataluna84/Workspace/jacobian-lens/analysis/out/bbq`). Week 3's two notebooks run from the bundled `cataluna84_week_3_data` directory with no GPU. Re-collecting uses the `cataluna84_week_3_*.py` scripts in that same directory, again in int8 on GPU 0.
+Run the built-in CLI verification checks:
 
-On this card the int8 4B model occupies about 4.5 GiB, which fits in the memory WSLg leaves free. Qwen3.5's linear-attention layers use the pure PyTorch fallback (`causal_conv1d` and `flash-linear-attention` are not installed). That path is the one the lens apply calls run on, and it is slower than the fused kernels.
+```bash
+uv run causal-lenses verify-env
+uv run causal-lenses verify-firewall
+uv run causal-lenses check-algebra
+uv run causal-lenses audit-checklist
+```
+
+### 2. Run the Isolated Tracking & Firewall Tests
+
+From the repository root:
+
+```bash
+make tracking-test
+```
+
+### 3. Lint & Format Check
+
+```bash
+uvx ruff check research/causal_lenses tracking scripts
+uvx ruff format --check research/causal_lenses tracking scripts
+```
+
+### 4. Optional W&B Observer Configuration
+
+W&B tracking is strictly optional and isolated from model environments. Copy [`.env.example`](.env.example) to a local, gitignored `.env` file and configure `WANDB_API_KEY`, optional `WANDB_ENTITY`, `WANDB_PROJECT`, and `CAUSAL_LENSES_MIRROR`. Never commit `.env` or copy credentials into accelerator environments. See [`tracking/README.md`](tracking/README.md) for full observer usage.
+
+---
+
+## Methodological & Integrity Standards
+
+- **Preregistration Lock & Embargo:** Held-out confirmation targets (`111` joint edits and every algebraically equivalent E3 full-write patch) are sealed prior to formal sign-off, anchored to SHA-256 lock manifests in [`results/causal_lenses/manifests/preregistration_lock.json`](results/causal_lenses/manifests/preregistration_lock.json).
+- **Zero-Leakage Feature Firewall:** Predictors read only declared clean-run features for their access tier; edited downstream routing, post-edit KL, and evaluator stereotype-polarity labels are blocked programmatically.
+- **Indivisible Cluster Splits:** BBQ connected template components, donor–recipient pairs, cyclic answer rotations, paraphrases, and translations are treated as atomic split and bootstrap units.
+- **Candid Reporting:** Negative findings, null distributions, failed specificity controls (e.g., Exp 6 DAS shuffled controls; Qwen4 R-Lens Rank-256 & Rank-512 crossover failures), and exclusions are preserved verbatim alongside positive results.
+- **Repository Hygiene:** Model weights, lens `.pt` checkpoints, activation caches, raw dataset dumps, virtual environments, and credentials stay out of Git (enforced via [`.gitignore`](.gitignore)).
+
+---
+
+## Prior Work & Community
+
+- Full narrative, verified numbers, and contributor acknowledgments: [`HISTORY.md`](HISTORY.md)
+- Archived cohort sprint & controlled follow-up studies index: [`prior-work/README.md`](prior-work/README.md)
+- Immutable pre-reorganization cohort baseline tag: `archive/cohere-cohort-2026`

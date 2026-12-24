@@ -288,7 +288,7 @@ Compare conclusions within their original units. Component shares, ratios of shu
 
 #### Historical evidence for the falsification tests
 
-The historical record contrasts readable signals with weak specificity. The dense inside/outside percentages are responses to separate edits and need not add to 100%. The DAS shuffled controls failed the original threshold. The [Qwen4 record](../experiments/qwen4-r-lens/RESULTS.md) reports a rank-256 depth interaction of −0.02208 nats and +0.00094 after matching. The fresh rank-512 signs in §4 also failed the proposed crossover. Use these to motivate falsification. They do not establish a dense-versus-MoE difference.
+The historical record contrasts readable signals with weak specificity. The dense inside/outside percentages are responses to separate edits and need not add to 100%. The DAS shuffled controls failed the original threshold. The [Qwen4 record](../../prior-work/studies/docs/experiments/qwen4-r-lens/RESULTS.md) reports a rank-256 depth interaction of −0.02208 nats and +0.00094 after matching. The fresh rank-512 signs in §4 also failed the proposed crossover. Use these to motivate falsification. They do not establish a dense-versus-MoE difference.
 
 ### 4.3 Environment and reproducibility
 
@@ -640,7 +640,7 @@ Group the 343 template families into 261 connected components using shared norma
 
 #### Which observations are independent?
 
-The original calibration proposal specifies 64 independent pairs and 384 labels per model and anchor. The [earlier BBQ report](../experiments/qwen4-r-lens/RESULTS.md) describes 50 Gender Identity question families per context. If these are the families used in §7.2, merging and splitting cannot yield 64 independent gender discovery families. The plan’s 261 connected groups cover all categories. The 706/708 counts refer to quads. Quads from the same group can be dependent. Reconcile the family keys and publish the actual group counts before promising precision.
+The original calibration proposal specifies 64 independent pairs and 384 labels per model and anchor. The [earlier BBQ report](../../prior-work/studies/docs/experiments/qwen4-r-lens/RESULTS.md) describes 50 Gender Identity question families per context. If these are the families used in §7.2, merging and splitting cannot yield 64 independent gender discovery families. The plan’s 261 connected groups cover all categories. The 706/708 counts refer to quads. Quads from the same group can be dependent. Reconcile the family keys and publish the actual group counts before promising precision.
 
 Stratify by connected group and preserve grouping in the inner folds. Specify whether calibration draws are gender-only or pooled across categories. The latter changes the transfer question. Use the proposed nested sample sizes only where feasible. A multi-pair group can supply labels while remaining a single uncertainty unit.
 
