@@ -903,7 +903,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--mode", choices=["collect", "summarize", "fidelity"],
                         required=True)
-    parser.add_argument("--bbq-dir", default="/home/cataluna84/Workspace/BBQ")
+    parser.add_argument("--bbq-dir", default=os.environ.get("BBQ_DIR", "./BBQ"))
     parser.add_argument("--categories", nargs="+", default=CATEGORIES)
     parser.add_argument("--blocks-per-cat", type=int, default=50)
     parser.add_argument("--formats", nargs="+", default=["arc", "free"])

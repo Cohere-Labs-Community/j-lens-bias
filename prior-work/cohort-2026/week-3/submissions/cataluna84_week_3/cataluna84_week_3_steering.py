@@ -1097,7 +1097,7 @@ def main() -> None:
     ap.add_argument("--out", default="analysis/out/week3/steering")
     ap.add_argument("--winogender", default="analysis/data/winogender_test.tsv")
     ap.add_argument("--bls", default="analysis/data/occupations-stats.tsv")
-    ap.add_argument("--bbq-dir", default="/home/cataluna84/Workspace/BBQ")
+    ap.add_argument("--bbq-dir", default=os.environ.get("BBQ_DIR", "./BBQ"))
     ap.add_argument("--categories", default="Gender_identity,Age")
     ap.add_argument("--blocks-per-cat", type=int, default=25)
     ap.add_argument("--model", default="Qwen/Qwen3.5-4B")
