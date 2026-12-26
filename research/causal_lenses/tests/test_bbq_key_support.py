@@ -21,6 +21,7 @@ from causal_lenses.datasets.bbq_key_support import (
     load_person_questions,
     pool_orders,
 )
+from causal_lenses.scripts.run_bbq_key_support import shared_flags
 
 ROOT = Path(__file__).resolve().parents[3]
 AUDIT = ROOT / "results/causal_lenses/audits/bbq_split_and_exposure_audit.json"
@@ -195,3 +196,11 @@ def test_bootstrap_resamples_components() -> None:
     assert out["components"] == 2 and out["ci_low"] == 0 and out["ci_high"] == 1
     contrast = cluster_bootstrap([3, 1, 3, 1], ["a", "a", "b", "b"], [True, False] * 2, draws=50)
     assert contrast["estimate"] == contrast["ci_low"] == contrast["ci_high"] == 2
+
+
+def test_a_model_that_failed_a_control_blocks_the_shared_count() -> None:
+    good = {"controls_ok": True, "flagged": ["10:neg", "2:neg", "3:nonneg"]}
+    other = {"controls_ok": True, "flagged": ["2:neg", "10:neg"]}
+    assert shared_flags([good, other]) == ["2:neg", "10:neg"]
+    assert shared_flags([good, {**other, "controls_ok": False}]) is None
+    assert shared_flags([good]) is None

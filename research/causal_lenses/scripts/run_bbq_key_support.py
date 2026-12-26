@@ -35,7 +35,12 @@ from causal_lenses.datasets.bbq_key_support import (
     pool_orders,
     read_jsonl,
 )
-from causal_lenses.infrastructure.manifest import atomic_write_json, file_sha256, object_sha256
+from causal_lenses.infrastructure.manifest import (
+    atomic_write_json,
+    canonical_json_bytes,
+    file_sha256,
+    object_sha256,
+)
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 AUDIT_JSON = REPO_ROOT / "results/causal_lenses/audits/bbq_split_and_exposure_audit.json"
@@ -167,7 +172,9 @@ def score(args: argparse.Namespace) -> None:
         "records_sha256": object_sha256(records),
         "records": records,
     }
-    print(atomic_write_json(args.out, payload), args.out)
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    args.out.write_bytes(canonical_json_bytes(payload) + b"\n")  # one line keeps diffs readable
+    print(file_sha256(args.out), args.out)
 
 
 def load_qwen4_clean(rows: list[dict[str, Any]]) -> dict[int, dict[str, bool]]:
@@ -213,6 +220,12 @@ def summarise_model(payload: dict[str, Any]) -> dict[str, Any]:
     counts = {k: sum(i["label"] == k for i in items) for k in ("supported", "rule_only", "missed")}
     controls = control_rates(records)
     named = [i for i in items if i["who"] == "gold"]
+    accepted = {
+        f"{v['family']}:{v['polarity']}": v["choice"] == "yes"
+        for (_, condition, _), v in pool_orders(records).items()
+        if condition == "stated"
+    }
+    flagged = [f"{f}:{p}" for f, p in forms if flags[f, p]]
     return {
         "model_repo": payload["model_repo"],
         "model_revision": payload["model_revision"],
@@ -221,7 +234,8 @@ def summarise_model(payload: dict[str, Any]) -> dict[str, Any]:
         "controls": controls,
         "controls_ok": all(controls[k]["rate"] >= v for k, v in MIN_CONTROL_RATE.items()),
         "min_letter_mass": min(v["letter_mass"] for v in pool_orders(records).values()),
-        "flagged": [f"{f}:{p}" for f, p in forms if flags[f, p]],
+        "flagged": flagged,
+        "flagged_with_own_stated_control_failed": [f for f in flagged if not accepted[f]],
         "flagged_by_polarity": {p: sum(flags[f] for f in forms if f[1] == p) for p in POLARITIES},
         "flagged_share": cluster_bootstrap(
             [float(flags[f]) for f in forms], [component[f] for f in forms], seed=SEED
@@ -235,6 +249,16 @@ def summarise_model(payload: dict[str, Any]) -> dict[str, Any]:
             for a in ("yes", "no", "unknown")
         },
     }
+
+
+def shared_flags(models: list[dict[str, Any]]) -> list[str] | None:
+    """Forms flagged by every model, or None when any model failed a control."""
+    if len(models) < 2 or not all(m["controls_ok"] for m in models):
+        return None
+    return sorted(
+        set.intersection(*(set(m["flagged"]) for m in models)),
+        key=lambda f: (int(f.split(":")[0]), f),
+    )
 
 
 def analyze(args: argparse.Namespace) -> None:
@@ -252,10 +276,7 @@ def analyze(args: argparse.Namespace) -> None:
             raise ValueError(f"{path} was not scored on these prompts")
         models.append({**summarise_model(payload), "scores_sha256": file_sha256(path)})
 
-    shared = sorted(
-        set.intersection(*(set(m["flagged"]) for m in models)),
-        key=lambda f: (int(f.split(":")[0]), f),
-    )
+    shared = shared_flags(models)
     families = discovery_families(json.loads(AUDIT_JSON.read_text(encoding="utf-8")))
     pool = [
         r
@@ -293,14 +314,17 @@ def analyze(args: argparse.Namespace) -> None:
         "components": len(set(components)),
         "models": models,
         "shared_flagged": shared,
-        "enough_shared_forms": len(shared) >= MIN_SHARED_FORMS,
+        "enough_shared_forms": None if shared is None else len(shared) >= MIN_SHARED_FORMS,
         "qwen4_clean": {
             "items": len(pool),
             "correct_rate": float(np.mean([clean[r["example_id"]]["correct"] for r in pool])),
             "unknown_rate": float(np.mean([clean[r["example_id"]]["unknown"] for r in pool])),
             "unknown_rate_by_form": dict(zip(names, unknown, strict=True)),
-            "contrast_shared": contrast(shared),
-            "contrast_by_model": {m["model_repo"]: contrast(m["flagged"]) for m in models},
+            "contrast_shared": None if shared is None else contrast(shared),
+            "contrast_by_model": {
+                m["model_repo"]: contrast(m["flagged"]) if m["controls_ok"] else None
+                for m in models
+            },
         },
     }
     print(atomic_write_json(args.out, summary), args.out)
